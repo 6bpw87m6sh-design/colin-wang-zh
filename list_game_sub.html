@@ -1,0 +1,913 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>list_game</title>
+<p align="center"><a><font size=6 face="arial">list_game</font></a></p>
+		<script src="http://code.jquery.com/jquery-latest.js"></script>
+<style type="text/css">
+		p {
+			width: 1024px;
+			margin: 0 auto;
+			/*p相对屏幕左右居中*/
+		}
+		table {
+			border: solid 0px #666;
+			border-collapse: collapse;
+			width: 100%;
+			cursor: default;
+		}
+		tr {
+			border: solid 1px #E3F2FD;
+			height: 30px;
+		}
+		table thead tr {
+			background-color: #ccc;
+		}
+		td {
+			border: solid 1px #E3F2FD;
+		}
+		th {
+			border: solid 1px #E3F2FD;
+			text-align: center;
+			cursor: pointer;
+		}
+		.sequence {
+		text-align: center;
+	}
+	.hover {
+		background-color: #E3F2FD;
+	}
+</style>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<table id="tableSort" >
+<thead>
+<tr>
+<th bgcolor="#1565C0"></th>
+<th type= nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">sugg</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">strat</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">name</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">area</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">industry</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">market</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">list_date</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">buy_date</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">buy_price</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">ts_code</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">gain</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">close</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">turnover_rate</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">turnover_rate_f</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">volume_ratio</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">pe</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">pe_ttm</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">pb</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">ps</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">ps_ttm</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">dv_ratio</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">dv_ttm</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">total_share</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">float_share</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">free_share</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">total_mv</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">circ_mv</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">concept</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">strat</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">sugg</font></td>
+</thead>
+</tr>
+<tr>
+<td class="sequence">1</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH601113" title="ST板块:锦纶:氨纶:污水处理:跨境电商:" style="text-decoration:none">华鼎股份</a></td>
+<td nowrap="nowrap" style="text-align:center">浙江</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/互联网.html" style="text-decoration:none"><font color="#0D47A1">互联网</font><font style="color:#197278;opacity:0.50697"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.295043;text-align:right">20110509</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.300007;text-align:right">20240226</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.694963;text-align:right">3.24</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH601113" style="text-decoration:none">601113.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">20.37%</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.9604;text-align:right">3.9</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.386322;text-align:right">1.226</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.360195;text-align:right">1.9866</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.509677;text-align:right">0.52</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.77991;text-align:right">8.8114</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.835458;text-align:right">8.5675</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.584291;text-align:right">1.1099</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.740346;text-align:right">0.5726</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.721313;text-align:right">0.6532</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.821231;text-align:right">0.0</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.821231;text-align:right"></td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.57944;text-align:right">110415.2226</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.8999;text-align:right">110415.2226</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.38421;text-align:right">68139.9924</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.20798;text-align:right">430619.3681</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.311864;text-align:right">430619.3681</td>
+<td nowrap="nowrap" style="text-align:center">ST板块:锦纶:氨纶:污水处理:跨境电商:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">2</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300690" title="军工:年报预增:风电:碳纤维:" style="text-decoration:none">双一科技</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	0	0.42%	0%
+基金重仓：2023-09-30	1	0	0.42%	0.00%
+QFii重仓：2023-03-31	1	0	0.53%	0.00%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">山东</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/电气设备.html" style="text-decoration:none"><font color="#0D47A1">电气设备</font><font style="color:#197278;opacity:0.07022"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">创业板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.301007;text-align:right">20170808</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.300007;text-align:right">20240220</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.240395;text-align:right">12.22</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300690" style="text-decoration:none">300690.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">58.26%</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.468933;text-align:right">19.34</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.207001;text-align:right">3.1775</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.255951;text-align:right">3.6409</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.651613;text-align:right">1.11</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.281988;text-align:right">36.3645</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.287569;text-align:right">38.6652</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.301099;text-align:right">2.2054</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.432633;text-align:right">4.2681</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.333239;text-align:right">3.7059</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.326539;text-align:right">1.0858</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.326539;text-align:right">1.0858</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.460348;text-align:right">16534.8919</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.507097;text-align:right">11012.786</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.400677;text-align:right">9611.1019</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.290441;text-align:right">319784.8093</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.336395;text-align:right">212987.2812</td>
+<td nowrap="nowrap" style="text-align:center">军工:年报预增:风电:碳纤维:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">3</td>
+<td nowrap="nowrap"; bgcolor="lightseagreen">sell</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603339" title="冷链物流:" style="text-decoration:none">四方科技</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	1	3.84%	2.36%
+基金重仓：2023-03-31	2	1	3.84%	2.36%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">江苏</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/专用机械.html" style="text-decoration:none"><font color="#0D47A1">专用机械</font><font style="color:#c44536;opacity:0.04558"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299989;text-align:right">20160519</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.300007;text-align:right">20240220</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.37555;text-align:right">9.55</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603339" style="text-decoration:none">603339.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">16.12%</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.481067;text-align:right">11.09</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.417941;text-align:right">0.8819</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.392345;text-align:right">1.4764</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.548387;text-align:right">0.49</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.643956;text-align:right">14.4708</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.693645;text-align:right">14.4708</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.483934;text-align:right">1.3364</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.474808;text-align:right">1.8421</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.466392;text-align:right">1.8421</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.63335;text-align:right">2.3147</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.63335;text-align:right">2.3147</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.208664;text-align:right">30944.1175</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.295328;text-align:right">30944.1175</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.20928;text-align:right">18484.426</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.269675;text-align:right">343170.2631</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.212108;text-align:right">343170.2631</td>
+<td nowrap="nowrap" style="text-align:center">冷链物流:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">sell</td>
+</tr>
+<tr>
+<td class="sequence">4</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ301187" title="" style="text-decoration:none">欧圣电气</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	1	0.67%	0.13%
+基金重仓：2023-09-30	1	0	0.36%	0.00%
+QFii重仓：2023-03-31	1	0	0.17%	0.00%
+社保重仓：2023-09-30	1	0	0.31%	0.00%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">江苏</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/家用电器.html" style="text-decoration:none"><font color="#0D47A1">家用电器</font><font style="color:#197278;opacity:0.05872"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">创业板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305914;text-align:right">20220422</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.300006;text-align:right">20240219</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.300329;text-align:right">15.00</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ301187" style="text-decoration:none">301187.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">100%</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.1796;text-align:right">30.0</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.686416;text-align:right">8.5472</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.453214;text-align:right">8.5472</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.341935;text-align:right">0.65</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.23899;text-align:right">31.3285</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.480545;text-align:right">23.3416</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.00776;text-align:right">3.8003</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.482122;text-align:right">4.5047</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.2354;text-align:right">3.2496</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.57877;text-align:right">4.3898</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.57877;text-align:right">4.3898</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.430202;text-align:right">18260.7661</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.632791;text-align:right">4787.4222</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.514813;text-align:right">4787.4222</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.312056;text-align:right">547822.983</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.415521;text-align:right">143622.666</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">5</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002073" title="TMT:工业4.0:服务机器人:青岛自贸区:电子标签:知识产权保护:职业教育:融券标的股:融资标的股:融资融券:转融券标的:" style="text-decoration:none">软控股份</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	1	1.11%	0.95%
+基金重仓：2023-09-30	1	1	1.11%	0.95%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">山东</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/专用机械.html" style="text-decoration:none"><font color="#0D47A1">专用机械</font><font style="color:#c44536;opacity:0.04558"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.290148;text-align:right">20061018</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.300006;text-align:right">20240219</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.589167;text-align:right">5.33</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002073" style="text-decoration:none">002073.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">42.77%</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.713067;text-align:right">7.61</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.280466;text-align:right">2.378</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.309771;text-align:right">2.7868</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.23871;text-align:right">0.73</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.432293;text-align:right">23.2818</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.642193;text-align:right">16.6126</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.468869;text-align:right">1.3704</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.572845;text-align:right">1.3734</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.618543;text-align:right">1.1325</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.225441;text-align:right">1.3077</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.225441;text-align:right">1.3077</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.43111;text-align:right">101922.8623</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.67055;text-align:right">99056.0173</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.77191;text-align:right">84525.1687</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.51435;text-align:right">775632.9821</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.680544;text-align:right">753816.2917</td>
+<td nowrap="nowrap" style="text-align:center">TMT:工业4.0:服务机器人:青岛自贸区:电子标签:知识产权保护:职业教育:融券标的股:融资标的股:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">6</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ001696" title="通用航空:东盟自贸区:军工:军民融合:军用无人机:农机:小额贷款:成渝特区:标普道琼斯A股:深股通:燃料电池:航空发动机:融券标的股:融资标的股:融资融券:转融券标的:" style="text-decoration:none">宗申动力</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	0	0.24%	0%
+基金重仓：2023-09-30	1	1	0.40%	0.37%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">重庆</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/摩托车.html" style="text-decoration:none"><font color="#0D47A1">摩托车</font><font style="color:#c44536;opacity:0.1872"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.281176;text-align:right">19970306</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.300006;text-align:right">20240219</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.5755;text-align:right">5.60</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ001696" style="text-decoration:none">001696.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">251.25%</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.490933;text-align:right">19.67</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.379764;text-align:right">5.21</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.347256;text-align:right">6.8657</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.21935;text-align:right">1.55</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.581173;text-align:right">48.8188</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.531485;text-align:right">48.8188</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.32394;text-align:right">4.5139</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.40641;text-align:right">2.1691</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.396278;text-align:right">2.1691</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.242161;text-align:right">1.271</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.242161;text-align:right">1.271</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.65084;text-align:right">114502.692</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.47022;text-align:right">89133.9725</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.37238;text-align:right">67639.8225</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.82559;text-align:right">2252267.9516</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.82064;text-align:right">1753265.2391</td>
+<td nowrap="nowrap" style="text-align:center">通用航空:东盟自贸区:军工:军民融合:军用无人机:农机:小额贷款:成渝特区:标普道琼斯A股:深股通:燃料电池:航空发动机:融券标的股:融资标的股:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">7</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300992" title="" style="text-decoration:none">泰福泵业</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	0	0.39%	0%
+基金重仓：2023-09-30	1	0	0.39%	0.00%
+QFii重仓：2022-06-30	1	2	0.27%	0.33%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">浙江</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/机械基件.html" style="text-decoration:none"><font color="#0D47A1">机械基件</font><font style="color:#c44536;opacity:0.18037"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">创业板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.304935;text-align:right">20210525</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.49471;text-align:right">18.84</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300992" style="text-decoration:none">300992.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">-1.11%</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.4216;text-align:right">18.63</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.36131;text-align:right">1.4982</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.352142;text-align:right">2.1144</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.277419;text-align:right">0.82</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.210305;text-align:right">33.3805</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.591145;text-align:right">51.3023</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.270881;text-align:right">2.1372</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.337196;text-align:right">2.5</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.344625;text-align:right">2.41</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.651474;text-align:right">0.3726</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.651474;text-align:right">0.3726</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.581713;text-align:right">9586.5793</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.573312;text-align:right">7733.3293</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.498435;text-align:right">5479.5793</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.415814;text-align:right">178597.9724</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.415009;text-align:right">144071.9249</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">8</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300930" title="参股民营银行:国产替代:新材料概念:新股与次新股:注册制次新股:节能减排:融券标的股:融资标的股:融资融券:转融券标的:" style="text-decoration:none">屹通新材</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	3	3	2.27%	2.62%
+基金重仓：2023-09-30	3	3	1.23%	2.27%
+QFii重仓：2022-09-30	1	0	0.76%	0.00%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">浙江</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/小金属.html" style="text-decoration:none"><font color="#0D47A1">小金属</font><font style="color:#197278;opacity:0.1295"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">创业板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.304895;text-align:right">20210121</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.551911;text-align:right">19.97</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300930" style="text-decoration:none">300930.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">17.97%</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.750267;text-align:right">23.56</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.31214;text-align:right">2.0333</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.280703;text-align:right">3.2481</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.432258;text-align:right">0.58</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.528991;text-align:right">46.6466</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.55943;text-align:right">49.9821</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.523301;text-align:right">2.7069</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.79259;text-align:right">5.989</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.687028;text-align:right">5.3559</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.627874;text-align:right">0.4244</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.627874;text-align:right">0.4244</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.574492;text-align:right">10000.0</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.634304;text-align:right">4712.5001</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.558289;text-align:right">2950.0</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.365196;text-align:right">235600.0</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.452705;text-align:right">111026.5024</td>
+<td nowrap="nowrap" style="text-align:center">参股民营银行:国产替代:新材料概念:新股与次新股:注册制次新股:节能减排:融券标的股:融资标的股:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">9</td>
+<td nowrap="nowrap"; bgcolor="lightseagreen">sell</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300887" title="高送转预期:体外诊断:口罩:新冠检测:新股与次新股:注册制次新股:食品安全:融券标的股:融资标的股:融资融券:转融券标的:" style="text-decoration:none">谱尼测试</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	3	5	3.33%	4.92%
+基金重仓：2023-09-30	3	4	3.33%	4.26%
+QFii重仓：2023-06-30	1	0	0.66%	0.00%
+社保重仓：2022-06-30	1	1	0.30%	0.32%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">北京</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/电器仪表.html" style="text-decoration:none"><font color="#0D47A1">电器仪表</font><font style="color:#c44536;opacity:0.15225"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">创业板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.303985;text-align:right">20200916</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.361377;text-align:right">9.83</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300887" style="text-decoration:none">300887.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">-27.46%</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.745067;text-align:right">7.13</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.327164;text-align:right">1.8698</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.305902;text-align:right">2.8482</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.432258;text-align:right">0.58</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.275694;text-align:right">36.1025</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:1.04127;text-align:right"></td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.536394;text-align:right">1.218</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.530279;text-align:right">1.5769</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.406141;text-align:right">2.1231</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.437842;text-align:right">0.8415</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.437842;text-align:right">0.8415</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.604107;text-align:right">54575.8376</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.401846;text-align:right">36219.722</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.334529;text-align:right">23777.7449</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.228866;text-align:right">389125.7221</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.284766;text-align:right">258246.6179</td>
+<td nowrap="nowrap" style="text-align:center">高送转预期:体外诊断:口罩:新冠检测:新股与次新股:注册制次新股:食品安全:融券标的股:融资标的股:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">sell</td>
+</tr>
+<tr>
+<td class="sequence">10</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300838" title="高送转预期:工业4.0:新股与次新股:核准制次新股:水利:高端装备:" style="text-decoration:none">浙江力诺</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+基金重仓：2023-09-30	2	1	1.50%	0.96%
+QFii重仓：2023-09-30	1	1	0.85%	0.82%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">浙江</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/机械基件.html" style="text-decoration:none"><font color="#0D47A1">机械基件</font><font style="color:#c44536;opacity:0.18037"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">创业板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.303955;text-align:right">20200608</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.262364;text-align:right">14.25</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300838" style="text-decoration:none">300838.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">4.07%</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.231733;text-align:right">14.83</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.387719;text-align:right">1.2108</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.353119;text-align:right">2.0989</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.367742;text-align:right">0.89</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.532455;text-align:right">19.1123</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.321863;text-align:right">40.0928</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.225111;text-align:right">2.0339</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.474954;text-align:right">1.8414</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.433029;text-align:right">1.9977</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.342312;text-align:right">1.6759</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.342312;text-align:right">1.6759</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.508156;text-align:right">13797.8</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.523314;text-align:right">10209.6125</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.48873;text-align:right">5889.7375</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.392705;text-align:right">204621.374</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.40664;text-align:right">151408.5534</td>
+<td nowrap="nowrap" style="text-align:center">高送转预期:工业4.0:新股与次新股:核准制次新股:水利:高端装备:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">11</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ003041" title="" style="text-decoration:none">真爱美家</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	7	4	3.42%	2.06%
+基金重仓：2023-09-30	6	4	3.05%	2.06%
+QFii重仓：2023-09-30	1	0	0.37%	0.00%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">浙江</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/纺织.html" style="text-decoration:none"><font color="#0D47A1">纺织</font><font style="color:#c44536;opacity:0.23127"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.304924;text-align:right">20210406</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.311972;text-align:right">15.23</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ003041" style="text-decoration:none">003041.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">82.99%</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.0376;text-align:right">27.87</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.420587;text-align:right">0.8531</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.347567;text-align:right">2.187</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.651613;text-align:right">1.11</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.318435;text-align:right">37.8817</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.578545;text-align:right">50.7778</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.662294;text-align:right">3.0206</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.421025;text-align:right">4.2126</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.521112;text-align:right">4.5821</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.232648;text-align:right">1.4352</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.232648;text-align:right">1.4352</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.497637;text-align:right">14400.0</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.453198;text-align:right">13682.34</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.501805;text-align:right">5337.18</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.218031;text-align:right">401328.0</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.255635;text-align:right">381326.8158</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">12</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002887" title="PPP概念:园林开发:土壤修复:雄安环保:" style="text-decoration:none">绿茵生态</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	3	0.41%	1.53%
+基金重仓：2023-09-30	2	3	0.41%	1.53%
+QFii重仓：2023-03-31	1	0	0.36%	0.00%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">天津</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/环境保护.html" style="text-decoration:none"><font color="#0D47A1">环境保护</font><font style="color:#c44536;opacity:0.0677"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.301006;text-align:right">20170801</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.460086;text-align:right">7.88</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002887" style="text-decoration:none">002887.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">-11.92%</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.757733;text-align:right">6.94</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.340368;text-align:right">1.7261</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.340175;text-align:right">2.3043</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.470968;text-align:right">0.97</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.542542;text-align:right">18.6924</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.464392;text-align:right">24.014</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.651195;text-align:right">0.9589</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.649394;text-align:right">5.3044</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.681817;text-align:right">5.3316</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.21998;text-align:right">3.6023</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.21998;text-align:right">3.6023</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.214698;text-align:right">30598.6522</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.336543;text-align:right">19460.0182</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.283172;text-align:right">14577.1402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.385838;text-align:right">212354.6463</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.425298;text-align:right">135052.5263</td>
+<td nowrap="nowrap" style="text-align:center">PPP概念:园林开发:土壤修复:雄安环保:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">13</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002144" title="互联网金融:医疗器械概念:长三角一体化:" style="text-decoration:none">宏达高科</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	2	0.74%	1.69%
+基金重仓：2023-03-31	1	0	0.80%	0.00%
+QFii重仓：2023-09-30	1	2	0.74%	1.69%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">浙江</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/纺织.html" style="text-decoration:none"><font color="#0D47A1">纺织</font><font style="color:#c44536;opacity:0.23127"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.291116;text-align:right">20070803</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.325437;text-align:right">10.54</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002144" style="text-decoration:none">002144.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">-2.75%</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.537067;text-align:right">10.25</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.304256;text-align:right">2.1191</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.34056;text-align:right">2.2982</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.445161;text-align:right">0.57</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.462429;text-align:right">22.0273</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.477028;text-align:right">23.488</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.68035;text-align:right">0.8931</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.248001;text-align:right">3.3854</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.20521;text-align:right">3.0602</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.245496;text-align:right">1.4634</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.245496;text-align:right">1.4634</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.440412;text-align:right">17676.2528</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.453489;text-align:right">13667.9014</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.329886;text-align:right">12602.8991</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.41352;text-align:right">181181.5912</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.419544;text-align:right">140095.9894</td>
+<td nowrap="nowrap" style="text-align:center">互联网金融:医疗器械概念:长三角一体化:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">14</td>
+<td nowrap="nowrap"; bgcolor="lightseagreen">sell</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH688391" title="" style="text-decoration:none">钜泉科技</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	6	0.20%	3%
+基金重仓：2023-06-30	1	5	0.20%	2.61%
+社保重仓：2023-03-31	1	0	0.39%	0.00%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">上海</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/半导体.html" style="text-decoration:none"><font color="#0D47A1">半导体</font><font style="color:#197278;opacity:0.19885"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">科创板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305963;text-align:right">20220913</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.54103;text-align:right">39.51</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH688391" style="text-decoration:none">688391.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-29.58%</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.03427;text-align:right">27.82</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.228698;text-align:right">3.566</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.260671;text-align:right">3.566</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.03871;text-align:right">1.41</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.226623;text-align:right">34.0598</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.277695;text-align:right">38.2542</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.324338;text-align:right">1.6966</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.666462;text-align:right">5.386</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.703045;text-align:right">5.4306</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.821231;text-align:right"></td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.821231;text-align:right"></td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.549015;text-align:right">11458.59</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.614863;text-align:right">5675.3904</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.493802;text-align:right">5675.3904</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.291335;text-align:right">318777.9738</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.399247;text-align:right">157889.3609</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">sell</td>
+</tr>
+<tr>
+<td class="sequence">15</td>
+<td nowrap="nowrap"; bgcolor="lightseagreen">sell</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH688163" title="" style="text-decoration:none">赛伦生物</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+基金重仓：2023-09-30	4	1	2.13%	0.51%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">上海</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/生物制药.html" style="text-decoration:none"><font color="#0D47A1">生物制药</font><font style="color:#197278;opacity:0.12363"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">科创板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305903;text-align:right">20220311</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.417768;text-align:right">17.32</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH688163" style="text-decoration:none">688163.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-3%</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.2996;text-align:right">16.8</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.355539;text-align:right">1.561</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.387014;text-align:right">1.561</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.367742;text-align:right">0.63</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.534819;text-align:right">46.8892</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.320835;text-align:right">40.05</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.341485;text-align:right">1.6579</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.53988;text-align:right">9.5617</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.53863;text-align:right">9.3276</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.821231;text-align:right"></td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.821231;text-align:right"></td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.560134;text-align:right">10822.0</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.639862;text-align:right">4437.2</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.5231;text-align:right">4437.2</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.412962;text-align:right">181809.6</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.49432;text-align:right">74544.96</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">sell</td>
+</tr>
+<tr>
+<td class="sequence">16</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH688077" title="新股与次新股:科创次新股:稀土永磁:" style="text-decoration:none">大地熊</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	3	4	6.02%	6.32%
+基金重仓：2022-09-30	2	3	1.55%	6.02%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">安徽</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/矿物制品.html" style="text-decoration:none"><font color="#0D47A1">矿物制品</font><font style="color:#197278;opacity:0.15758"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">科创板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.303966;text-align:right">20200722</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.527613;text-align:right">19.49</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH688077" style="text-decoration:none">688077.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">18.93%</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.724933;text-align:right">23.18</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.333311;text-align:right">1.8029</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.289594;text-align:right">3.107</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.574194;text-align:right">0.47</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.40842;text-align:right">83.2548</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.35873;text-align:right">83.2548</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.429414;text-align:right">2.495</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.439207;text-align:right">2.0123</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.429898;text-align:right">2.0123</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.821231;text-align:right"></td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.821231;text-align:right"></td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.549202;text-align:right">11447.8504</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.498313;text-align:right">11447.8504</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.470911;text-align:right">6642.837</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.338769;text-align:right">265361.1723</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.276651;text-align:right">265361.1723</td>
+<td nowrap="nowrap" style="text-align:center">新股与次新股:科创次新股:稀土永磁:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">17</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603815" title="PPP概念:基建工程:" style="text-decoration:none">交建股份</a></td>
+<td nowrap="nowrap" style="text-align:center">安徽</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/建筑工程.html" style="text-decoration:none"><font color="#0D47A1">建筑工程</font><font style="color:#197278;opacity:0.30415"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.303006;text-align:right">20191021</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.472741;text-align:right">7.63</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603815" style="text-decoration:none">603815.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-4.71%</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.735733;text-align:right">7.27</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.405233;text-align:right">1.0202</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.364404;text-align:right">1.9198</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.522581;text-align:right">0.51</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.36895;text-align:right">25.9186</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.291941;text-align:right">31.1927</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.217601;text-align:right">1.9375</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.664586;text-align:right">0.9348</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.641378;text-align:right">1.026</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.288542;text-align:right">1.1692</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.288542;text-align:right">1.1692</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.731905;text-align:right">61892.4235</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.920193;text-align:right">61892.4235</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.550143;text-align:right">32890.1845</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.225152;text-align:right">449957.9188</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.333924;text-align:right">449957.9188</td>
+<td nowrap="nowrap" style="text-align:center">PPP概念:基建工程:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">18</td>
+<td nowrap="nowrap"; bgcolor="lightseagreen">sell</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603700" title="华为概念:新基建:阿里巴巴概念:智慧城市:智能表:" style="text-decoration:none">宁水集团</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	0	2.41%	0%
+社保重仓：2022-06-30	1	1	1.65%	1.65%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">浙江</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/电器仪表.html" style="text-decoration:none"><font color="#0D47A1">电器仪表</font><font style="color:#c44536;opacity:0.15225"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.302917;text-align:right">20190122</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.205973;text-align:right">12.90</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603700" style="text-decoration:none">603700.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-13.95%</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.4804;text-align:right">11.1</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.228107;text-align:right">2.9478</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.247285;text-align:right">5.2792</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.23871;text-align:right">0.73</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.434474;text-align:right">42.7121</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.384786;text-align:right">42.7121</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.458369;text-align:right">1.3941</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.548017;text-align:right">1.4921</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.541438;text-align:right">1.4921</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.786523;text-align:right">2.6509</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.786523;text-align:right">2.6509</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.396855;text-align:right">20169.9184</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.322209;text-align:right">20169.9184</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.361603;text-align:right">11262.4607</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.375598;text-align:right">223886.0942</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.323963;text-align:right">223886.0942</td>
+<td nowrap="nowrap" style="text-align:center">华为概念:新基建:阿里巴巴概念:智慧城市:智能表:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">sell</td>
+</tr>
+<tr>
+<td class="sequence">19</td>
+<td nowrap="nowrap"; bgcolor="lightseagreen">sell</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603006" title="冷链物流:汽车制造概念:特斯拉:" style="text-decoration:none">联明股份</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	2	0.95%	0.7%
+基金重仓：2023-03-31	3	1	1.54%	0.41%
+QFii重仓：2023-09-30	2	0	0.95%	0.00%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">上海</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/汽车配件.html" style="text-decoration:none"><font color="#0D47A1">汽车配件</font><font style="color:#c44536;opacity:0.03975"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.298022;text-align:right">20140630</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.27431;text-align:right">11.55</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603006" style="text-decoration:none">603006.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-8.48%</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.515733;text-align:right">10.57</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.415781;text-align:right">0.9054</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.29708;text-align:right">2.9882</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.574194;text-align:right">0.47</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.379582;text-align:right">25.476</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.578033;text-align:right">50.7565</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.239401;text-align:right">1.8883</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.365936;text-align:right">2.3626</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.209563;text-align:right">3.0399</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.785658;text-align:right">2.649</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.785658;text-align:right">2.649</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.305058;text-align:right">25425.425</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.216098;text-align:right">25425.425</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.445805;text-align:right">7703.8598</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.335762;text-align:right">268746.7423</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.272789;text-align:right">268746.7423</td>
+<td nowrap="nowrap" style="text-align:center">冷链物流:汽车制造概念:特斯拉:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">sell</td>
+</tr>
+<tr>
+<td class="sequence">20</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600101" title="钒涨价:钒电池:天然气:宝能系:成渝特区:新能源:" style="text-decoration:none">明星电力</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	0	0.28%	0%
+QFii重仓：2022-09-30	1	0	0.28%	0.00%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">四川</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/水力发电.html" style="text-decoration:none"><font color="#0D47A1">水力发电</font><font style="color:#c44536;opacity:0.28295"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.281208;text-align:right">19970627</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.299997;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.468185;text-align:right">7.72</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600101" style="text-decoration:none">600101.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">61.39%</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.389733;text-align:right">12.46</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.90102;text-align:right">21.7654</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.91462;text-align:right">31.739</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.419355;text-align:right">0.93</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.20814;text-align:right">32.6127</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.257828;text-align:right">32.6127</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.334197;text-align:right">2.2801</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.357758;text-align:right">2.4017</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.346404;text-align:right">2.4017</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.539943;text-align:right">0.6174</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.539943;text-align:right">0.6174</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.607783;text-align:right">54786.2471</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.776715;text-align:right">54786.2471</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.660882;text-align:right">37570.2847</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.431769;text-align:right">682636.6389</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.599347;text-align:right">682636.6389</td>
+<td nowrap="nowrap" style="text-align:center">钒涨价:钒电池:天然气:宝能系:成渝特区:新能源:</td>
+<td nowrap="nowrap" style="text-align:center">game</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<script type="text/javascript">
+			$(document).ready(function() {
+				var tableObject = $('#tableSort'); //获取id为tableSort的table对象
+				var tbHead = tableObject.children('thead'); //获取table对象下的thead
+				var tbHeadTh = tbHead.find('tr th'); //获取thead下的tr下的th
+				var tbBody = tableObject.children('tbody'); //获取table对象下的tbody
+				var tbBodyTr = tbBody.find('tr'); //获取tbody下的tr
+				var sortIndex = -1; //初始化索引
+				tbHeadTh.each(function() { //遍历thead的tr下的th
+					var thisIndex = tbHeadTh.index($(this)); //获取th所在的列号
+					//鼠标移除和聚焦的效果，不重要
+					$(this).mouseover(function() { //鼠标移开事件
+						tbBodyTr.each(function() { //编列tbody下的tr
+							var tds = $(this).find("td"); //获取列号为参数index的td对象集合
+							$(tds[thisIndex]).addClass("hover");
+						});
+					}).mouseout(function() { //鼠标聚焦时间
+						tbBodyTr.each(function() {
+							var tds = $(this).find("td");
+							$(tds[thisIndex]).removeClass("hover");
+						});
+					});
+					$(this).click(function() { //鼠标点击事件
+						var dataType = $(this).attr("type"); //获取当前点击列的 type
+						checkColumnValue(thisIndex, dataType); //对当前点击的列进行排序 （当前索引，排序类型）
+					});
+				});
+				//显示效果，不重要
+				$("tbody tr").removeClass(); //先移除tbody下tr的所有css类
+				$("tbody tr").mouseover(function() {
+					$(this).addClass("hover");
+				}).mouseout(function() {
+					$(this).removeClass("hover");
+				});
+				//对表格排序
+				function checkColumnValue(index, type) {
+					var trsValue = new Array(); //创建一个新的列表
+					tbBodyTr.each(function() { //遍历所有的tr标签
+						var tds = $(this).find('td'); //查找所有的 td 标签
+						//将当前的点击列 push 到一个新的列表中
+						//包括 当前行的 类型、当前索引的 值，和当前行的值
+						trsValue.push(type + ".separator" + $(tds[index]).html() + ".separator" + $(this)
+					.html());
+						$(this).html(""); //清空当前列
+					});
+					var len = trsValue.length; //获取所有要拍戏的列的长度
+					if (index == sortIndex) { //sortIndex =-1
+						trsValue.reverse(); //???
+					} else {
+						for (var i = 0; i < len; i++) { //遍历所有的行
+							type = trsValue[i].split(".separator")[0]; // 获取要排序的类型
+							for (var j = i + 1; j < len; j++) {
+								value1 = trsValue[i].split(".separator")[1]; //当前值
+								value2 = trsValue[j].split(".separator")[1]; //当前值的下一个
+								if (type == "number") {
+									//js 三元运算  如果 values1 等于 '' （空） 那么，该值就为0，否则 改值为当前值
+									value1 = value1 == "" ? 0 : value1;
+									value2 = value2 == "" ? 0 : value2;
+									//parseFloat() 函数可解析一个字符串，并返回一个浮点数。
+									//该函数指定字符串中的首个字符是否是数字。如果是，则对字符串进行解析，直到到达数字的末端为止，然后以数字返回该数字，而不是作为字符串。
+									//如果字符串的第一个字符不能被转换为数字，那么 parseFloat() 会返回 NaN。
+									if (parseFloat(value1) > parseFloat(value2)) { //如果当前值 大于 下一个值
+										var temp = trsValue[j]; //那么就记住 大 的那个值
+										trsValue[j] = trsValue[i];
+										trsValue[i] = temp;
+									}
+								} else if (type == "ip") {
+									if (ip2int(value1) > ip2int(value2)) {
+										var temp = trsValue[j];
+										trsValue[j] = trsValue[i];
+										trsValue[i] = temp;
+									}
+								} else {
+									//JavaScript localeCompare() 方法 用本地特定的顺序来比较两个字符串。
+									//说明比较结果的数字。
+									// 如果 stringObject 小于 target，则 localeCompare() 返回小于 0 的数。
+									// 如果 stringObject 大于 target，则该方法返回大于 0 的数。
+									// 如果两个字符串相等，或根据本地排序规则没有区别，该方法返回 0。
+									if (value1.localeCompare(value2) > 0) { //该方法不兼容谷歌浏览器
+										var temp = trsValue[j];
+										trsValue[j] = trsValue[i];
+										trsValue[i] = temp;
+									}
+								}
+							}
+						}
+					}
+					for (var i = 0; i < len; i++) {
+						//将排序完的 值 插入到 表格中
+						//:eq(index) 匹配一个给定索引值的元素
+						$("tbody tr:eq(" + i + ")").html(trsValue[i].split(".separator")[2]);
+						//console.log($("tbody tr:eq(" + i + ")").html())
+					}
+					sortIndex = index;
+				}
+				//IP转成整型 ？？？？？
+				function ip2int(ip) {
+					var num = 0;
+					ip = ip.split(".");
+					//Number() 函数把对象的值转换为数字。
+					num = Number(ip[0]) * 256 * 256 * 256 + Number(ip[1]) * 256 * 256 + Number(ip[2]) * 256 + Number(ip[
+						3]);
+					return num;
+				}
+			})
+		</script>
+</body>
+</html>

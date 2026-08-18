@@ -1,0 +1,2987 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>/Users/wangzhenggang/Desktop/dailyWork/cigaarbutt</title>
+<p align="center"><a><font size=6 face="arial">/Users/wangzhenggang/Desktop/dailyWork/cigaarbutt<br>(2025-04-19 08:06:20)</font></a></p>
+		<script src="http://code.jquery.com/jquery-latest.js"></script>
+<style type="text/css">
+		p {
+			width: 1024px;
+			margin: 0 auto;
+			/*p相对屏幕左右居中*/
+		}
+		table {
+			border: solid 0px #666;
+			border-collapse: collapse;
+			width: 100%;
+			cursor: default;
+		}
+		tr {
+			border: solid 1px #E3F2FD;
+			height: 30px;
+		}
+		table thead tr {
+			background-color: #ccc;
+		}
+		td {
+			border: solid 1px #E3F2FD;
+		}
+		th {
+			border: solid 1px #E3F2FD;
+			text-align: center;
+			cursor: pointer;
+		}
+		.sequence {
+		text-align: center;
+	}
+	.hover {
+		background-color: #E3F2FD;
+	}
+</style>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<table id="tableSort" >
+<thead>
+<tr>
+<th bgcolor="#1565C0"></th>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">stock</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">date</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">pe</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">pe_ttm</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">dv</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">close</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">(close-low_1y)/close</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">(high_1y-close)/close</font></td>
+</thead>
+</tr>
+<tr>
+<td class="sequence">1</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002444" title=". 地区：浙江&#10. 行业：轻工机械&#10. 版块：主板&#10. 上市：20100713" style="text-decoration:none">巨星科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">15.1321</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">12.0693</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">2.7998</td>
+<td nowrap="nowrap" style="text-align:right"><a>21.43</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">0%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">56.46%</td>
+</tr>
+<tr>
+<td class="sequence">2</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605369" title=". 地区：浙江&#10. 行业：医疗保健&#10. 版块：主板&#10. 上市：20200916" style="text-decoration:none">拱东医疗</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">35.3926</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">23.801</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.0886</td>
+<td nowrap="nowrap" style="text-align:right"><a>24.51</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">0%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">46.22%</td>
+</tr>
+<tr>
+<td class="sequence">3</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600521" title=". 地区：浙江&#10. 行业：化学制药&#10. 版块：主板&#10. 上市：20030304" style="text-decoration:none">华海药业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">25.2206</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">18.3698</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.3837</td>
+<td nowrap="nowrap" style="text-align:right"><a>13.89</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">0.28%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">44.34%</td>
+</tr>
+<tr>
+<td class="sequence">4</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002332" title=". 地区：浙江&#10. 行业：化学制药&#10. 版块：主板&#10. 上市：20100112" style="text-decoration:none">仙琚制药</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">16.1271</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">14.6075</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.268</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.18</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">0.65%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">50.1%</td>
+</tr>
+<tr>
+<td class="sequence">5</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601966" title=". 地区：山东&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20160706" style="text-decoration:none">玲珑轮胎</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">15.8276</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">10.2716</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">4.2487</td>
+<td nowrap="nowrap" style="text-align:right"><a>15.04</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">1.13%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">37.16%</td>
+</tr>
+<tr>
+<td class="sequence">6</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300832" title=". 地区：深圳&#10. 行业：医疗保健&#10. 版块：创业板&#10. 上市：20200512" style="text-decoration:none">新产业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">24.2892</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">21.9671</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">1.9562</td>
+<td nowrap="nowrap" style="text-align:right"><a>51.12</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">2.17%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">71.75%</td>
+</tr>
+<tr>
+<td class="sequence">7</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601677" title=". 地区：河南&#10. 行业：铝&#10. 版块：主板&#10. 上市：20110919" style="text-decoration:none">明泰铝业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">10.4666</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">8.8259</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.1464</td>
+<td nowrap="nowrap" style="text-align:right"><a>11.34</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">2.29%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38.09%</td>
+</tr>
+<tr>
+<td class="sequence">8</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000683" title=". 地区：内蒙&#10. 行业：化工原料&#10. 版块：主板&#10. 上市：19970131" style="text-decoration:none">远兴能源</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">13.499</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">11.1386</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">5.8807</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.09</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">2.35%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">50.88%</td>
+</tr>
+<tr>
+<td class="sequence">9</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603605" title=". 地区：浙江&#10. 行业：日用化工&#10. 版块：主板&#10. 上市：20171115" style="text-decoration:none">珀莱雅</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">25.9348</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">21.3962</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.1596</td>
+<td nowrap="nowrap" style="text-align:right"><a>78.14</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">2.41%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">54.97%</td>
+</tr>
+<tr>
+<td class="sequence">10</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603871" title=". 地区：北京&#10. 行业：仓储物流&#10. 版块：主板&#10. 上市：20180206" style="text-decoration:none">嘉友国际</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">13.0</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">9.8381</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.7401</td>
+<td nowrap="nowrap" style="text-align:right"><a>13.82</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">2.46%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">69.1%</td>
+</tr>
+<tr>
+<td class="sequence">11</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002475" title=". 地区：深圳&#10. 行业：元器件&#10. 版块：主板&#10. 上市：20100915" style="text-decoration:none">立讯精密</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">19.4937</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">16.8735</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">1.0086</td>
+<td nowrap="nowrap" style="text-align:right"><a>29.46</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">2.64%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">57.26%</td>
+</tr>
+<tr>
+<td class="sequence">12</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600529" title=". 地区：山东&#10. 行业：医疗保健&#10. 版块：主板&#10. 上市：20020603" style="text-decoration:none">山东药玻</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">18.8785</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.6054</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.1717</td>
+<td nowrap="nowrap" style="text-align:right"><a>22.07</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">2.94%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">32.53%</td>
+</tr>
+<tr>
+<td class="sequence">13</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603730" title=". 地区：上海&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20170728" style="text-decoration:none">岱美股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">18.929</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">16.7774</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">4.108</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.49</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">3.33%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">49.13%</td>
+</tr>
+<tr>
+<td class="sequence">14</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601567" title=". 地区：浙江&#10. 行业：电气设备&#10. 版块：主板&#10. 上市：20110615" style="text-decoration:none">三星医疗</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">19.1079</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.3115</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.5011</td>
+<td nowrap="nowrap" style="text-align:right"><a>25.78</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">3.37%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">41.42%</td>
+</tr>
+<tr>
+<td class="sequence">15</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601058" title=". 地区：山东&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20110630" style="text-decoration:none">赛轮轮胎</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">13.1038</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">9.3992</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.5974</td>
+<td nowrap="nowrap" style="text-align:right"><a>12.32</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">3.49%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.22%</td>
+</tr>
+<tr>
+<td class="sequence">16</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605183" title=". 地区：江苏&#10. 行业：化工原料&#10. 版块：主板&#10. 上市：20201207" style="text-decoration:none">确成股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">14.7295</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">12.4824</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.3642</td>
+<td nowrap="nowrap" style="text-align:right"><a>14.61</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">4.31%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">36%</td>
+</tr>
+<tr>
+<td class="sequence">17</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603277" title=". 地区：浙江&#10. 行业：专用机械&#10. 版块：主板&#10. 上市：20170911" style="text-decoration:none">银都股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">16.2167</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">14.2006</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">7.6404</td>
+<td nowrap="nowrap" style="text-align:right"><a>19.51</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">4.4%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">60.78%</td>
+</tr>
+<tr>
+<td class="sequence">18</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605005" title=". 地区：浙江&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20210119" style="text-decoration:none">合兴股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">26.5515</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">22.7718</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.3405</td>
+<td nowrap="nowrap" style="text-align:right"><a>14.92</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">4.55%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.65%</td>
+</tr>
+<tr>
+<td class="sequence">19</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605090" title=". 地区：江西&#10. 行业：供气供热&#10. 版块：主板&#10. 上市：20210525" style="text-decoration:none">九丰能源</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">12.2703</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">9.3731</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.109</td>
+<td nowrap="nowrap" style="text-align:right"><a>24.68</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">4.78%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.36%</td>
+</tr>
+<tr>
+<td class="sequence">20</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ001286" title=". 地区：陕西&#10. 行业：火力发电&#10. 版块：主板&#10. 上市：20230410" style="text-decoration:none">陕西能源</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">13.3379</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">11.9273</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">3.9604</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.09</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">4.84%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">36.85%</td>
+</tr>
+<tr>
+<td class="sequence">21</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002984" title=". 地区：山东&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20200911" style="text-decoration:none">森麒麟</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">15.1478</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">9.8673</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.4991</td>
+<td nowrap="nowrap" style="text-align:right"><a>20.02</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">4.89%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">41.65%</td>
+</tr>
+<tr>
+<td class="sequence">22</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600236" title=". 地区：广西&#10. 行业：水力发电&#10. 版块：主板&#10. 上市：20000323" style="text-decoration:none">桂冠电力</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">41.3424</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">22.4953</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.1882</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.43</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">5.13%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.28%</td>
+</tr>
+<tr>
+<td class="sequence">23</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603556" title=". 地区：浙江&#10. 行业：电器仪表&#10. 版块：主板&#10. 上市：20161110" style="text-decoration:none">海兴电力</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">15.9025</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">14.1373</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.4236</td>
+<td nowrap="nowrap" style="text-align:right"><a>32.13</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">5.16%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">57.14%</td>
+</tr>
+<tr>
+<td class="sequence">24</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300394" title=". 地区：江苏&#10. 行业：通信设备&#10. 版块：创业板&#10. 上市：20150217" style="text-decoration:none">天孚通信</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">49.8657</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">28.7205</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.848</td>
+<td nowrap="nowrap" style="text-align:right"><a>65.7</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">5.28%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">109.58%</td>
+</tr>
+<tr>
+<td class="sequence">25</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000682" title=". 地区：山东&#10. 行业：电气设备&#10. 版块：主板&#10. 上市：19970121" style="text-decoration:none">东方电子</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">23.2081</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.3282</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.2487</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.37</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">5.33%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.57%</td>
+</tr>
+<tr>
+<td class="sequence">26</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601101" title=". 地区：北京&#10. 行业：煤炭开采&#10. 版块：主板&#10. 上市：20100331" style="text-decoration:none">昊华能源</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">9.7202</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">8.8016</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">4.9858</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.02</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">5.41%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">43.3%</td>
+</tr>
+<tr>
+<td class="sequence">27</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603567" title=". 地区：黑龙江&#10. 行业：中成药&#10. 版块：主板&#10. 上市：20150424" style="text-decoration:none">珍宝岛</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">20.9235</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">15.1386</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.9041</td>
+<td nowrap="nowrap" style="text-align:right"><a>10.51</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">5.7%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.64%</td>
+</tr>
+<tr>
+<td class="sequence">28</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000883" title=". 地区：湖北&#10. 行业：水力发电&#10. 版块：主板&#10. 上市：19980519" style="text-decoration:none">湖北能源</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">17.5845</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">12.3391</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.9029</td>
+<td nowrap="nowrap" style="text-align:right"><a>4.73</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">5.91%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">30.23%</td>
+</tr>
+<tr>
+<td class="sequence">29</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301538" title=". 地区：深圳&#10. 行业：塑料&#10. 版块：创业板&#10. 上市：20240320" style="text-decoration:none">骏鼎达</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">24.8207</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">20.8039</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.1309</td>
+<td nowrap="nowrap" style="text-align:right"><a>61.9</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">6.52%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">103.52%</td>
+</tr>
+<tr>
+<td class="sequence">30</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603198" title=". 地区：安徽&#10. 行业：白酒&#10. 版块：主板&#10. 上市：20150528" style="text-decoration:none">迎驾贡酒</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">17.7532</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">15.39</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.5606</td>
+<td nowrap="nowrap" style="text-align:right"><a>50.77</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">6.83%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">43.62%</td>
+</tr>
+<tr>
+<td class="sequence">31</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000537" title=". 地区：天津&#10. 行业：新型电力&#10. 版块：主板&#10. 上市：19931210" style="text-decoration:none">中绿电</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">18.9002</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">16.9216</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.1403</td>
+<td nowrap="nowrap" style="text-align:right"><a>8.41</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">7.37%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">32.22%</td>
+</tr>
+<tr>
+<td class="sequence">32</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002340" title=". 地区：深圳&#10. 行业：小金属&#10. 版块：主板&#10. 上市：20100122" style="text-decoration:none">格林美</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">32.914</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">23.8292</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.3296</td>
+<td nowrap="nowrap" style="text-align:right"><a>6</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">7.5%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.66%</td>
+</tr>
+<tr>
+<td class="sequence">33</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600262" title=". 地区：内蒙&#10. 行业：专用机械&#10. 版块：主板&#10. 上市：20000630" style="text-decoration:none">北方股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">19.9133</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">18.0142</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.512</td>
+<td nowrap="nowrap" style="text-align:right"><a>16.6</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">7.53%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">31.5%</td>
+</tr>
+<tr>
+<td class="sequence">34</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301015" title=". 地区：山东&#10. 行业：医药商业&#10. 版块：创业板&#10. 上市：20210630" style="text-decoration:none">百洋医药</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">15.6491</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">12.7878</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.8996</td>
+<td nowrap="nowrap" style="text-align:right"><a>19.54</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">7.72%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">67.65%</td>
+</tr>
+<tr>
+<td class="sequence">35</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000088" title=". 地区：深圳&#10. 行业：港口&#10. 版块：主板&#10. 上市：19970728" style="text-decoration:none">盐田港</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">21.7676</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">17.9354</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.2331</td>
+<td nowrap="nowrap" style="text-align:right"><a>4.64</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">7.75%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">13.79%</td>
+</tr>
+<tr>
+<td class="sequence">36</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300705" title=". 地区：湖南&#10. 行业：化学制药&#10. 版块：创业板&#10. 上市：20171010" style="text-decoration:none">九典制药</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">22.34</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.1946</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.3478</td>
+<td nowrap="nowrap" style="text-align:right"><a>16.58</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">7.96%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">66.52%</td>
+</tr>
+<tr>
+<td class="sequence">37</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601500" title=". 地区：江苏&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20160919" style="text-decoration:none">通用股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">33.869</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">16.745</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.2128</td>
+<td nowrap="nowrap" style="text-align:right"><a>4.61</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">8.02%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">31.23%</td>
+</tr>
+<tr>
+<td class="sequence">38</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002601" title=". 地区：河南&#10. 行业：化工原料&#10. 版块：主板&#10. 上市：20110715" style="text-decoration:none">龙佰集团</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">12.1517</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">10.7473</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">5.4696</td>
+<td nowrap="nowrap" style="text-align:right"><a>16.43</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">8.03%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.21%</td>
+</tr>
+<tr>
+<td class="sequence">39</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300628" title=". 地区：福建&#10. 行业：通信设备&#10. 版块：创业板&#10. 上市：20170317" style="text-decoration:none">亿联网络</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">21.2813</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.177</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.4266</td>
+<td nowrap="nowrap" style="text-align:right"><a>33.85</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">8.06%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">39.97%</td>
+</tr>
+<tr>
+<td class="sequence">40</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605116" title=". 地区：浙江&#10. 行业：化学制药&#10. 版块：主板&#10. 上市：20200921" style="text-decoration:none">奥锐特</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">29.1363</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">24.7532</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">1.0597</td>
+<td nowrap="nowrap" style="text-align:right"><a>20.76</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">8.09%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">28.94%</td>
+</tr>
+<tr>
+<td class="sequence">41</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603998" title=". 地区：湖南&#10. 行业：中成药&#10. 版块：主板&#10. 上市：20141205" style="text-decoration:none">方盛制药</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">23.0796</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">15.7963</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.5482</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.82</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">8.24%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.01%</td>
+</tr>
+<tr>
+<td class="sequence">42</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600863" title=". 地区：内蒙&#10. 行业：火力发电&#10. 版块：主板&#10. 上市：19940520" style="text-decoration:none">内蒙华电</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">13.1523</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">11.5119</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.5792</td>
+<td nowrap="nowrap" style="text-align:right"><a>4.04</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">8.41%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.81%</td>
+</tr>
+<tr>
+<td class="sequence">43</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603408" title=". 地区：福建&#10. 行业：家居用品&#10. 版块：主板&#10. 上市：20200730" style="text-decoration:none">建霖家居</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">11.7152</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">9.3688</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">5.9919</td>
+<td nowrap="nowrap" style="text-align:right"><a>11.12</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">8.63%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">36.51%</td>
+</tr>
+<tr>
+<td class="sequence">44</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301046" title=". 地区：上海&#10. 行业：建筑工程&#10. 版块：创业板&#10. 上市：20210817" style="text-decoration:none">能辉科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">47.6302</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">35.9646</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.6202</td>
+<td nowrap="nowrap" style="text-align:right"><a>18.2</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">9.23%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.78%</td>
+</tr>
+<tr>
+<td class="sequence">45</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600559" title=". 地区：河北&#10. 行业：白酒&#10. 版块：主板&#10. 上市：20021029" style="text-decoration:none">老白干酒</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">24.6154</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.3903</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.5112</td>
+<td nowrap="nowrap" style="text-align:right"><a>17.92</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">9.31%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.37%</td>
+</tr>
+<tr>
+<td class="sequence">46</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603568" title=". 地区：浙江&#10. 行业：环境保护&#10. 版块：主板&#10. 上市：20150528" style="text-decoration:none">伟明环保</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">16.0106</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">12.671</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.2913</td>
+<td nowrap="nowrap" style="text-align:right"><a>19.24</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">9.56%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.37%</td>
+</tr>
+<tr>
+<td class="sequence">47</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600023" title=". 地区：浙江&#10. 行业：火力发电&#10. 版块：主板&#10. 上市：20131219" style="text-decoration:none">浙能电力</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">11.7022</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">10.5127</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.3937</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.69</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">9.66%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.09%</td>
+</tr>
+<tr>
+<td class="sequence">48</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301301" title=". 地区：新疆&#10. 行业：化学制药&#10. 版块：创业板&#10. 上市：20221227" style="text-decoration:none">川宁生物</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">27.515</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">18.8033</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">1.9325</td>
+<td nowrap="nowrap" style="text-align:right"><a>11.62</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">10.24%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">33.82%</td>
+</tr>
+<tr>
+<td class="sequence">49</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301106" title=". 地区：江苏&#10. 行业：元器件&#10. 版块：创业板&#10. 上市：20220128" style="text-decoration:none">骏成科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">37.5017</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">29.1794</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">1.0913</td>
+<td nowrap="nowrap" style="text-align:right"><a>26.18</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">10.38%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">43.04%</td>
+</tr>
+<tr>
+<td class="sequence">50</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000543" title=". 地区：安徽&#10. 行业：火力发电&#10. 版块：主板&#10. 上市：19931220" style="text-decoration:none">皖能电力</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">12.0518</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">10.0906</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">2.9079</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.6</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">10.65%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">25.65%</td>
+</tr>
+<tr>
+<td class="sequence">51</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603309" title=". 地区：广东&#10. 行业：医疗保健&#10. 版块：主板&#10. 上市：20150302" style="text-decoration:none">维力医疗</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">16.554</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">14.8003</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.6002</td>
+<td nowrap="nowrap" style="text-align:right"><a>10.88</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">10.66%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.96%</td>
+</tr>
+<tr>
+<td class="sequence">52</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600351" title=". 地区：山西&#10. 行业：中成药&#10. 版块：主板&#10. 上市：20020926" style="text-decoration:none">亚宝药业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">20.4123</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">18.4592</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.651</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.82</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">11.16%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.12%</td>
+</tr>
+<tr>
+<td class="sequence">53</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601138" title=". 地区：深圳&#10. 行业：通信设备&#10. 版块：主板&#10. 上市：20180608" style="text-decoration:none">工业富联</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">16.4231</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">14.8836</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.3347</td>
+<td nowrap="nowrap" style="text-align:right"><a>17.4</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">11.26%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">62.12%</td>
+</tr>
+<tr>
+<td class="sequence">54</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000089" title=". 地区：深圳&#10. 行业：机场&#10. 版块：主板&#10. 上市：19980420" style="text-decoration:none">深圳机场</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">34.5851</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">30.9671</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.4948</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.69</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">11.5%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">10.01%</td>
+</tr>
+<tr>
+<td class="sequence">55</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002120" title=". 地区：浙江&#10. 行业：仓储物流&#10. 版块：主板&#10. 上市：20070306" style="text-decoration:none">韵达股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">12.6306</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">10.9839</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.395</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.08</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">11.58%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.09%</td>
+</tr>
+<tr>
+<td class="sequence">56</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603239" title=". 地区：浙江&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20161230" style="text-decoration:none">浙江仙通</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">22.7099</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">18.7161</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.5257</td>
+<td nowrap="nowrap" style="text-align:right"><a>12.67</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">12.15%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.59%</td>
+</tr>
+<tr>
+<td class="sequence">57</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301448" title=". 地区：浙江&#10. 行业：机械基件&#10. 版块：创业板&#10. 上市：20230619" style="text-decoration:none">开创电气</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">39.3065</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">30.4772</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.6073</td>
+<td nowrap="nowrap" style="text-align:right"><a>19.43</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">12.24%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">31.18%</td>
+</tr>
+<tr>
+<td class="sequence">58</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300194" title=". 地区：重庆&#10. 行业：化学制药&#10. 版块：创业板&#10. 上市：20110322" style="text-decoration:none">福安药业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">21.4474</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">17.6576</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.1962</td>
+<td nowrap="nowrap" style="text-align:right"><a>4.18</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">12.67%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.99%</td>
+</tr>
+<tr>
+<td class="sequence">59</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300791" title=". 地区：广东&#10. 行业：医疗保健&#10. 版块：创业板&#10. 上市：20190925" style="text-decoration:none">仙乐健康</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">20.7017</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">17.3312</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.4131</td>
+<td nowrap="nowrap" style="text-align:right"><a>24.52</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">12.92%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">36.62%</td>
+</tr>
+<tr>
+<td class="sequence">60</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603351" title=". 地区：江苏&#10. 行业：化学制药&#10. 版块：主板&#10. 上市：20190130" style="text-decoration:none">威尔药业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">26.3396</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">20.1279</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.3749</td>
+<td nowrap="nowrap" style="text-align:right"><a>21.82</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">12.92%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.47%</td>
+</tr>
+<tr>
+<td class="sequence">61</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000403" title=". 地区：山西&#10. 行业：生物制药&#10. 版块：主板&#10. 上市：19960628" style="text-decoration:none">派林生物</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">27.3148</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">20.177</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.5301</td>
+<td nowrap="nowrap" style="text-align:right"><a>22.87</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">12.94%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.28%</td>
+</tr>
+<tr>
+<td class="sequence">62</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600900" title=". 地区：北京&#10. 行业：水力发电&#10. 版块：主板&#10. 上市：20031118" style="text-decoration:none">长江电力</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">26.2388</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">21.9778</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">2.8073</td>
+<td nowrap="nowrap" style="text-align:right"><a>29.21</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">12.97%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">5.47%</td>
+</tr>
+<tr>
+<td class="sequence">63</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002111" title=". 地区：山东&#10. 行业：航空&#10. 版块：主板&#10. 上市：20070126" style="text-decoration:none">威海广泰</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">42.9233</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">28.9381</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.4329</td>
+<td nowrap="nowrap" style="text-align:right"><a>10.14</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">13.01%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">25.14%</td>
+</tr>
+<tr>
+<td class="sequence">64</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000830" title=". 地区：山东&#10. 行业：化工原料&#10. 版块：主板&#10. 上市：19980807" style="text-decoration:none">鲁西化工</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">26.0146</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">11.2884</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.1698</td>
+<td nowrap="nowrap" style="text-align:right"><a>11.15</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">13.36%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.05%</td>
+</tr>
+<tr>
+<td class="sequence">65</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300415" title=". 地区：广东&#10. 行业：专用机械&#10. 版块：创业板&#10. 上市：20150123" style="text-decoration:none">伊之密</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">18.9648</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">15.2645</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.0361</td>
+<td nowrap="nowrap" style="text-align:right"><a>19.31</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">13.41%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">37.23%</td>
+</tr>
+<tr>
+<td class="sequence">66</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603439" title=". 地区：贵州&#10. 行业：中成药&#10. 版块：主板&#10. 上市：20200428" style="text-decoration:none">贵州三力</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">17.5848</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">15.651</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.5863</td>
+<td nowrap="nowrap" style="text-align:right"><a>12.56</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">13.45%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.05%</td>
+</tr>
+<tr>
+<td class="sequence">67</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002608" title=". 地区：江苏&#10. 行业：火力发电&#10. 版块：主板&#10. 上市：20110810" style="text-decoration:none">江苏国信</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">15.1497</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">8.7797</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.3333</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.5</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">13.46%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">11.33%</td>
+</tr>
+<tr>
+<td class="sequence">68</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603195" title=". 地区：浙江&#10. 行业：家用电器&#10. 版块：主板&#10. 上市：20200206" style="text-decoration:none">公牛集团</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">23.8557</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">21.37</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">2.9935</td>
+<td nowrap="nowrap" style="text-align:right"><a>71.45</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">13.63%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">19.24%</td>
+</tr>
+<tr>
+<td class="sequence">69</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301309" title=". 地区：浙江&#10. 行业：机械基件&#10. 版块：创业板&#10. 上市：20220919" style="text-decoration:none">万得凯</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">22.5319</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">16.0184</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.2815</td>
+<td nowrap="nowrap" style="text-align:right"><a>23.41</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">13.66%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.4%</td>
+</tr>
+<tr>
+<td class="sequence">70</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603823" title=". 地区：浙江&#10. 行业：染料涂料&#10. 版块：主板&#10. 上市：20161220" style="text-decoration:none">百合花</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">33.3534</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">21.9415</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.5419</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.63</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">13.7%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.61%</td>
+</tr>
+<tr>
+<td class="sequence">71</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603380" title=". 地区：江苏&#10. 行业：元器件&#10. 版块：主板&#10. 上市：20170622" style="text-decoration:none">易德龙</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">24.6771</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">19.4851</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.2503</td>
+<td nowrap="nowrap" style="text-align:right"><a>20.5</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">13.95%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">35.17%</td>
+</tr>
+<tr>
+<td class="sequence">72</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600663" title=". 地区：上海&#10. 行业：园区开发&#10. 版块：主板&#10. 上市：19930628" style="text-decoration:none">陆家嘴</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">40.8912</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">29.6567</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">1.9194</td>
+<td nowrap="nowrap" style="text-align:right"><a>8.88</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">14.07%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">30.4%</td>
+</tr>
+<tr>
+<td class="sequence">73</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600897" title=". 地区：福建&#10. 行业：机场&#10. 版块：主板&#10. 上市：19960531" style="text-decoration:none">厦门空港</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">16.8209</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">13.0285</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.8207</td>
+<td nowrap="nowrap" style="text-align:right"><a>14.28</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">14.14%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">9.1%</td>
+</tr>
+<tr>
+<td class="sequence">74</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603298" title=". 地区：浙江&#10. 行业：工程机械&#10. 版块：主板&#10. 上市：20161227" style="text-decoration:none">杭叉集团</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">13.6515</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">11.8135</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">1.9919</td>
+<td nowrap="nowrap" style="text-align:right"><a>17.93</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">14.33%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">28.22%</td>
+</tr>
+<tr>
+<td class="sequence">75</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301262" title=". 地区：山东&#10. 行业：影视音像&#10. 版块：创业板&#10. 上市：20230620" style="text-decoration:none">海看股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">23.1063</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">20.875</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.2676</td>
+<td nowrap="nowrap" style="text-align:right"><a>22.72</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">14.34%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">30.1%</td>
+</tr>
+<tr>
+<td class="sequence">76</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002550" title=". 地区：江苏&#10. 行业：生物制药&#10. 版块：主板&#10. 上市：20110218" style="text-decoration:none">千红制药</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">40.7457</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">25.2394</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.024</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.79</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.19%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.88%</td>
+</tr>
+<tr>
+<td class="sequence">77</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601702" title=". 地区：上海&#10. 行业：铝&#10. 版块：主板&#10. 上市：20200907" style="text-decoration:none">华峰铝业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">18.467</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">15.0475</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.2026</td>
+<td nowrap="nowrap" style="text-align:right"><a>16.63</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.51%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">28.08%</td>
+</tr>
+<tr>
+<td class="sequence">78</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002532" title=". 地区：浙江&#10. 行业：铝&#10. 版块：主板&#10. 上市：20101231" style="text-decoration:none">天山铝业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">15.0822</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">9.1075</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">4.8558</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.15</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.66%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.54%</td>
+</tr>
+<tr>
+<td class="sequence">79</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300834" title=". 地区：广东&#10. 行业：化工原料&#10. 版块：创业板&#10. 上市：20220113" style="text-decoration:none">星辉环材</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">46.9768</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">38.5805</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">1.0007</td>
+<td nowrap="nowrap" style="text-align:right"><a>19.43</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.74%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">13.22%</td>
+</tr>
+<tr>
+<td class="sequence">80</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002128" title=". 地区：内蒙&#10. 行业：铝&#10. 版块：主板&#10. 上市：20070418" style="text-decoration:none">电投能源</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">8.8342</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">7.4949</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">4.0623</td>
+<td nowrap="nowrap" style="text-align:right"><a>17.97</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.8%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.71%</td>
+</tr>
+<tr>
+<td class="sequence">81</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002980" title=". 地区：深圳&#10. 行业：电器仪表&#10. 版块：主板&#10. 上市：20200415" style="text-decoration:none">华盛昌</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">30.5981</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">23.6091</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.4249</td>
+<td nowrap="nowrap" style="text-align:right"><a>24.24</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.8%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.75%</td>
+</tr>
+<tr>
+<td class="sequence">82</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002409" title=". 地区：江苏&#10. 行业：半导体&#10. 版块：主板&#10. 上市：20100525" style="text-decoration:none">雅克科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">45.6315</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">31.1952</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.2239</td>
+<td nowrap="nowrap" style="text-align:right"><a>55.56</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.05%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.67%</td>
+</tr>
+<tr>
+<td class="sequence">83</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603228" title=". 地区：深圳&#10. 行业：元器件&#10. 版块：主板&#10. 上市：20170106" style="text-decoration:none">景旺电子</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">27.1734</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">22.3099</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.6546</td>
+<td nowrap="nowrap" style="text-align:right"><a>27.27</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.17%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">51.55%</td>
+</tr>
+<tr>
+<td class="sequence">84</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603235" title=". 地区：江西&#10. 行业：化学制药&#10. 版块：主板&#10. 上市：20220712" style="text-decoration:none">天新药业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">25.7137</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">21.9505</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.7833</td>
+<td nowrap="nowrap" style="text-align:right"><a>27.95</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.35%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">6.58%</td>
+</tr>
+<tr>
+<td class="sequence">85</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600517" title=". 地区：上海&#10. 行业：多元金融&#10. 版块：主板&#10. 上市：20031010" style="text-decoration:none">国网英大</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">19.7834</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.1976</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.2034</td>
+<td nowrap="nowrap" style="text-align:right"><a>4.72</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.52%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">31.14%</td>
+</tr>
+<tr>
+<td class="sequence">86</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605016" title=". 地区：山东&#10. 行业：食品&#10. 版块：主板&#10. 上市：20210421" style="text-decoration:none">百龙创园</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">29.1621</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">22.5708</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.3468</td>
+<td nowrap="nowrap" style="text-align:right"><a>17.42</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.64%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.73%</td>
+</tr>
+<tr>
+<td class="sequence">87</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300487" title=". 地区：陕西&#10. 行业：化工原料&#10. 版块：创业板&#10. 上市：20150702" style="text-decoration:none">蓝晓科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">31.2586</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">28.1835</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.5475</td>
+<td nowrap="nowrap" style="text-align:right"><a>44.15</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.78%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">40.92%</td>
+</tr>
+<tr>
+<td class="sequence">88</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002615" title=". 地区：浙江&#10. 行业：家居用品&#10. 版块：主板&#10. 上市：20110909" style="text-decoration:none">哈尔斯</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">12.9922</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">10.0866</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.4229</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.96</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.81%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">40.37%</td>
+</tr>
+<tr>
+<td class="sequence">89</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002753" title=". 地区：山西&#10. 行业：化工原料&#10. 版块：主板&#10. 上市：20150519" style="text-decoration:none">永东股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">23.3511</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">19.0634</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.1458</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.3</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.82%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">12.69%</td>
+</tr>
+<tr>
+<td class="sequence">90</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600578" title=". 地区：北京&#10. 行业：火力发电&#10. 版块：主板&#10. 上市：20020510" style="text-decoration:none">京能电力</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">27.1367</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.2686</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">2.9494</td>
+<td nowrap="nowrap" style="text-align:right"><a>3.56</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.85%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">7.86%</td>
+</tr>
+<tr>
+<td class="sequence">91</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605500" title=". 地区：浙江&#10. 行业：造纸&#10. 版块：主板&#10. 上市：20201222" style="text-decoration:none">森林包装</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">18.3548</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">14.5436</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.1521</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.97</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.92%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.2%</td>
+</tr>
+<tr>
+<td class="sequence">92</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301042" title=". 地区：广东&#10. 行业：IT设备&#10. 版块：创业板&#10. 上市：20210805" style="text-decoration:none">安联锐视</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">24.3726</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">22.0082</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">6.6009</td>
+<td nowrap="nowrap" style="text-align:right"><a>32.33</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.98%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.74%</td>
+</tr>
+<tr>
+<td class="sequence">93</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300577" title=". 地区：安徽&#10. 行业：纺织&#10. 版块：创业板&#10. 上市：20161221" style="text-decoration:none">开润股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">42.9305</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">15.7561</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.1502</td>
+<td nowrap="nowrap" style="text-align:right"><a>20.7</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">17%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">40.72%</td>
+</tr>
+<tr>
+<td class="sequence">94</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603299" title=". 地区：江苏&#10. 行业：食品&#10. 版块：主板&#10. 上市：20151231" style="text-decoration:none">苏盐井神</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">11.3521</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">9.8584</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">3.9648</td>
+<td nowrap="nowrap" style="text-align:right"><a>10.72</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">17.16%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">11.28%</td>
+</tr>
+<tr>
+<td class="sequence">95</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300187" title=". 地区：湖南&#10. 行业：环境保护&#10. 版块：创业板&#10. 上市：20110308" style="text-decoration:none">永清环保</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">38.2458</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">31.448</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.2685</td>
+<td nowrap="nowrap" style="text-align:right"><a>4.73</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">17.33%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.67%</td>
+</tr>
+<tr>
+<td class="sequence">96</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000875" title=". 地区：吉林&#10. 行业：火力发电&#10. 版块：主板&#10. 上市：20020926" style="text-decoration:none">吉电股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">21.0029</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">15.4334</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.711</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.26</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">17.68%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.43%</td>
+</tr>
+<tr>
+<td class="sequence">97</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600489" title=". 地区：北京&#10. 行业：黄金&#10. 版块：主板&#10. 上市：20030814" style="text-decoration:none">中金黄金</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">23.7168</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">19.901</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">2.7591</td>
+<td nowrap="nowrap" style="text-align:right"><a>14.57</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">17.91%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.96%</td>
+</tr>
+<tr>
+<td class="sequence">98</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600531" title=". 地区：河南&#10. 行业：铅锌&#10. 版块：主板&#10. 上市：20020730" style="text-decoration:none">豫光金铅</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">12.3431</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">11.0753</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.4316</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.58</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">17.93%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.84%</td>
+</tr>
+<tr>
+<td class="sequence">99</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000913" title=". 地区：浙江&#10. 行业：摩托车&#10. 版块：主板&#10. 上市：19990514" style="text-decoration:none">钱江摩托</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">18.4305</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.4202</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.804</td>
+<td nowrap="nowrap" style="text-align:right"><a>16.24</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.04%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.93%</td>
+</tr>
+<tr>
+<td class="sequence">100</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603291" title=". 地区：江苏&#10. 行业：水务&#10. 版块：主板&#10. 上市：20230327" style="text-decoration:none">联合水务</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">29.4077</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">25.7679</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.6712</td>
+<td nowrap="nowrap" style="text-align:right"><a>11.07</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.06%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">44.35%</td>
+</tr>
+<tr>
+<td class="sequence">101</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600052" title=". 地区：浙江&#10. 行业：供气供热&#10. 版块：主板&#10. 上市：19970415" style="text-decoration:none">东望时代</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">30.4092</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">23.0272</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.1705</td>
+<td nowrap="nowrap" style="text-align:right"><a>4.08</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.13%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">30.14%</td>
+</tr>
+<tr>
+<td class="sequence">102</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600285" title=". 地区：河南&#10. 行业：中成药&#10. 版块：主板&#10. 上市：20001018" style="text-decoration:none">羚锐制药</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">22.9198</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">19.2675</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.4648</td>
+<td nowrap="nowrap" style="text-align:right"><a>22.96</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.24%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">14.54%</td>
+</tr>
+<tr>
+<td class="sequence">103</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ003023" title=". 地区：四川&#10. 行业：家用电器&#10. 版块：主板&#10. 上市：20201211" style="text-decoration:none">彩虹集团</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">18.5221</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">16.7635</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.1882</td>
+<td nowrap="nowrap" style="text-align:right"><a>18.28</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.27%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.49%</td>
+</tr>
+<tr>
+<td class="sequence">104</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603218" title=". 地区：浙江&#10. 行业：电气设备&#10. 版块：主板&#10. 上市：20161228" style="text-decoration:none">日月股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">24.2067</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">18.3514</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.4508</td>
+<td nowrap="nowrap" style="text-align:right"><a>11.31</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.3%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.66%</td>
+</tr>
+<tr>
+<td class="sequence">105</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002966" title=". 地区：江苏&#10. 行业：银行&#10. 版块：主板&#10. 上市：20190802" style="text-decoration:none">苏州银行</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">7.7351</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">7.0218</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">6.1343</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.96</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.34%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">3.14%</td>
+</tr>
+<tr>
+<td class="sequence">106</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603323" title=". 地区：江苏&#10. 行业：银行&#10. 版块：主板&#10. 上市：20161129" style="text-decoration:none">苏农银行</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">5.4127</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">4.8972</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.4429</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.14</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.67%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">7%</td>
+</tr>
+<tr>
+<td class="sequence">107</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002996" title=". 地区：重庆&#10. 行业：铝&#10. 版块：主板&#10. 上市：20200828" style="text-decoration:none">顺博合金</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">32.0387</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">19.5006</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.2863</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.98</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.72%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.9%</td>
+</tr>
+<tr>
+<td class="sequence">108</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002073" title=". 地区：山东&#10. 行业：专用机械&#10. 版块：主板&#10. 上市：20061018" style="text-decoration:none">软控股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">23.2818</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.6126</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.3077</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.61</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.79%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.55%</td>
+</tr>
+<tr>
+<td class="sequence">109</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603111" title=". 地区：江苏&#10. 行业：运输设备&#10. 版块：主板&#10. 上市：20140801" style="text-decoration:none">康尼机电</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">15.3584</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">13.1261</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.3472</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.17</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.8%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.52%</td>
+</tr>
+<tr>
+<td class="sequence">110</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603817" title=". 地区：福建&#10. 行业：环境保护&#10. 版块：主板&#10. 上市：20170220" style="text-decoration:none">海峡环保</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">21.6068</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">17.5003</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.7136</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.47</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.82%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">14.99%</td>
+</tr>
+<tr>
+<td class="sequence">111</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603726" title=". 地区：浙江&#10. 行业：家用电器&#10. 版块：主板&#10. 上市：20160421" style="text-decoration:none">朗迪集团</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">24.6231</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">17.3636</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.7253</td>
+<td nowrap="nowrap" style="text-align:right"><a>14.53</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.92%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">33.99%</td>
+</tr>
+<tr>
+<td class="sequence">112</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000596" title=". 地区：安徽&#10. 行业：白酒&#10. 版块：主板&#10. 上市：19960927" style="text-decoration:none">古井贡酒</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">19.8693</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.537</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.6087</td>
+<td nowrap="nowrap" style="text-align:right"><a>172.5</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.97%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">45.17%</td>
+</tr>
+<tr>
+<td class="sequence">113</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301303" title=". 地区：上海&#10. 行业：电器仪表&#10. 版块：创业板&#10. 上市：20230220" style="text-decoration:none">真兰仪表</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">16.4488</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">14.5242</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">2.7712</td>
+<td nowrap="nowrap" style="text-align:right"><a>12.63</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">19.16%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">31.67%</td>
+</tr>
+<tr>
+<td class="sequence">114</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000030" title=". 地区：吉林&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：19930929" style="text-decoration:none">富奥股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">15.3656</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">13.9408</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.63</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.33</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">19.32%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.69%</td>
+</tr>
+<tr>
+<td class="sequence">115</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603201" title=". 地区：江苏&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20220729" style="text-decoration:none">常润股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">11.9284</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">10.5963</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.3678</td>
+<td nowrap="nowrap" style="text-align:right"><a>15.82</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">19.4%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38.49%</td>
+</tr>
+<tr>
+<td class="sequence">116</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300360" title=". 地区：浙江&#10. 行业：电器仪表&#10. 版块：创业板&#10. 上市：20140121" style="text-decoration:none">炬华科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">13.4793</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">11.5836</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">4.3672</td>
+<td nowrap="nowrap" style="text-align:right"><a>15.92</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">19.59%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.08%</td>
+</tr>
+<tr>
+<td class="sequence">117</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605555" title=". 地区：浙江&#10. 行业：家用电器&#10. 版块：主板&#10. 上市：20211021" style="text-decoration:none">德昌股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">21.8552</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">19.5393</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.8509</td>
+<td nowrap="nowrap" style="text-align:right"><a>18.91</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">19.61%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">58.11%</td>
+</tr>
+<tr>
+<td class="sequence">118</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002673" title=". 地区：陕西&#10. 行业：证券&#10. 版块：主板&#10. 上市：20120503" style="text-decoration:none">西部证券</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">28.2966</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">23.6746</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.355</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.38</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">19.64%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">42.41%</td>
+</tr>
+<tr>
+<td class="sequence">119</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300724" title=". 地区：深圳&#10. 行业：专用机械&#10. 版块：创业板&#10. 上市：20180810" style="text-decoration:none">捷佳伟创</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">11.3857</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">7.6423</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.241</td>
+<td nowrap="nowrap" style="text-align:right"><a>53.49</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">19.7%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">53.86%</td>
+</tr>
+<tr>
+<td class="sequence">120</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600312" title=". 地区：河南&#10. 行业：电气设备&#10. 版块：主板&#10. 上市：20010221" style="text-decoration:none">平高电气</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">22.9033</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.3468</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.0266</td>
+<td nowrap="nowrap" style="text-align:right"><a>17.27</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">19.74%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.07%</td>
+</tr>
+<tr>
+<td class="sequence">121</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002736" title=". 地区：深圳&#10. 行业：证券&#10. 版块：主板&#10. 上市：20141229" style="text-decoration:none">国信证券</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">14.9407</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">11.6867</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.7027</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.99</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">19.91%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">31.03%</td>
+</tr>
+<tr>
+<td class="sequence">122</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600182" title=". 地区：黑龙江&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：19990507" style="text-decoration:none">S佳通</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">27.8509</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">24.4005</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.8012</td>
+<td nowrap="nowrap" style="text-align:right"><a>14.99</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.14%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.14%</td>
+</tr>
+<tr>
+<td class="sequence">123</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002722" title=". 地区：江苏&#10. 行业：钢加工&#10. 版块：主板&#10. 上市：20140128" style="text-decoration:none">物产金轮</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">22.0333</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">18.5029</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.4178</td>
+<td nowrap="nowrap" style="text-align:right"><a>13.4</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.29%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">30.52%</td>
+</tr>
+<tr>
+<td class="sequence">124</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301603" title=". 地区：广东&#10. 行业：机床制造&#10. 版块：创业板&#10. 上市：20240710" style="text-decoration:none">乔锋智能</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">30.269</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">25.6952</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.8868</td>
+<td nowrap="nowrap" style="text-align:right"><a>42.4</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.33%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">42.85%</td>
+</tr>
+<tr>
+<td class="sequence">125</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601965" title=". 地区：重庆&#10. 行业：汽车服务&#10. 版块：主板&#10. 上市：20120611" style="text-decoration:none">中国汽研</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">22.8809</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.6543</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.7535</td>
+<td nowrap="nowrap" style="text-align:right"><a>18.82</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.45%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">4.99%</td>
+</tr>
+<tr>
+<td class="sequence">126</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301429" title=". 地区：安徽&#10. 行业：其他建材&#10. 版块：创业板&#10. 上市：20230417" style="text-decoration:none">森泰股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">40.8624</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">29.7194</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.5431</td>
+<td nowrap="nowrap" style="text-align:right"><a>16.46</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.59%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">14.88%</td>
+</tr>
+<tr>
+<td class="sequence">127</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601899" title=". 地区：福建&#10. 行业：铜&#10. 版块：主板&#10. 上市：20080425" style="text-decoration:none">紫金矿业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">14.777</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">13.1718</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.6835</td>
+<td nowrap="nowrap" style="text-align:right"><a>17.82</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.59%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">7.07%</td>
+</tr>
+<tr>
+<td class="sequence">128</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600958" title=". 地区：上海&#10. 行业：证券&#10. 版块：主板&#10. 上市：20150323" style="text-decoration:none">东方证券</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">23.1297</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">19.8692</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.4556</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.12</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.61%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">33.11%</td>
+</tr>
+<tr>
+<td class="sequence">129</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002752" title=". 地区：福建&#10. 行业：广告包装&#10. 版块：主板&#10. 上市：20150422" style="text-decoration:none">昇兴股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">15.7811</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">13.0977</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.8587</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.38</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.81%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">32.71%</td>
+</tr>
+<tr>
+<td class="sequence">130</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301359" title=". 地区：浙江&#10. 行业：元器件&#10. 版块：创业板&#10. 上市：20221109" style="text-decoration:none">东南电子</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">49.5547</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">44.2259</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.2173</td>
+<td nowrap="nowrap" style="text-align:right"><a>22.55</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.84%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">28.07%</td>
+</tr>
+<tr>
+<td class="sequence">131</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002588" title=". 地区：山东&#10. 行业：农药化肥&#10. 版块：主板&#10. 上市：20110610" style="text-decoration:none">史丹利</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">13.0519</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">11.6449</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.6396</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.94</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.03%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">4.15%</td>
+</tr>
+<tr>
+<td class="sequence">132</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603681" title=". 地区：上海&#10. 行业：化工原料&#10. 版块：主板&#10. 上市：20190326" style="text-decoration:none">永冠新材</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">28.9041</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">14.862</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.1533</td>
+<td nowrap="nowrap" style="text-align:right"><a>12.51</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.26%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.14%</td>
+</tr>
+<tr>
+<td class="sequence">133</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601566" title=". 地区：福建&#10. 行业：服饰&#10. 版块：主板&#10. 上市：20110530" style="text-decoration:none">九牧王</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">25.0001</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.7834</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.6058</td>
+<td nowrap="nowrap" style="text-align:right"><a>8.32</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.27%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.79%</td>
+</tr>
+<tr>
+<td class="sequence">134</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600642" title=". 地区：上海&#10. 行业：火力发电&#10. 版块：主板&#10. 上市：19930416" style="text-decoration:none">申能股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">12.9475</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">10.5714</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">4.3718</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.15</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.31%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">4.15%</td>
+</tr>
+<tr>
+<td class="sequence">135</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600031" title=". 地区：北京&#10. 行业：工程机械&#10. 版块：主板&#10. 上市：20030703" style="text-decoration:none">三一重工</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">35.6782</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">30.2048</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.1528</td>
+<td nowrap="nowrap" style="text-align:right"><a>19.06</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.35%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">7.76%</td>
+</tr>
+<tr>
+<td class="sequence">136</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002500" title=". 地区：山西&#10. 行业：证券&#10. 版块：主板&#10. 上市：20101115" style="text-decoration:none">山西证券</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">32.7258</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">24.8862</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.4779</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.65</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.41%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.78%</td>
+</tr>
+<tr>
+<td class="sequence">137</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002835" title=". 地区：深圳&#10. 行业：IT设备&#10. 版块：主板&#10. 上市：20161228" style="text-decoration:none">同为股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">23.7429</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">17.1455</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.2843</td>
+<td nowrap="nowrap" style="text-align:right"><a>16.29</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.48%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">45.3%</td>
+</tr>
+<tr>
+<td class="sequence">138</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600064" title=". 地区：江苏&#10. 行业：园区开发&#10. 版块：主板&#10. 上市：19970506" style="text-decoration:none">南京高科</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">7.7303</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">6.9775</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">4.0172</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.97</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.52%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.52%</td>
+</tr>
+<tr>
+<td class="sequence">139</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ003019" title=". 地区：福建&#10. 行业：元器件&#10. 版块：主板&#10. 上市：20201117" style="text-decoration:none">宸展光电</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">25.8765</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">21.2836</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.56</td>
+<td nowrap="nowrap" style="text-align:right"><a>26.4</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.59%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">44.16%</td>
+</tr>
+<tr>
+<td class="sequence">140</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605169" title=". 地区：新疆&#10. 行业：供气供热&#10. 版块：主板&#10. 上市：20201030" style="text-decoration:none">洪通燃气</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">17.6599</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">12.8961</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.0765</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.56</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.65%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">17.57%</td>
+</tr>
+<tr>
+<td class="sequence">141</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603650" title=". 地区：上海&#10. 行业：化工原料&#10. 版块：主板&#10. 上市：20180627" style="text-decoration:none">彤程新材</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">47.0243</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">38.6121</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.6225</td>
+<td nowrap="nowrap" style="text-align:right"><a>31.92</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.67%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.75%</td>
+</tr>
+<tr>
+<td class="sequence">142</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601877" title=". 地区：浙江&#10. 行业：电气设备&#10. 版块：主板&#10. 上市：20100121" style="text-decoration:none">正泰电器</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">12.7499</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">11.2099</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.5149</td>
+<td nowrap="nowrap" style="text-align:right"><a>21.87</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.85%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.82%</td>
+</tr>
+<tr>
+<td class="sequence">143</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603786" title=". 地区：上海&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20191015" style="text-decoration:none">科博达</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">36.5887</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">29.3068</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">1.0876</td>
+<td nowrap="nowrap" style="text-align:right"><a>55.17</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">36.84%</td>
+</tr>
+<tr>
+<td class="sequence">144</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603158" title=". 地区：江苏&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20150320" style="text-decoration:none">腾龙股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">20.7217</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">13.8711</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">1.9278</td>
+<td nowrap="nowrap" style="text-align:right"><a>8.21</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.04%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">32.27%</td>
+</tr>
+<tr>
+<td class="sequence">145</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603676" title=". 地区：西藏&#10. 行业：化学制药&#10. 版块：主板&#10. 上市：20170721" style="text-decoration:none">卫信康</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">18.9911</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.4523</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.7859</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.34</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.48%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.84%</td>
+</tr>
+<tr>
+<td class="sequence">146</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300303" title=". 地区：深圳&#10. 行业：半导体&#10. 版块：创业板&#10. 上市：20120319" style="text-decoration:none">聚飞光电</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">34.8933</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">23.6944</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.646</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.7</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.63%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">44.91%</td>
+</tr>
+<tr>
+<td class="sequence">147</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300916" title=". 地区：深圳&#10. 行业：元器件&#10. 版块：创业板&#10. 上市：20201202" style="text-decoration:none">朗特智能</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">35.2053</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">25.1935</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.1359</td>
+<td nowrap="nowrap" style="text-align:right"><a>26.41</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.64%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.23%</td>
+</tr>
+<tr>
+<td class="sequence">148</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600356" title=". 地区：黑龙江&#10. 行业：造纸&#10. 版块：主板&#10. 上市：20010419" style="text-decoration:none">恒丰纸业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">16.2797</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">14.0423</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.8437</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.42</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.64%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.9%</td>
+</tr>
+<tr>
+<td class="sequence">149</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600458" title=". 地区：湖南&#10. 行业：塑料&#10. 版块：主板&#10. 上市：20021219" style="text-decoration:none">时代新材</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">23.9547</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.7937</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.649</td>
+<td nowrap="nowrap" style="text-align:right"><a>11.22</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.72%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">30.03%</td>
+</tr>
+<tr>
+<td class="sequence">150</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000783" title=". 地区：湖北&#10. 行业：证券&#10. 版块：主板&#10. 上市：19970731" style="text-decoration:none">长江证券</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">21.6812</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">18.2487</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">1.9769</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.07</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.73%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">30.8%</td>
+</tr>
+<tr>
+<td class="sequence">151</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000685" title=". 地区：广东&#10. 行业：水务&#10. 版块：主板&#10. 上市：19970123" style="text-decoration:none">中山公用</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">13.0083</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">10.841</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.3329</td>
+<td nowrap="nowrap" style="text-align:right"><a>8.53</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.74%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">11.84%</td>
+</tr>
+<tr>
+<td class="sequence">152</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000902" title=". 地区：湖北&#10. 行业：农药化肥&#10. 版块：主板&#10. 上市：19990408" style="text-decoration:none">新洋丰</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">14.3509</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">13.0279</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.1739</td>
+<td nowrap="nowrap" style="text-align:right"><a>13.8</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.75%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">0.94%</td>
+</tr>
+<tr>
+<td class="sequence">153</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301345" title=". 地区：浙江&#10. 行业：摩托车&#10. 版块：创业板&#10. 上市：20230321" style="text-decoration:none">涛涛车业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">21.4259</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">13.8861</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.718</td>
+<td nowrap="nowrap" style="text-align:right"><a>55.32</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.77%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">32.23%</td>
+</tr>
+<tr>
+<td class="sequence">154</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300743" title=". 地区：浙江&#10. 行业：IT设备&#10. 版块：创业板&#10. 上市：20180427" style="text-decoration:none">天地数码</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">40.266</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">24.9528</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.3435</td>
+<td nowrap="nowrap" style="text-align:right"><a>14.6</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.8%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.63%</td>
+</tr>
+<tr>
+<td class="sequence">155</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ001230" title=". 地区：安徽&#10. 行业：环境保护&#10. 版块：主板&#10. 上市：20220715" style="text-decoration:none">劲旅环境</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">17.9073</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">15.1454</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.67</td>
+<td nowrap="nowrap" style="text-align:right"><a>17.35</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.93%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.49%</td>
+</tr>
+<tr>
+<td class="sequence">156</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002228" title=". 地区：福建&#10. 行业：广告包装&#10. 版块：主板&#10. 上市：20080508" style="text-decoration:none">合兴包装</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">34.4255</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">27.7975</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">3.9508</td>
+<td nowrap="nowrap" style="text-align:right"><a>2.97</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.23%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">14.14%</td>
+</tr>
+<tr>
+<td class="sequence">157</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603321" title=". 地区：浙江&#10. 行业：运输设备&#10. 版块：主板&#10. 上市：20170915" style="text-decoration:none">梅轮电梯</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">26.9312</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.3679</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.0407</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.18</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.25%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">12.11%</td>
+</tr>
+<tr>
+<td class="sequence">158</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300610" title=". 地区：江苏&#10. 行业：化工原料&#10. 版块：创业板&#10. 上市：20170213" style="text-decoration:none">晨化股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">35.4984</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">26.395</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.7838</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.99</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.32%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.31%</td>
+</tr>
+<tr>
+<td class="sequence">159</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000404" title=". 地区：江西&#10. 行业：家用电器&#10. 版块：主板&#10. 上市：19960619" style="text-decoration:none">长虹华意</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">12.9721</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">10.1459</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.7037</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.75</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.55%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.22%</td>
+</tr>
+<tr>
+<td class="sequence">160</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002267" title=". 地区：陕西&#10. 行业：供气供热&#10. 版块：主板&#10. 上市：20080813" style="text-decoration:none">陕天然气</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">16.8152</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">12.0282</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">4.8603</td>
+<td nowrap="nowrap" style="text-align:right"><a>8.23</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.69%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">3.52%</td>
+</tr>
+<tr>
+<td class="sequence">161</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301395" title=". 地区：广东&#10. 行业：化工原料&#10. 版块：创业板&#10. 上市：20230703" style="text-decoration:none">仁信新材</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">42.0015</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">37.5425</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">6.1843</td>
+<td nowrap="nowrap" style="text-align:right"><a>11.55</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.8%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">22.59%</td>
+</tr>
+<tr>
+<td class="sequence">162</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300906" title=". 地区：江西&#10. 行业：运输设备&#10. 版块：创业板&#10. 上市：20201105" style="text-decoration:none">日月明</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">31.0852</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">26.8155</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.1222</td>
+<td nowrap="nowrap" style="text-align:right"><a>23.56</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.15%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">25.33%</td>
+</tr>
+<tr>
+<td class="sequence">163</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002422" title=". 地区：四川&#10. 行业：化学制药&#10. 版块：主板&#10. 上市：20100603" style="text-decoration:none">科伦药业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">22.239</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">18.4301</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">3.0873</td>
+<td nowrap="nowrap" style="text-align:right"><a>34.18</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.16%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">8.25%</td>
+</tr>
+<tr>
+<td class="sequence">164</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000655" title=". 地区：山东&#10. 行业：普钢&#10. 版块：主板&#10. 上市：19961128" style="text-decoration:none">金岭矿业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">19.0893</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">16.8552</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">2.9052</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.54</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.31%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">10.24%</td>
+</tr>
+<tr>
+<td class="sequence">165</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600032" title=". 地区：浙江&#10. 行业：新型电力&#10. 版块：主板&#10. 上市：20210525" style="text-decoration:none">浙江新能</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">33.3581</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">29.2347</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.4483</td>
+<td nowrap="nowrap" style="text-align:right"><a>8.7</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.36%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">4.13%</td>
+</tr>
+<tr>
+<td class="sequence">166</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600509" title=". 地区：新疆&#10. 行业：火力发电&#10. 版块：主板&#10. 上市：20020228" style="text-decoration:none">天富能源</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">19.8074</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.5322</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.549</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.21</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.47%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.73%</td>
+</tr>
+<tr>
+<td class="sequence">167</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600268" title=". 地区：江苏&#10. 行业：电气设备&#10. 版块：主板&#10. 上市：19991118" style="text-decoration:none">国电南自</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">30.3664</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.2254</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.1064</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.78</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.77%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">14.89%</td>
+</tr>
+<tr>
+<td class="sequence">168</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605117" title=". 地区：浙江&#10. 行业：电气设备&#10. 版块：主板&#10. 上市：20210420" style="text-decoration:none">德业股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">30.4214</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">18.4595</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">3.0789</td>
+<td nowrap="nowrap" style="text-align:right"><a>84.35</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.97%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.12%</td>
+</tr>
+<tr>
+<td class="sequence">169</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301219" title=". 地区：江西&#10. 行业：小金属&#10. 版块：创业板&#10. 上市：20220317" style="text-decoration:none">腾远钴业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">35.6085</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">17.8451</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.2286</td>
+<td nowrap="nowrap" style="text-align:right"><a>45.68</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">25.02%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">36.73%</td>
+</tr>
+<tr>
+<td class="sequence">170</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301233" title=". 地区：四川&#10. 行业：汽车配件&#10. 版块：创业板&#10. 上市：20220706" style="text-decoration:none">盛帮股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">34.8626</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">25.9368</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">1.0047</td>
+<td nowrap="nowrap" style="text-align:right"><a>43.37</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">25.08%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.18%</td>
+</tr>
+<tr>
+<td class="sequence">171</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002026" title=". 地区：山东&#10. 行业：机械基件&#10. 版块：主板&#10. 上市：20040727" style="text-decoration:none">山东威达</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">26.3576</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">16.746</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.8288</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.84</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">25.2%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">31.4%</td>
+</tr>
+<tr>
+<td class="sequence">172</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000680" title=". 地区：山东&#10. 行业：工程机械&#10. 版块：主板&#10. 上市：19970122" style="text-decoration:none">山推股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">16.916</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">13.8171</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.7381</td>
+<td nowrap="nowrap" style="text-align:right"><a>8.63</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">25.26%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.68%</td>
+</tr>
+<tr>
+<td class="sequence">173</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603788" title=". 地区：浙江&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20150120" style="text-decoration:none">宁波高发</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">19.7771</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">15.7815</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">4.1609</td>
+<td nowrap="nowrap" style="text-align:right"><a>14.42</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">25.31%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">49.79%</td>
+</tr>
+<tr>
+<td class="sequence">174</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603173" title=". 地区：浙江&#10. 行业：机械基件&#10. 版块：主板&#10. 上市：20230130" style="text-decoration:none">福斯达</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">19.1685</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">14.3449</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.6157</td>
+<td nowrap="nowrap" style="text-align:right"><a>22.9</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">25.41%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.06%</td>
+</tr>
+<tr>
+<td class="sequence">175</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603885" title=". 地区：上海&#10. 行业：空运&#10. 版块：主板&#10. 上市：20150527" style="text-decoration:none">吉祥航空</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">39.0744</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">33.0337</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.1887</td>
+<td nowrap="nowrap" style="text-align:right"><a>13.35</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">25.61%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">14.45%</td>
+</tr>
+<tr>
+<td class="sequence">176</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300881" title=". 地区：江苏&#10. 行业：钢加工&#10. 版块：创业板&#10. 上市：20200901" style="text-decoration:none">盛德鑫泰</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">27.3028</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">13.6542</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.8388</td>
+<td nowrap="nowrap" style="text-align:right"><a>29.91</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.07%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.91%</td>
+</tr>
+<tr>
+<td class="sequence">177</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ003003" title=". 地区：广东&#10. 行业：广告包装&#10. 版块：主板&#10. 上市：20200921" style="text-decoration:none">天元股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">33.9976</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">24.2895</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">1.0287</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.64</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.24%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.25%</td>
+</tr>
+<tr>
+<td class="sequence">178</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ003025" title=". 地区：浙江&#10. 行业：机床制造&#10. 版块：主板&#10. 上市：20201211" style="text-decoration:none">思进智能</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">37.6801</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">19.8704</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.287</td>
+<td nowrap="nowrap" style="text-align:right"><a>15.54</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.44%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.97%</td>
+</tr>
+<tr>
+<td class="sequence">179</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603192" title=". 地区：上海&#10. 行业：化工原料&#10. 版块：主板&#10. 上市：20180828" style="text-decoration:none">汇得科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">36.9039</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">26.9745</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">1.0589</td>
+<td nowrap="nowrap" style="text-align:right"><a>16.7</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.46%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">12.63%</td>
+</tr>
+<tr>
+<td class="sequence">180</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000700" title=". 地区：江苏&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：19970228" style="text-decoration:none">模塑科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">13.2867</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">10.3744</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.6769</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.5</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.61%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.3%</td>
+</tr>
+<tr>
+<td class="sequence">181</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601555" title=". 地区：江苏&#10. 行业：证券&#10. 版块：主板&#10. 上市：20111212" style="text-decoration:none">东吴证券</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">18.7875</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">15.8961</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.4742</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.57</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.68%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">21.26%</td>
+</tr>
+<tr>
+<td class="sequence">182</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600216" title=". 地区：浙江&#10. 行业：化学制药&#10. 版块：主板&#10. 上市：19991021" style="text-decoration:none">浙江医药</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">28.7614</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">12.6356</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.1673</td>
+<td nowrap="nowrap" style="text-align:right"><a>12.85</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.69%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">45.83%</td>
+</tr>
+<tr>
+<td class="sequence">183</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601838" title=". 地区：四川&#10. 行业：银行&#10. 版块：主板&#10. 上市：20180131" style="text-decoration:none">成都银行</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">6.3806</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">5.7894</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.593</td>
+<td nowrap="nowrap" style="text-align:right"><a>17.57</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.69%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">0.11%</td>
+</tr>
+<tr>
+<td class="sequence">184</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ001282" title=". 地区：安徽&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20230524" style="text-decoration:none">三联锻造</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">28.089</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">24.4287</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.5219</td>
+<td nowrap="nowrap" style="text-align:right"><a>22.2</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.2%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">47.74%</td>
+</tr>
+<tr>
+<td class="sequence">185</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301503" title=". 地区：广东&#10. 行业：IT设备&#10. 版块：创业板&#10. 上市：20230717" style="text-decoration:none">智迪科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">41.5948</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">32.4603</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.6092</td>
+<td nowrap="nowrap" style="text-align:right"><a>34.8</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.21%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38.79%</td>
+</tr>
+<tr>
+<td class="sequence">186</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301028" title=". 地区：福建&#10. 行业：专用机械&#10. 版块：创业板&#10. 上市：20210720" style="text-decoration:none">东亚机械</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">24.9139</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">18.9264</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.8727</td>
+<td nowrap="nowrap" style="text-align:right"><a>10.64</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.34%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">33.17%</td>
+</tr>
+<tr>
+<td class="sequence">187</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002538" title=". 地区：安徽&#10. 行业：农药化肥&#10. 版块：主板&#10. 上市：20110118" style="text-decoration:none">司尔特</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">40.9663</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.531</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">4.1026</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.85</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.86%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.44%</td>
+</tr>
+<tr>
+<td class="sequence">188</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301056" title=". 地区：浙江&#10. 行业：运输设备&#10. 版块：创业板&#10. 上市：20210907" style="text-decoration:none">森赫股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">24.9184</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">21.2212</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.3669</td>
+<td nowrap="nowrap" style="text-align:right"><a>8.45</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.92%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">14.55%</td>
+</tr>
+<tr>
+<td class="sequence">189</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600887" title=". 地区：内蒙&#10. 行业：乳制品&#10. 版块：主板&#10. 上市：19960312" style="text-decoration:none">伊利股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">18.1176</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">15.8548</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">4.0433</td>
+<td nowrap="nowrap" style="text-align:right"><a>29.68</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.99%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">1.85%</td>
+</tr>
+<tr>
+<td class="sequence">190</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002249" title=". 地区：广东&#10. 行业：电气设备&#10. 版块：主板&#10. 上市：20080619" style="text-decoration:none">大洋电机</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">23.2752</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">19.0887</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.0962</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.03</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">28.19%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">25.37%</td>
+</tr>
+<tr>
+<td class="sequence">191</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605001" title=". 地区：山东&#10. 行业：运输设备&#10. 版块：主板&#10. 上市：20200522" style="text-decoration:none">威奥股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">9.6063</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">7.718</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.1898</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.27</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">28.22%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38.27%</td>
+</tr>
+<tr>
+<td class="sequence">192</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ001222" title=". 地区：浙江&#10. 行业：文教休闲&#10. 版块：主板&#10. 上市：20220818" style="text-decoration:none">源飞宠物</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">21.2625</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">18.9493</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.4048</td>
+<td nowrap="nowrap" style="text-align:right"><a>14.05</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">28.39%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">35.87%</td>
+</tr>
+<tr>
+<td class="sequence">193</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300774" title=". 地区：北京&#10. 行业：环境保护&#10. 版块：创业板&#10. 上市：20210804" style="text-decoration:none">倍杰特</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">32.8889</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">26.064</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">2.9869</td>
+<td nowrap="nowrap" style="text-align:right"><a>8.37</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">28.43%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">28.67%</td>
+</tr>
+<tr>
+<td class="sequence">194</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603920" title=". 地区：广东&#10. 行业：元器件&#10. 版块：主板&#10. 上市：20170426" style="text-decoration:none">世运电路</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">25.6549</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">23.2046</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.9021</td>
+<td nowrap="nowrap" style="text-align:right"><a>24.03</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">28.71%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">64.46%</td>
+</tr>
+<tr>
+<td class="sequence">195</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002479" title=". 地区：浙江&#10. 行业：新型电力&#10. 版块：主板&#10. 上市：20100921" style="text-decoration:none">富春环保</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">17.147</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">13.0086</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.1381</td>
+<td nowrap="nowrap" style="text-align:right"><a>4.78</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">28.87%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">9.62%</td>
+</tr>
+<tr>
+<td class="sequence">196</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ003017" title=". 地区：浙江&#10. 行业：化工原料&#10. 版块：主板&#10. 上市：20201026" style="text-decoration:none">大洋生物</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">34.1162</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">27.9238</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.1496</td>
+<td nowrap="nowrap" style="text-align:right"><a>20.31</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">8.91%</td>
+</tr>
+<tr>
+<td class="sequence">197</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002215" title=". 地区：深圳&#10. 行业：农药化肥&#10. 版块：主板&#10. 上市：20080218" style="text-decoration:none">诺普信</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">38.053</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.2348</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.6938</td>
+<td nowrap="nowrap" style="text-align:right"><a>8.92</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.03%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.52%</td>
+</tr>
+<tr>
+<td class="sequence">198</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000963" title=". 地区：浙江&#10. 行业：化学制药&#10. 版块：主板&#10. 上市：20000127" style="text-decoration:none">华东医药</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">22.7565</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">20.112</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.5254</td>
+<td nowrap="nowrap" style="text-align:right"><a>36.83</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.26%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">5.83%</td>
+</tr>
+<tr>
+<td class="sequence">199</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603733" title=". 地区：浙江&#10. 行业：造纸&#10. 版块：主板&#10. 上市：20180420" style="text-decoration:none">仙鹤股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">22.4196</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">13.5416</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.6603</td>
+<td nowrap="nowrap" style="text-align:right"><a>21.08</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.55%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">8.82%</td>
+</tr>
+<tr>
+<td class="sequence">200</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603115" title=". 地区：江苏&#10. 行业：铝&#10. 版块：主板&#10. 上市：20190809" style="text-decoration:none">海星股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">23.7121</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">19.1801</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.6873</td>
+<td nowrap="nowrap" style="text-align:right"><a>13.56</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.71%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">12.75%</td>
+</tr>
+<tr>
+<td class="sequence">201</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605018" title=". 地区：浙江&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20200929" style="text-decoration:none">长华集团</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">42.6713</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">32.7911</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">1.992</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.89</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.72%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">46.61%</td>
+</tr>
+<tr>
+<td class="sequence">202</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000559" title=". 地区：浙江&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：19940110" style="text-decoration:none">万向钱潮</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">24.3304</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">21.4477</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.4793</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.05</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.75%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.6%</td>
+</tr>
+<tr>
+<td class="sequence">203</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600866" title=". 地区：广东&#10. 行业：饲料&#10. 版块：主板&#10. 上市：19940818" style="text-decoration:none">星湖科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">16.9344</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">13.2607</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">5.4993</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.91</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.81%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">10.99%</td>
+</tr>
+<tr>
+<td class="sequence">204</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000686" title=". 地区：吉林&#10. 行业：证券&#10. 版块：主板&#10. 上市：19970227" style="text-decoration:none">东北证券</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">26.2598</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">19.4421</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.3333</td>
+<td nowrap="nowrap" style="text-align:right"><a>7.5</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.86%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.26%</td>
+</tr>
+<tr>
+<td class="sequence">205</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600919" title=". 地区：江苏&#10. 行业：银行&#10. 版块：主板&#10. 上市：20160802" style="text-decoration:none">江苏银行</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">6.2809</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">5.6709</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.7764</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.84</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.97%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">0.91%</td>
+</tr>
+<tr>
+<td class="sequence">206</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603369" title=". 地区：江苏&#10. 行业：白酒&#10. 版块：主板&#10. 上市：20140703" style="text-decoration:none">今世缘</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">20.2483</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">17.7063</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">1.9635</td>
+<td nowrap="nowrap" style="text-align:right"><a>50.93</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">30.11%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">10.68%</td>
+</tr>
+<tr>
+<td class="sequence">207</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300181" title=". 地区：浙江&#10. 行业：中成药&#10. 版块：创业板&#10. 上市：20110222" style="text-decoration:none">佐力药业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">30.4413</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">23.0981</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.7076</td>
+<td nowrap="nowrap" style="text-align:right"><a>16.62</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">30.32%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">7.09%</td>
+</tr>
+<tr>
+<td class="sequence">208</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002961" title=". 地区：福建&#10. 行业：多元金融&#10. 版块：主板&#10. 上市：20190905" style="text-decoration:none">瑞达期货</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">26.102</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">18.9597</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.4475</td>
+<td nowrap="nowrap" style="text-align:right"><a>14.3</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">30.41%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">24.12%</td>
+</tr>
+<tr>
+<td class="sequence">209</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603040" title=". 地区：浙江&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20170209" style="text-decoration:none">新坐标</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">18.3324</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">16.0015</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.3896</td>
+<td nowrap="nowrap" style="text-align:right"><a>24.76</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">31.09%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38.69%</td>
+</tr>
+<tr>
+<td class="sequence">210</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300907" title=". 地区：江苏&#10. 行业：电气设备&#10. 版块：创业板&#10. 上市：20201118" style="text-decoration:none">康平科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">43.5484</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">28.114</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.4425</td>
+<td nowrap="nowrap" style="text-align:right"><a>22.51</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">31.23%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38.56%</td>
+</tr>
+<tr>
+<td class="sequence">211</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ001206" title=". 地区：天津&#10. 行业：造纸&#10. 版块：主板&#10. 上市：20210518" style="text-decoration:none">依依股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">29.8143</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">18.4558</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">5.3612</td>
+<td nowrap="nowrap" style="text-align:right"><a>16.65</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">31.83%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">33.33%</td>
+</tr>
+<tr>
+<td class="sequence">212</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301061" title=". 地区：江苏&#10. 行业：家居用品&#10. 版块：创业板&#10. 上市：20210913" style="text-decoration:none">匠心家居</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">23.6723</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">18.7024</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.5264</td>
+<td nowrap="nowrap" style="text-align:right"><a>57.62</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">32.12%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">44.41%</td>
+</tr>
+<tr>
+<td class="sequence">213</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603699" title=". 地区：江苏&#10. 行业：机械基件&#10. 版块：主板&#10. 上市：20140117" style="text-decoration:none">纽威股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">24.7993</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">18.6224</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.8241</td>
+<td nowrap="nowrap" style="text-align:right"><a>23.29</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">32.67%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">23.44%</td>
+</tr>
+<tr>
+<td class="sequence">214</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603181" title=". 地区：浙江&#10. 行业：化工原料&#10. 版块：主板&#10. 上市：20170824" style="text-decoration:none">皇马科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">21.8454</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">18.8859</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.1888</td>
+<td nowrap="nowrap" style="text-align:right"><a>12.05</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">32.86%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">15.02%</td>
+</tr>
+<tr>
+<td class="sequence">215</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603969" title=". 地区：天津&#10. 行业：其他建材&#10. 版块：主板&#10. 上市：20150227" style="text-decoration:none">银龙股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">29.5944</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">22.858</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.173</td>
+<td nowrap="nowrap" style="text-align:right"><a>5.94</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">32.99%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">18.51%</td>
+</tr>
+<tr>
+<td class="sequence">216</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301291" title=". 地区：广东&#10. 行业：电气设备&#10. 版块：创业板&#10. 上市：20230630" style="text-decoration:none">明阳电气</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">25.2584</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.4611</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.5889</td>
+<td nowrap="nowrap" style="text-align:right"><a>40.28</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">33.41%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">37.04%</td>
+</tr>
+<tr>
+<td class="sequence">217</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000887" title=". 地区：安徽&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：19981203" style="text-decoration:none">中鼎股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">18.57</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">16.0693</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.2531</td>
+<td nowrap="nowrap" style="text-align:right"><a>15.96</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">33.52%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">52%</td>
+</tr>
+<tr>
+<td class="sequence">218</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605378" title=". 地区：浙江&#10. 行业：电气设备&#10. 版块：主板&#10. 上市：20210412" style="text-decoration:none">野马电池</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">37.1441</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">26.8679</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.551</td>
+<td nowrap="nowrap" style="text-align:right"><a>21</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">33.61%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">36.19%</td>
+</tr>
+<tr>
+<td class="sequence">219</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300915" title=". 地区：上海&#10. 行业：乳制品&#10. 版块：创业板&#10. 上市：20201202" style="text-decoration:none">海融科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">36.8702</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">29.7482</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">1.0903</td>
+<td nowrap="nowrap" style="text-align:right"><a>36.67</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">33.67%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">9.35%</td>
+</tr>
+<tr>
+<td class="sequence">220</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300384" title=". 地区：北京&#10. 行业：建筑工程&#10. 版块：创业板&#10. 上市：20140801" style="text-decoration:none">三联虹普</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">18.7577</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">16.025</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.4757</td>
+<td nowrap="nowrap" style="text-align:right"><a>17.07</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.15%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.59%</td>
+</tr>
+<tr>
+<td class="sequence">221</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300880" title=". 地区：浙江&#10. 行业：电器仪表&#10. 版块：创业板&#10. 上市：20200901" style="text-decoration:none">迦南智能</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">29.5137</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.6504</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.2829</td>
+<td nowrap="nowrap" style="text-align:right"><a>23.27</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.16%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">10.95%</td>
+</tr>
+<tr>
+<td class="sequence">222</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601665" title=". 地区：山东&#10. 行业：银行&#10. 版块：主板&#10. 上市：20210618" style="text-decoration:none">齐鲁银行</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">7.0577</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">5.9925</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.5598</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.18</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.62%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">3.23%</td>
+</tr>
+<tr>
+<td class="sequence">223</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600809" title=". 地区：山西&#10. 行业：白酒&#10. 版块：主板&#10. 上市：19940106" style="text-decoration:none">山西汾酒</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">26.1685</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">22.1051</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">1.9518</td>
+<td nowrap="nowrap" style="text-align:right"><a>223.9</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">34.9%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">8.63%</td>
+</tr>
+<tr>
+<td class="sequence">224</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300866" title=". 地区：湖南&#10. 行业：元器件&#10. 版块：创业板&#10. 上市：20200824" style="text-decoration:none">安克创新</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">25.5361</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">22.0145</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">2.7448</td>
+<td nowrap="nowrap" style="text-align:right"><a>77.6</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">35.05%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">53.35%</td>
+</tr>
+<tr>
+<td class="sequence">225</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ001202" title=". 地区：广东&#10. 行业：仓储物流&#10. 版块：主板&#10. 上市：20210429" style="text-decoration:none">炬申股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">32.5587</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">25.2841</td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">1.8714</td>
+<td nowrap="nowrap" style="text-align:right"><a>15.72</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">35.24%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">29.13%</td>
+</tr>
+<tr>
+<td class="sequence">226</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603238" title=". 地区：浙江&#10. 行业：纺织&#10. 版块：主板&#10. 上市：20170222" style="text-decoration:none">诺邦股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">29.5974</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">25.0257</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">2.1771</td>
+<td nowrap="nowrap" style="text-align:right"><a>13.78</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">35.7%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38.53%</td>
+</tr>
+<tr>
+<td class="sequence">227</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002773" title=". 地区：四川&#10. 行业：化学制药&#10. 版块：主板&#10. 上市：20150626" style="text-decoration:none">康弘药业</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">23.0568</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">20.19</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.4504</td>
+<td nowrap="nowrap" style="text-align:right"><a>26.19</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">36.08%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">5.84%</td>
+</tr>
+<tr>
+<td class="sequence">228</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603607" title=". 地区：浙江&#10. 行业：造纸&#10. 版块：主板&#10. 上市：20171025" style="text-decoration:none">京华激光</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">34.6296</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">30.3456</td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">2.7609</td>
+<td nowrap="nowrap" style="text-align:right"><a>18.11</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">36.27%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">13.69%</td>
+</tr>
+<tr>
+<td class="sequence">229</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301050" title=". 地区：四川&#10. 行业：航空&#10. 版块：创业板&#10. 上市：20210824" style="text-decoration:none">雷电微力</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">38.9749</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">28.6835</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">1.0205</td>
+<td nowrap="nowrap" style="text-align:right"><a>48.6</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">32.57%</td>
+</tr>
+<tr>
+<td class="sequence">230</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000419" title=". 地区：湖南&#10. 行业：百货&#10. 版块：主板&#10. 上市：19960816" style="text-decoration:none">通程控股</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">26.2132</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">21.5477</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">1.92</td>
+<td nowrap="nowrap" style="text-align:right"><a>6.25</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38.07%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">7.2%</td>
+</tr>
+<tr>
+<td class="sequence">231</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002825" title=". 地区：上海&#10. 行业：化工原料&#10. 版块：主板&#10. 上市：20161129" style="text-decoration:none">纳尔股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">31.4068</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">20.918</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.5073</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.2</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38.15%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">1.08%</td>
+</tr>
+<tr>
+<td class="sequence">232</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603112" title=". 地区：山西&#10. 行业：机械基件&#10. 版块：主板&#10. 上市：20200917" style="text-decoration:none">华翔股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">18.5741</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">16.1062</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.9299</td>
+<td nowrap="nowrap" style="text-align:right"><a>15.36</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38.54%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">4.16%</td>
+</tr>
+<tr>
+<td class="sequence">233</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002850" title=". 地区：深圳&#10. 行业：电气设备&#10. 版块：主板&#10. 上市：20170302" style="text-decoration:none">科达利</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">25.761</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">21.75</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.3092</td>
+<td nowrap="nowrap" style="text-align:right"><a>113.12</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38.6%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">26.32%</td>
+</tr>
+<tr>
+<td class="sequence">234</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH603067" title=". 地区：湖北&#10. 行业：化工原料&#10. 版块：主板&#10. 上市：20160913" style="text-decoration:none">振华股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">22.5129</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">18.7245</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.1119</td>
+<td nowrap="nowrap" style="text-align:right"><a>16.4</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">38.96%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.28%</td>
+</tr>
+<tr>
+<td class="sequence">235</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600861" title=". 地区：北京&#10. 行业：文教休闲&#10. 版块：主板&#10. 上市：19940520" style="text-decoration:none">北京人力</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">22.6143</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">14.7142</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.2111</td>
+<td nowrap="nowrap" style="text-align:right"><a>21.89</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">39.97%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">4.15%</td>
+</tr>
+<tr>
+<td class="sequence">236</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002423" title=". 地区：河南&#10. 行业：多元金融&#10. 版块：主板&#10. 上市：20100603" style="text-decoration:none">中粮资本</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">27.0015</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.3556</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.112</td>
+<td nowrap="nowrap" style="text-align:right"><a>11.96</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">40.21%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">79.76%</td>
+</tr>
+<tr>
+<td class="sequence">237</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002991" title=". 地区：江西&#10. 行业：食品&#10. 版块：主板&#10. 上市：20200731" style="text-decoration:none">甘源食品</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#E8FFF5" style="text-align:right">22.7133</td>
+<td nowrap="nowrap" bgcolor="#FFECEC" style="text-align:right">19.0578</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">4.0105</td>
+<td nowrap="nowrap" style="text-align:right"><a>80.18</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">41.56%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">16.63%</td>
+</tr>
+<tr>
+<td class="sequence">238</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301187" title=". 地区：江苏&#10. 行业：家用电器&#10. 版块：创业板&#10. 上市：20220422" style="text-decoration:none">欧圣电气</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">31.3285</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">23.3416</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">4.3898</td>
+<td nowrap="nowrap" style="text-align:right"><a>30</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">41.76%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">59.03%</td>
+</tr>
+<tr>
+<td class="sequence">239</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300019" title=". 地区：四川&#10. 行业：化工原料&#10. 版块：创业板&#10. 上市：20091030" style="text-decoration:none">硅宝科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">28.9632</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">25.6403</td>
+<td nowrap="nowrap" bgcolor="#D7FFEE" style="text-align:right">1.7053</td>
+<td nowrap="nowrap" style="text-align:right"><a>17.5</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">41.94%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">14.05%</td>
+</tr>
+<tr>
+<td class="sequence">240</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH601116" title=". 地区：浙江&#10. 行业：超市连锁&#10. 版块：主板&#10. 上市：20110302" style="text-decoration:none">三江购物</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">49.1998</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">43.3792</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.6168</td>
+<td nowrap="nowrap" style="text-align:right"><a>12.37</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">42.27%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">20.61%</td>
+</tr>
+<tr>
+<td class="sequence">241</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301379" title=". 地区：广西&#10. 行业：元器件&#10. 版块：创业板&#10. 上市：20221101" style="text-decoration:none">天山电子</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">34.5622</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">24.6933</td>
+<td nowrap="nowrap" bgcolor="#02F78E" style="text-align:right">1.0918</td>
+<td nowrap="nowrap" style="text-align:right"><a>26.17</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">42.6%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">32.05%</td>
+</tr>
+<tr>
+<td class="sequence">242</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605389" title=". 地区：江苏&#10. 行业：机械基件&#10. 版块：主板&#10. 上市：20210322" style="text-decoration:none">长龄液压</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">41.6427</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">36.3802</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">2.5519</td>
+<td nowrap="nowrap" style="text-align:right"><a>29.39</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">42.73%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">10.07%</td>
+</tr>
+<tr>
+<td class="sequence">243</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ301196" title=". 地区：福建&#10. 行业：专用机械&#10. 版块：创业板&#10. 上市：20220111" style="text-decoration:none">唯科科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">33.5559</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">23.8817</td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">3.0913</td>
+<td nowrap="nowrap" style="text-align:right"><a>45.19</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">43.1%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">39.74%</td>
+</tr>
+<tr>
+<td class="sequence">244</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600694" title=". 地区：辽宁&#10. 行业：百货&#10. 版块：主板&#10. 上市：19931122" style="text-decoration:none">大商股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">16.2919</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">14.0402</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">3.4582</td>
+<td nowrap="nowrap" style="text-align:right"><a>26.03</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">43.56%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">6.68%</td>
+</tr>
+<tr>
+<td class="sequence">245</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605286" title=". 地区：江苏&#10. 行业：运输设备&#10. 版块：主板&#10. 上市：20210322" style="text-decoration:none">同力日升</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">27.6206</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">20.4738</td>
+<td nowrap="nowrap" bgcolor="#96FED1" style="text-align:right">1.4512</td>
+<td nowrap="nowrap" style="text-align:right"><a>35.7</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">44.7%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">27.92%</td>
+</tr>
+<tr>
+<td class="sequence">246</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002956" title=". 地区：广西&#10. 行业：食品&#10. 版块：主板&#10. 上市：20190619" style="text-decoration:none">西麦食品</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">36.2376</td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">31.8635</td>
+<td nowrap="nowrap" bgcolor="#C1FFE4" style="text-align:right">1.6405</td>
+<td nowrap="nowrap" style="text-align:right"><a>18.74</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">45.19%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">1.38%</td>
+</tr>
+<tr>
+<td class="sequence">247</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002098" title=". 地区：福建&#10. 行业：服饰&#10. 版块：主板&#10. 上市：20061222" style="text-decoration:none">浔兴股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF7575" style="text-align:right">29.2326</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">18.4771</td>
+<td nowrap="nowrap" bgcolor="#1AFD9c" style="text-align:right">1.1168</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.85</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">47.1%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">0%</td>
+</tr>
+<tr>
+<td class="sequence">248</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH600300" title=". 地区：江苏&#10. 行业：软饮料&#10. 版块：主板&#10. 上市：20000630" style="text-decoration:none">维维股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF5151" style="text-align:right">33.425</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">21.7728</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.5012</td>
+<td nowrap="nowrap" style="text-align:right"><a>4.33</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">47.11%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">0%</td>
+</tr>
+<tr>
+<td class="sequence">249</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300154" title=". 地区：深圳&#10. 行业：机械基件&#10. 版块：创业板&#10. 上市：20101229" style="text-decoration:none">瑞凌股份</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">40.7288</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">28.6195</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">2.2001</td>
+<td nowrap="nowrap" style="text-align:right"><a>9.11</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">47.31%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">44.45%</td>
+</tr>
+<tr>
+<td class="sequence">250</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SH605319" title=". 地区：江苏&#10. 行业：汽车配件&#10. 版块：主板&#10. 上市：20210607" style="text-decoration:none">无锡振华</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">26.004</td>
+<td nowrap="nowrap" bgcolor="#FFD2D2" style="text-align:right">19.9686</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">2.0056</td>
+<td nowrap="nowrap" style="text-align:right"><a>28.83</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">47.9%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">33.88%</td>
+</tr>
+<tr>
+<td class="sequence">251</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002517" title=". 地区：福建&#10. 行业：互联网&#10. 版块：主板&#10. 上市：20101207" style="text-decoration:none">恺英网络</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">23.6341</td>
+<td nowrap="nowrap" bgcolor="#FF9797" style="text-align:right">20.8178</td>
+<td nowrap="nowrap" bgcolor="#4EFEB3" style="text-align:right">1.2312</td>
+<td nowrap="nowrap" style="text-align:right"><a>16.17</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">48.6%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">10.94%</td>
+</tr>
+<tr>
+<td class="sequence">252</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ000573" title=". 地区：广东&#10. 行业：区域地产&#10. 版块：主板&#10. 上市：19940815" style="text-decoration:none">粤宏远A</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">39.1164</td>
+<td nowrap="nowrap" bgcolor="#FF0000" style="text-align:right">27.0297</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.4815</td>
+<td nowrap="nowrap" style="text-align:right"><a>4.05</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">49.87%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">36.54%</td>
+</tr>
+<tr>
+<td class="sequence">253</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ001234" title=". 地区：江苏&#10. 行业：服饰&#10. 版块：主板&#10. 上市：20220111" style="text-decoration:none">泰慕士</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">47.187</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">39.7948</td>
+<td nowrap="nowrap" bgcolor="#FFB5B5" style="text-align:right">2.4841</td>
+<td nowrap="nowrap" style="text-align:right"><a>28.11</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">49.94%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">0%</td>
+</tr>
+<tr>
+<td class="sequence">254</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300547" title=". 地区：四川&#10. 行业：汽车配件&#10. 版块：创业板&#10. 上市：20160930" style="text-decoration:none">川环科技</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#EA0000" style="text-align:right">42.393</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">34.2005</td>
+<td nowrap="nowrap" bgcolor="#7AFEC6" style="text-align:right">1.313</td>
+<td nowrap="nowrap" style="text-align:right"><a>31.66</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">58.14%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">42.79%</td>
+</tr>
+<tr>
+<td class="sequence">255</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ002847" title=". 地区：湖南&#10. 行业：食品&#10. 版块：主板&#10. 上市：20170208" style="text-decoration:none">盐津铺子</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">45.8499</td>
+<td nowrap="nowrap" bgcolor="#CE0000" style="text-align:right">38.4606</td>
+<td nowrap="nowrap" bgcolor="#FBFFFD" style="text-align:right">1.9736</td>
+<td nowrap="nowrap" style="text-align:right"><a>85</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">58.5%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">1.55%</td>
+</tr>
+<tr>
+<td class="sequence">256</td>
+<td nowrap="nowrap" style="text-align:center"><a><a href="https://xueqiu.com/S/SZ300638" title=". 地区：深圳&#10. 行业：通信设备&#10. 版块：创业板&#10. 上市：20170413" style="text-decoration:none">广和通</a></a></td>
+<td nowrap="nowrap" style="text-align:center"><a>20250417</a></td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">34.2281</td>
+<td nowrap="nowrap" bgcolor="#FF2D2D" style="text-align:right">25.3707</td>
+<td nowrap="nowrap" bgcolor="#ADFEDC" style="text-align:right">1.5033</td>
+<td nowrap="nowrap" style="text-align:right"><a>25.2</a></td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">59.6%</td>
+<td nowrap="nowrap" bgcolor="" style="text-align:right">66.7%</td>
+</tr>
+ <script type="text/javascript">
+        $(function () {
+            var tableObject = $('#tableSort'); //获取id为tableSort的table对象
+            var tbHead = tableObject.children('thead'); //获取table对象下的thead
+            var tbHeadTh = tbHead.find('tr th'); //获取thead下的tr下的th
+            var tbBody = tableObject.children('tbody'); //获取table对象下的tbody
+            var tbBodyTr = tbBody.find('tr'); //获取tbody下的tr
+            var sortIndex = -1;
+            tbHeadTh.each(function () {//遍历thead的tr下的th
+                var thisIndex = tbHeadTh.index($(this)); //获取th所在的列号
+                //给表态th增加鼠标位于上方时发生的事件
+                $(this).mouseover(function () {
+                    tbBodyTr.each(function () {//编列tbody下的tr
+                        var tds = $(this).find("td"); //获取列号为参数index的td对象集合
+                        $(tds[thisIndex]).addClass("hover");//给列号为参数index的td对象添加样式
+                    });
+                }).mouseout(function () {//给表头th增加鼠标离开时的事件
+                    tbBodyTr.each(function () {
+                        var tds = $(this).find("td");
+                        $(tds[thisIndex]).removeClass("hover");//鼠标离开时移除td对象上的样式
+                    });
+                });
+ 
+                $(this).click(function () {//给当前表头th增加点击事件
+                    var dataType = $(this).attr("type");//点击时获取当前th的type属性值
+                    checkColumnValue(thisIndex, dataType);
+                });
+            });
+ 
+            $("tbody tr").removeClass(); //先移除tbody下tr的所有css类
+            //table中tbody中tr鼠标位于上面时添加颜色,离开时移除颜色
+            $("tbody tr").mouseover(function () {
+                $(this).addClass("hover");
+            }).mouseout(function () {
+                $(this).removeClass("hover");
+            });
+            //对表格排序
+            function checkColumnValue(index, type) {
+                var trsValue = new Array();
+ 
+                tbBodyTr.each(function () {
+                    var tds = $(this).find('td');
+                    //获取行号为index列的某一行的单元格内容与该单元格所在行的行内容添加到数组trsValue中
+                    trsValue.push(type + ".separator" + $(tds[index]).html() + ".separator" + $(this).html());
+                    $(this).html("");
+                });
+ 
+                var len = trsValue.length;
+ 
+                if (index == sortIndex) {
+                //如果已经排序了则直接倒序
+                    trsValue.reverse();
+                } else {
+                    for (var i = 0; i < len; i++) {
+                        //split() 方法用于把一个字符串分割成字符串数组
+                        //获取每行分割后数组的第一个值,即此列的数组类型,定义了字符串数字Ip
+                        type = trsValue[i].split(".separator")[0];
+                        for (var j = i + 1; j < len; j++) {
+                            //获取每行分割后数组的第二个值,即文本值
+                            value1 = trsValue[i].split(".separator")[1];
+                            //获取下一行分割后数组的第二个值,即文本值
+                            value2 = trsValue[j].split(".separator")[1];
+                            //接下来是数字字符串等的比较
+                            if (type == "number") {
+                                value1 = value1 == "" ? 0 : value1;
+                                value2 = value2 == "" ? 0 : value2;
+                                if (parseFloat(value1) > parseFloat(value2)) {
+                                    var temp = trsValue[j];
+                                    trsValue[j] = trsValue[i];
+                                    trsValue[i] = temp;
+                                }
+                            } else if (type == "ip") {
+                                if (ip2int(value1) > ip2int(value2)) {
+                                    var temp = trsValue[j];
+                                    trsValue[j] = trsValue[i];
+                                    trsValue[i] = temp;
+                                }
+                            } else {
+                            	value1 = value1 == "" ? 0 : value1;
+                                value2 = value2 == "" ? 0 : value2;
+                                if (parseFloat(value1) > parseFloat(value2)) {
+                                    var temp = trsValue[j];
+                                    trsValue[j] = trsValue[i];
+                                    trsValue[i] = temp;
+                                }
+                                // if (value1.localeCompare(value2) > 0) {//该方法不兼容谷歌浏览器
+                                //     var temp = trsValue[j];
+                                //     trsValue[j] = trsValue[i];
+                                //     trsValue[i] = temp;
+                                // }
+                            }
+                        }
+                    }
+                }
+ 
+                for (var i = 0; i < len; i++) {
+                     $("#tableSort tbody tr:eq(" + i + ")").html(trsValue[i].split(".separator")[2]);
+                }
+ 
+                sortIndex = index;
+            }
+ 
+            //IP转成整型
+            function ip2int(ip) {
+                var num = 0;
+                ip = ip.split(".");
+                num = Number(ip[0]) * 256 * 256 * 256 + Number(ip[1]) * 256 * 256 + Number(ip[2]) * 256 + Number(ip[3]);
+                return num;
+            }
+			})
+		</script>
+</body>
+</html>

@@ -1,0 +1,824 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>agent_holdList持仓清单</title>
+<link rel="shortcut icon" href="icon.png">
+</head>
+<body>
+<a href="demo.html"><img src="banner.jpeg" width="100%" height="20%"></a>
+<HR align=center width=900 color=#1565C0 SIZE=1>
+<table class="style-table" align="center" style="font-family:arial">
+<caption align= ><font size=5 face="arial">20250419	holdList 持仓列表</font></caption>
+<thead>
+<tr>
+<td colspan="2"><font size="3" color="#FFFAFA">杠杆倍数</font></td>
+<td colspan="2"><font size="3" color="#FFFAFA">持仓股数</font></td>
+<td colspan="2"><font size="3" color="#FFFAFA">总资产</font></td>
+<td colspan="2"><font size="3" color="#FFFAFA">现金/负债</font></td>
+<td colspan="2"><font size="3" color="#FFFAFA">净资产</a></font></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2"><font size="5">1</font></td>
+<td colspan="2"><font size="5">/</font></td>
+<td colspan="2"><font size="5">0</font></td>
+<td colspan="2"><font size="5">0</font></td>
+<td colspan="2"><font size="5">0</font></td>
+</tr>
+</tbody>
+<thead>
+<tr>
+<th></th>
+<td style="width:70px" nowrap="nowrap"; title="股票名称，以及基金持仓、研报信息"><font color="#FFFAFA">stock_code</font></td>
+<td style="width:70px" nowrap="nowrap"; title="购买日期"><font color="#FFFAFA">date_buy</font></td>
+<td style="width:70px" nowrap="nowrap"; title="购买价格（未复权）"><font color="#FFFAFA">price_buy</font></td>
+<td style="width:70px" nowrap="nowrap"; title="目标价格（默认购买价格的120%），相对于当前价格溢价百分比"><font color="#FFFAFA">price_target</font></td>
+<td style="width:70px" nowrap="nowrap"; title="当前价格，相对于购买价格溢价百分比"><font color="#FFFAFA">price_now</font></td>
+<td style="width:70px" nowrap="nowrap"; title="买入原因小记"><font color="#FFFAFA">note</font></td>
+<td style="width:70px" nowrap="nowrap"; title="6日均价，相对于当前价格溢价百分比"><font color="#FFFAFA">avg6</font></td>
+<td style="width:70px" nowrap="nowrap"; title="12日均价，相对于6日均价溢价百分比"><font color="#FFFAFA">avg12</font></td>
+<td style="width:70px" nowrap="nowrap"; title="24日均价，相对于12日均价溢价百分比"><font color="#FFFAFA">avg24</font></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<th>1</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SZ300015" title="300015.SZ
+城市: 湖南
+行业: 医疗保健
+版块 : 创业板
+上市 : 20091030
+
+股票代码:300015.SZ
+交易日期:20250417
+收盘价:12.79
+换手率 :0.3511
+换手率(流通股):0.6375
+量比:0.63
+市盈率:35.5157
+市盈率(动):32.8685
+市净率:5.8468
+市销率:5.8571
+市销率(动):5.7849
+股息率:1.1692
+股息率(动):1.1692
+总股本:932701.4495
+流通股本:793095.9173
+自由流通股本:436768.7613
+总市值:11929251.5391
+流通市值:10143696.7823"  style="text-decoration:none">爱尔眼科</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	5	5	6.13%	5.53%
+基金重仓：2023-09-30	4	4	5.66%	5.18%
+QFii重仓：2023-09-30	1	1	0.95%	0.95%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/300015/displaytype/30.phtml" style="text-decoration:none">🏦</a>
+<a href="http://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=300015" title="研报数量：35
+6个月内数量：14
+12个月内数量：35" style="text-decoration:none">📃</a>
+</td>
+<td nowrap="nowrap">
+<a >20220113</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >21.52</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>50<br/></font><font color="seagreen" size=3><b>-74.42%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>12.79<br/></font><font color="seagreen" size=3><b>-40.56%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">医疗抄底反弹<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>12.9<br/></font><font color="seagreen" size=3><b>-0.86%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>12.9308<br/></font><font color="seagreen" size=3><b>-0.23%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>13.3812<br/></font><font color="seagreen" size=3><b>-3.48%</b></font></td>
+</tr>
+<tr>
+<th>2</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SH600642" title="600642.SH
+城市: 上海
+行业: 火力发电
+版块 : 主板
+上市 : 19930416
+
+股票代码:600642.SH
+交易日期:20250417
+收盘价:9.15
+换手率 :0.3078
+换手率(流通股):0.891
+量比:0.67
+市盈率:12.9475
+市盈率(动):10.5714
+市净率:1.2797
+市销率:1.5367
+市销率(动):1.5116
+股息率:4.3718
+股息率(动):4.3718
+总股本:489409.4676
+流通股本:487904.0506
+自由流通股本:168529.587
+总市值:4478096.6285
+流通市值:4464322.063"  style="text-decoration:none">申能股份</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	3	2	1.52%	1.07%
+基金重仓：2023-09-30	1	1	0.58%	0.53%
+社保重仓：2023-09-30	2	1	0.94%	0.54%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/600642/displaytype/30.phtml" style="text-decoration:none">🏦</a>
+<a href="http://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=600642" title="研报数量：39
+6个月内数量：10
+12个月内数量：33" style="text-decoration:none">📃</a>
+</td>
+<td nowrap="nowrap">
+<a >20220114</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >6.04</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>7.248<br/></font><font color="indianred" size=3><b>26.24%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>9.15<br/></font><font color="indianred" size=3><b>51.49%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">能源反弹<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>9.02167<br/></font><font color="indianred" size=3><b>1.4%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>9.055<br/></font><font color="seagreen" size=3><b>-0.36%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>8.95583<br/></font><font color="indianred" size=3><b>1.09%</b></font></td>
+</tr>
+<tr>
+<th>3</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SZ000027" title="000027.SZ
+城市: 深圳
+行业: 火力发电
+版块 : 主板
+上市 : 19930903
+
+股票代码:000027.SZ
+交易日期:20250417
+收盘价:6.14
+换手率 :0.2077
+换手率(流通股):0.6683
+量比:0.69
+市盈率:14.2773
+市盈率(动):25.5318
+市净率:0.9696
+市销率:0.7212
+市销率(动):0.7028
+股息率:2.2801
+股息率(动):2.2801
+总股本:475738.9916
+流通股本:475738.9916
+自由流通股本:147844.3143
+总市值:2921037.4084
+流通市值:2921037.4084"  style="text-decoration:none">深圳能源</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	2	0.22%	0.28%
+基金重仓：2023-09-30	1	2	0.22%	0.28%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/000027/displaytype/30.phtml" style="text-decoration:none">🏢</a>
+</td>
+<td nowrap="nowrap">
+<a >20220114</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >7.38</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>8.856<br/></font><font color="seagreen" size=3><b>-30.66%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>6.14<br/></font><font color="seagreen" size=3><b>-16.8%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">能源反弹<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>6.14167<br/></font><font color="seagreen" size=3><b>-0.02%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>6.2<br/></font><font color="seagreen" size=3><b>-0.94%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>6.29167<br/></font><font color="seagreen" size=3><b>-1.47%</b></font></td>
+</tr>
+<tr>
+<th>4</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SH600230" title="600230.SH
+城市: 河北
+行业: 化工原料
+版块 : 主板
+上市 : 20000406
+
+股票代码:600230.SH
+交易日期:20250417
+收盘价:9.79
+换手率 :0.8934
+换手率(流通股):1.6547
+量比:1.36
+市盈率:21.284
+市盈率(动):1313.77
+市净率:1.0186
+市销率:0.8327
+市销率(动):0.8262
+股息率:1.417
+股息率(动):1.417
+总股本:41396.1015
+流通股本:41396.1015
+自由流通股本:22349.3591
+总市值:405267.8337
+流通市值:405267.8337"  style="text-decoration:none">沧州大化</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+基金重仓：2023-03-31	1	2	0.31%	1.69%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/600230/displaytype/30.phtml" style="text-decoration:none">🏢</a>
+<a href="http://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=600230" title="研报数量：39
+6个月内数量：1
+12个月内数量：4" style="text-decoration:none">📃</a>
+</td>
+<td nowrap="nowrap">
+<a >20220406</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >16.95</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>20.34<br/></font><font color="seagreen" size=3><b>-51.86%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>9.79<br/></font><font color="seagreen" size=3><b>-42.24%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">战争导致，价格上涨<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>9.695<br/></font><font color="indianred" size=3><b>0.97%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>9.75583<br/></font><font color="seagreen" size=3><b>-0.62%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>10.1888<br/></font><font color="seagreen" size=3><b>-4.43%</b></font></td>
+</tr>
+<tr>
+<th>5</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SH603225" title="603225.SH
+城市: 浙江
+行业: 化纤
+版块 : 主板
+上市 : 20170418
+
+股票代码:603225.SH
+交易日期:20250417
+收盘价:10.12
+换手率 :0.5158
+换手率(流通股):1.2848
+量比:0.61
+市盈率:14.2067
+市盈率(动):16.3277
+市净率:0.928
+市销率:0.251
+市销率(动):0.2322
+股息率:2.4885
+股息率(动):2.4885
+总股本:152476.4443
+流通股本:151177.1443
+自由流通股本:60692.1076
+总市值:1543061.6163
+流通市值:1529912.7003"  style="text-decoration:none">新凤鸣</a>
+<a href="http://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=603225" title="研报数量：38
+6个月内数量：17
+12个月内数量：38" style="text-decoration:none">📃</a>
+</td>
+<td nowrap="nowrap">
+<a >20220112</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >14.81</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>17.772<br/></font><font color="seagreen" size=3><b>-43.05%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>10.12<br/></font><font color="seagreen" size=3><b>-31.66%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">化工质优<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>10.25<br/></font><font color="seagreen" size=3><b>-1.28%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>10.6717<br/></font><font color="seagreen" size=3><b>-4.11%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>11.3733<br/></font><font color="seagreen" size=3><b>-6.57%</b></font></td>
+</tr>
+<tr>
+<th>6</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SH600739" title="600739.SH
+城市: 辽宁
+行业: 生物制药
+版块 : 主板
+上市 : 19960819
+
+股票代码:600739.SH
+交易日期:20250417
+收盘价:9.67
+换手率 :0.4273
+换手率(流通股):0.746
+量比:0.55
+市盈率:63.4637
+市盈率(动):42.7155
+市净率:0.5007
+市销率:1.3718
+市销率(动):1.3098
+股息率:1.0291
+股息率(动):1.0291
+总股本:152970.9816
+流通股本:152970.9816
+自由流通股本:87615.7482
+总市值:1479229.3921
+流通市值:1479229.3921"  style="text-decoration:none">辽宁成大</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+社保重仓：2023-09-30	1	1	1.05%	1.03%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/600739/displaytype/30.phtml" style="text-decoration:none">🏦</a>
+</td>
+<td nowrap="nowrap">
+<a >20220107</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >18.42</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>30<br/></font><font color="seagreen" size=3><b>-67.76%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>9.67<br/></font><font color="seagreen" size=3><b>-47.5%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">原油涨价<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>9.775<br/></font><font color="seagreen" size=3><b>-1.08%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>9.93417<br/></font><font color="seagreen" size=3><b>-1.62%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>10.3542<br/></font><font color="seagreen" size=3><b>-4.22%</b></font></td>
+</tr>
+<tr>
+<th>7</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SZ301050" title="301050.SZ
+城市: 四川
+行业: 航空
+版块 : 创业板
+上市 : 20210824
+
+股票代码:301050.SZ
+交易日期:20250417
+收盘价:48.6
+换手率 :1.9233
+换手率(流通股):2.3408
+量比:0.6
+市盈率:38.9749
+市盈率(动):28.6835
+市净率:4.0919
+市销率:13.4305
+市销率(动):8.928
+股息率:1.0205
+股息率(动):1.0205
+总股本:24479.1768
+流通股本:20897.5301
+自由流通股本:17170.3134
+总市值:1189687.9925
+流通市值:1015619.9629"  style="text-decoration:none">雷电微力</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	1	1.12%	1.72%
+基金重仓：2022-09-30	2	9	4.19%	4.07%
+社保重仓：2023-03-31	1	0	1.12%	0.00%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/301050/displaytype/30.phtml" style="text-decoration:none">🏦</a>
+<a href="http://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=301050" title="研报数量：39
+6个月内数量：1
+12个月内数量：4" style="text-decoration:none">📃</a>
+</td>
+<td nowrap="nowrap">
+<a >20220701</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >71.74</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>86.088<br/></font><font color="seagreen" size=3><b>-43.54%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>48.6<br/></font><font color="seagreen" size=3><b>-32.25%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">近期解禁<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>49.2333<br/></font><font color="seagreen" size=3><b>-1.3%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>49.0358<br/></font><font color="indianred" size=3><b>0.4%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>51.5679<br/></font><font color="seagreen" size=3><b>-5.16%</b></font></td>
+</tr>
+<tr>
+<th>8</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SH603699" title="603699.SH
+城市: 江苏
+行业: 机械基件
+版块 : 主板
+上市 : 20140117
+
+股票代码:603699.SH
+交易日期:20250417
+收盘价:23.29
+换手率 :0.3775
+换手率(流通股):1.0615
+量比:0.47
+市盈率:24.7993
+市盈率(动):18.6224
+市净率:4.8022
+市销率:3.2285
+市销率(动):3.1075
+股息率:3.8241
+股息率(动):3.8241
+总股本:76857.3661
+流通股本:75468.9893
+自由流通股本:26843.0245
+总市值:1790008.0565
+流通市值:1757672.7608"  style="text-decoration:none">纽威股份</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	4	5	4.99%	5.83%
+基金重仓：2023-09-30	3	3	3.75%	3.75%
+社保重仓：2023-09-30	1	1	1.24%	1.24%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/603699/displaytype/30.phtml" style="text-decoration:none">🏢</a>
+<a href="http://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=603699" title="研报数量：38
+6个月内数量：13
+12个月内数量：35" style="text-decoration:none">📃</a>
+</td>
+<td nowrap="nowrap">
+<a >20220321</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >8.08</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>9.696<br/></font><font color="indianred" size=3><b>140.2%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>23.29<br/></font><font color="indianred" size=3><b>188.24%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">机械优质<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>24.0383<br/></font><font color="seagreen" size=3><b>-3.21%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>24.7508<br/></font><font color="seagreen" size=3><b>-2.96%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>25.6633<br/></font><font color="seagreen" size=3><b>-3.68%</b></font></td>
+</tr>
+<tr>
+<th>9</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SZ002408" title="002408.SZ
+城市: 山东
+行业: 化工原料
+版块 : 主板
+上市 : 20100518
+
+股票代码:002408.SZ
+交易日期:20250417
+收盘价:4.87
+换手率 :2.5197
+换手率(流通股):5.6718
+量比:4.05
+市盈率:437.0189
+市盈率(动):437.0189
+市净率:1.1991
+市销率:0.549
+市销率(动):0.549
+股息率:2.6619
+股息率(动):2.6619
+总股本:284284.1778
+流通股本:272059.5892
+自由流通股本:120863.1729
+总市值:1384463.9459
+流通市值:1324930.1994"  style="text-decoration:none">齐翔腾达</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	2	0.36%	0.99%
+基金重仓：2023-09-30	1	1	0.44%	0.33%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/002408/displaytype/30.phtml" style="text-decoration:none">🏦</a>
+<a href="http://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=002408" title="研报数量：40
+6个月内数量：2
+12个月内数量：5" style="text-decoration:none">📃</a>
+</td>
+<td nowrap="nowrap">
+<a >20220104</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >10.03</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>12.036<br/></font><font color="seagreen" size=3><b>-59.53%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>4.87<br/></font><font color="seagreen" size=3><b>-51.44%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">石油化工<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>4.59<br/></font><font color="indianred" size=3><b>5.74%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>4.59417<br/></font><font color="seagreen" size=3><b>-0.09%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>4.755<br/></font><font color="seagreen" size=3><b>-3.5%</b></font></td>
+</tr>
+<tr>
+<th>10</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SH601311" title="601311.SH
+城市: 湖北
+行业: 电气设备
+版块 : 主板
+上市 : 20110602
+
+股票代码:601311.SH
+交易日期:20250417
+收盘价:7.83
+换手率 :1.3344
+换手率(流通股):2.2379
+量比:0.43
+市盈率:16.048
+市盈率(动):14.9612
+市净率:0.9613
+市销率:0.6524
+市销率(动):0.5891
+股息率:3.4483
+股息率(动):3.4483
+总股本:117314.6118
+流通股本:117314.6118
+自由流通股本:69950.2078
+总市值:918573.4104
+流通市值:918573.4104"  style="text-decoration:none">骆驼股份</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	0	1.09%	0%
+基金重仓：2023-09-30	2	2	1.80%	1.86%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/601311/displaytype/30.phtml" style="text-decoration:none">🏢</a>
+<a href="http://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=601311" title="研报数量：39
+6个月内数量：8
+12个月内数量：23" style="text-decoration:none">📃</a>
+</td>
+<td nowrap="nowrap">
+<a >20220114</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >13.39</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>16.068<br/></font><font color="seagreen" size=3><b>-51.26%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>7.83<br/></font><font color="seagreen" size=3><b>-41.52%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">电气设备<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>7.82833<br/></font><font color="indianred" size=3><b>0.02%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>7.825<br/></font><font color="indianred" size=3><b>0.04%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>8.28125<br/></font><font color="seagreen" size=3><b>-5.83%</b></font></td>
+</tr>
+<tr>
+<th>11</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SH603992" title="603992.SH
+城市: 福建
+行业: 家居用品
+版块 : 主板
+上市 : 20190826
+
+股票代码:603992.SH
+交易日期:20250417
+收盘价:21.07
+换手率 :0.3066
+换手率(流通股):1.4459
+量比:0.38
+市盈率:20.4324
+市盈率(动):20.4324
+市净率:2.8258
+市销率:3.0253
+市销率(动):3.0253
+股息率:2.0531
+股息率(动):2.0531
+总股本:43290.5283
+流通股本:42475.1283
+自由流通股本:9005.4989
+总市值:912131.4313
+流通市值:894950.9533"  style="text-decoration:none">松霖科技</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+基金重仓：2022-06-30	2	2	0.40%	0.43%
+QFii重仓：2022-06-30	2	2	0.97%	0.97%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/603992/displaytype/30.phtml" style="text-decoration:none">🏢</a>
+<a href="http://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=603992" title="研报数量：33
+6个月内数量：5
+12个月内数量：18" style="text-decoration:none">📃</a>
+</td>
+<td nowrap="nowrap">
+<a >20220628</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >15.36</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>18.432<br/></font><font color="indianred" size=3><b>14.31%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>21.07<br/></font><font color="indianred" size=3><b>37.17%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">近期解禁<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>21.0867<br/></font><font color="seagreen" size=3><b>-0.07%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>20.86<br/></font><font color="indianred" size=3><b>1.07%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>22.4963<br/></font><font color="seagreen" size=3><b>-7.84%</b></font></td>
+</tr>
+<tr>
+<th>12</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SZ002962" title="002962.SZ
+城市: 湖北
+行业: 元器件
+版块 : 主板
+上市 : 20190917
+
+股票代码:002962.SZ
+交易日期:20250417
+收盘价:13.96
+换手率 :1.7663
+换手率(流通股):1.9606
+量比:0.77
+市盈率:60.06
+市盈率(动):46.5775
+市净率:2.2284
+市销率:4.8408
+市销率(动):3.7858
+股息率:1.4386
+股息率(动):1.4386
+总股本:29166.5352
+流通股本:20925.1104
+自由流通股本:18851.2512
+总市值:407164.8314
+流通市值:292114.5412"  style="text-decoration:none">五方光电</a>
+</td>
+<td nowrap="nowrap">
+<a >20220617</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >10.51</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>12.612<br/></font><font color="indianred" size=3><b>10.68%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>13.96<br/></font><font color="indianred" size=3><b>32.82%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">近期解禁<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>13.96<br/></font><font color="indianred" size=3><b>0%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>14.3742<br/></font><font color="seagreen" size=3><b>-2.96%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>15.3429<br/></font><font color="seagreen" size=3><b>-6.73%</b></font></td>
+</tr>
+<tr>
+<th>13</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SZ002532" title="002532.SZ
+城市: 浙江
+行业: 铝
+版块 : 主板
+上市 : 20101231
+
+股票代码:002532.SZ
+交易日期:20250417
+收盘价:7.15
+换手率 :1.0087
+换手率(流通股):1.5444
+量比:0.63
+市盈率:15.0822
+市盈率(动):9.1075
+市净率:1.3053
+市销率:1.1479
+市销率(动):1.2127
+股息率:4.8558
+股息率(动):4.8558
+总股本:465188.5415
+流通股本:413000.5452
+自由流通股本:269751.2086
+总市值:3326098.0717
+流通市值:2952953.8982"  style="text-decoration:none">天山铝业</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	4	3	1.78%	1.07%
+基金重仓：2023-03-31	1	1	0.38%	0.41%
+QFii重仓：2022-09-30	1	0	0.30%	0.00%
+社保重仓：2023-09-30	1	1	1.55%	1.51%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/002532/displaytype/30.phtml" style="text-decoration:none">🏦</a>
+<a href="http://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=002532" title="研报数量：37
+6个月内数量：22
+12个月内数量：37" style="text-decoration:none">📃</a>
+</td>
+<td nowrap="nowrap">
+<a >20220704</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >6.06</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>7.272<br/></font><font color="seagreen" size=3><b>-1.67%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>7.15<br/></font><font color="indianred" size=3><b>17.98%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">近期解禁<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>7.335<br/></font><font color="seagreen" size=3><b>-2.58%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>7.66833<br/></font><font color="seagreen" size=3><b>-4.54%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>8.34917<br/></font><font color="seagreen" size=3><b>-8.87%</b></font></td>
+</tr>
+<tr>
+<th>14</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SZ300218" title="300218.SZ
+城市: 安徽
+行业: 塑料
+版块 : 创业板
+上市 : 20110518
+
+股票代码:300218.SZ
+交易日期:20250417
+收盘价:13.21
+换手率 :2.7742
+换手率(流通股):4.241
+量比:0.64
+市盈率:14.7607
+市盈率(动):14.7607
+市净率:2.008
+市销率:1.1929
+市销率(动):1.1929
+股息率:0.9698
+股息率(动):0.9698
+总股本:21698.7
+流通股本:21627.6394
+自由流通股本:14147.6394
+总市值:286639.827
+流通市值:285701.1165"  style="text-decoration:none">安利股份</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	5	4	13.27%	11.34%
+基金重仓：2023-09-30	5	4	13.27%	11.34%
+社保重仓：2023-03-31	1	1	2.54%	2.67%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/300218/displaytype/30.phtml" style="text-decoration:none">🏦</a>
+<a href="http://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=300218" title="研报数量：40
+6个月内数量：13
+12个月内数量：37" style="text-decoration:none">📃</a>
+</td>
+<td nowrap="nowrap">
+<a >20220718</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >11.99</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>14.388<br/></font><font color="seagreen" size=3><b>-8.18%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>13.21<br/></font><font color="indianred" size=3><b>10.17%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">shape策略<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>13.4283<br/></font><font color="seagreen" size=3><b>-1.65%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>14.0542<br/></font><font color="seagreen" size=3><b>-4.66%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>15.3975<br/></font><font color="seagreen" size=3><b>-9.55%</b></font></td>
+</tr>
+<tr>
+<th>15</th>
+<td nowrap="nowrap">
+<a href="http://www.xueqiu.com/S/SH605589" title="605589.SH
+城市: 山东
+行业: 化工原料
+版块 : 主板
+上市 : 20210810
+
+股票代码:605589.SH
+交易日期:20250417
+收盘价:24.96
+换手率 :1.522
+换手率(流通股):1.891
+量比:1.06
+市盈率:24.3446
+市盈率(动):24.3446
+市净率:2.0966
+市销率:2.1086
+市销率(动):2.1086
+股息率:1.5988
+股息率(动):1.5988
+总股本:84645.5998
+流通股本:78089.33
+自由流通股本:62848.2503
+总市值:2112754.171
+流通市值:1949109.6768"  style="text-decoration:none">圣泉集团</a>
+<a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	4	1.55%	2.08%
+基金重仓：2023-09-30	3	2	2.13%	1.19%
+QFii重仓：2025-03-31	1	0	0.93%	0.00%
+社保重仓：2023-09-30	2	1	2.96%	2.44%
+" href="http://vip.stock.finance.sina.com.cn/corp/go.php/vCI_FundStockHolder/stockid/605589/displaytype/30.phtml" style="text-decoration:none">🏦</a>
+<a href="http://stock.finance.sina.com.cn/stock/go.php/vReport_List/kind/search/index.phtml?t1=2&symbol=605589" title="研报数量：38
+6个月内数量：31
+12个月内数量：38" style="text-decoration:none">📃</a>
+</td>
+<td nowrap="nowrap">
+<a >20220826</a>
+</td>
+<td nowrap="nowrap" align="right">
+<a >19.54</a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>23.448<br/></font><font color="indianred" size=3><b>6.44%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>24.96<br/></font><font color="indianred" size=3><b>27.73%</b></font></td>
+<td nowrap="nowrap">
+<a ><font color="">解禁后走势<b></b></font></a>
+</td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>24.6867<br/></font><font color="indianred" size=3><b>1.09%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>25.3358<br/></font><font color="seagreen" size=3><b>-2.62%</b></font></td>
+<td style="width:70px" nowrap="nowrap" align="right"><font size=2>26.9096<br/></font><font color="seagreen" size=3><b>-6.21%</b></font></td>
+</tr>
+</tbody>
+</table>
+</body>
+</html>

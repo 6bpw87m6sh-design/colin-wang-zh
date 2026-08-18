@@ -1,0 +1,1533 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>list_rsi</title>
+<p align="center"><a><font size=6 face="arial">list_rsi</font></a></p>
+		<script src="http://code.jquery.com/jquery-latest.js"></script>
+<style type="text/css">
+		p {
+			width: 1024px;
+			margin: 0 auto;
+			/*p相对屏幕左右居中*/
+		}
+		table {
+			border: solid 0px #666;
+			border-collapse: collapse;
+			width: 100%;
+			cursor: default;
+		}
+		tr {
+			border: solid 1px #E3F2FD;
+			height: 30px;
+		}
+		table thead tr {
+			background-color: #ccc;
+		}
+		td {
+			border: solid 1px #E3F2FD;
+		}
+		th {
+			border: solid 1px #E3F2FD;
+			text-align: center;
+			cursor: pointer;
+		}
+		.sequence {
+		text-align: center;
+	}
+	.hover {
+		background-color: #E3F2FD;
+	}
+</style>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<table id="tableSort" >
+<thead>
+<tr>
+<th bgcolor="#1565C0"></th>
+<th type= nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">sugg</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">strat</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">name</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">area</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">industry</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">market</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">list_date</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">buy_date</font></td>
+<th type=number nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">buy_price</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">ts_code</font></td>
+<th type=string nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">gain</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">close</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">turnover_rate</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">turnover_rate_f</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">volume_ratio</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">pe</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">pe_ttm</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">pb</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">ps</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">ps_ttm</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">dv_ratio</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">dv_ttm</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">total_share</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">float_share</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">free_share</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">total_mv</font></td>
+<th type=37 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">circ_mv</font></td>
+<th type=3 nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">concept</font></td>
+<th type= nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">strat</font></td>
+<th type= nowrap="nowrap"; bgcolor="#1565C0"><font color="#FFFAFA">sugg</font></td>
+</thead>
+</tr>
+<tr>
+<td class="sequence">1</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300737" title="年报预增:水利:深股通:" style="text-decoration:none">科顺股份</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+基金重仓：2023-09-30	3	3	5.94%	6.58%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">广东</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/其他建材.html" style="text-decoration:none"><font color="#0D47A1">其他建材</font><font style="color:#c44536;opacity:0.1319"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">创业板</td>
+<td nowrap="nowrap" style="text-align:center">20180125</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.563604;text-align:right">4.77</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300737" style="text-decoration:none">300737.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">-0.83%</td>
+<td nowrap="nowrap" style="text-align:center">4.73</td>
+<td nowrap="nowrap" style="text-align:center">1.9751</td>
+<td nowrap="nowrap" style="text-align:center">2.9031</td>
+<td nowrap="nowrap" style="text-align:center">1.61</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">1.0728</td>
+<td nowrap="nowrap" style="text-align:center">0.6609</td>
+<td nowrap="nowrap" style="text-align:center">0.7676</td>
+<td nowrap="nowrap" style="text-align:center">1.6913</td>
+<td nowrap="nowrap" style="text-align:center">1.6913</td>
+<td nowrap="nowrap" style="text-align:center">110996.8217</td>
+<td nowrap="nowrap" style="text-align:center">88691.613</td>
+<td nowrap="nowrap" style="text-align:center">60338.2034</td>
+<td nowrap="nowrap" style="text-align:center">525014.9666</td>
+<td nowrap="nowrap" style="text-align:center">419511.3295</td>
+<td nowrap="nowrap" style="text-align:center">年报预增:水利:深股通:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">2</td>
+<td nowrap="nowrap"; bgcolor="lightseagreen">sell</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002250" title="MSCI概念:金改:创新药:小额贷款:深股通:融券标的股:融资标的股:融资融券:转融券标的:" style="text-decoration:none">联化科技</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	4	2.94%	6.61%
+基金重仓：2023-09-30	2	4	2.94%	6.61%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">浙江</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/化工原料.html" style="text-decoration:none"><font color="#0D47A1">化工原料</font><font style="color:#c44536;opacity:0.26157"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20080619</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.505652;text-align:right">6.16</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002250" style="text-decoration:none">002250.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">0.64%</td>
+<td nowrap="nowrap" style="text-align:center">6.2</td>
+<td nowrap="nowrap" style="text-align:center">1.5059</td>
+<td nowrap="nowrap" style="text-align:center">2.0314</td>
+<td nowrap="nowrap" style="text-align:center">0.77</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">0.8968</td>
+<td nowrap="nowrap" style="text-align:center">0.8771</td>
+<td nowrap="nowrap" style="text-align:center">0.9771</td>
+<td nowrap="nowrap" style="text-align:center">0.3226</td>
+<td nowrap="nowrap" style="text-align:center">0.3226</td>
+<td nowrap="nowrap" style="text-align:center">91133.3117</td>
+<td nowrap="nowrap" style="text-align:center">90653.4156</td>
+<td nowrap="nowrap" style="text-align:center">67199.8303</td>
+<td nowrap="nowrap" style="text-align:center">565026.5325</td>
+<td nowrap="nowrap" style="text-align:center">562051.1767</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:金改:创新药:小额贷款:深股通:融券标的股:融资标的股:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">sell</td>
+</tr>
+<tr>
+<td class="sequence">3</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ001914" title="MSCI概念:深股通:物业管理:融券标的股:融资标的股:融资融券:转融券标的:" style="text-decoration:none">招商积余</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	5	5	6.17%	6.22%
+基金重仓：2023-09-30	4	4	5.17%	4.76%
+QFii重仓：2023-09-30	1	1	1.41%	1.41%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">深圳</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/房产服务.html" style="text-decoration:none"><font color="#0D47A1">房产服务</font><font style="color:#197278;opacity:0.0003"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">19940928</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.331793;text-align:right">10.33</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ001914" style="text-decoration:none">001914.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">20.42%</td>
+<td nowrap="nowrap" style="text-align:center">12.44</td>
+<td nowrap="nowrap" style="text-align:center">1.4744</td>
+<td nowrap="nowrap" style="text-align:center">3.5758</td>
+<td nowrap="nowrap" style="text-align:center">1.09</td>
+<td nowrap="nowrap" style="text-align:center">15.6939</td>
+<td nowrap="nowrap" style="text-align:center">15.6939</td>
+<td nowrap="nowrap" style="text-align:center">1.266</td>
+<td nowrap="nowrap" style="text-align:center">0.7681</td>
+<td nowrap="nowrap" style="text-align:center">0.7681</td>
+<td nowrap="nowrap" style="text-align:center">1.3666</td>
+<td nowrap="nowrap" style="text-align:center">1.3666</td>
+<td nowrap="nowrap" style="text-align:center">106034.606</td>
+<td nowrap="nowrap" style="text-align:center">106034.276</td>
+<td nowrap="nowrap" style="text-align:center">43720.2971</td>
+<td nowrap="nowrap" style="text-align:center">1319070.4986</td>
+<td nowrap="nowrap" style="text-align:center">1319066.3934</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:深股通:物业管理:融券标的股:融资标的股:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">4</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ000963" title="MSCI概念:仿制药:养老金持股:冬虫夏草:冷链物流:创新药:化妆护肤品:医保目录:医美概念:医药电商:抗癌:标普道琼斯A股:深股通:生物医药:老龄化:胰岛素:融券标的股:融资标的股:融资融券:转融券标的:" style="text-decoration:none">华东医药</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	6	6	5.60%	5.95%
+基金重仓：2023-09-30	4	4	4.49%	4.88%
+QFii重仓：2022-09-30	1	1	0.51%	0.41%
+社保重仓：2023-09-30	2	2	1.10%	1.08%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">浙江</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/化学制药.html" style="text-decoration:none"><font color="#0D47A1">化学制药</font><font style="color:#c44536;opacity:0.14288"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20000127</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.946256;text-align:right">31.39</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ000963" style="text-decoration:none">000963.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">17.33%</td>
+<td nowrap="nowrap" style="text-align:center">36.83</td>
+<td nowrap="nowrap" style="text-align:center">0.5904</td>
+<td nowrap="nowrap" style="text-align:center">1.411</td>
+<td nowrap="nowrap" style="text-align:center">0.84</td>
+<td nowrap="nowrap" style="text-align:center">22.7565</td>
+<td nowrap="nowrap" style="text-align:center">20.112</td>
+<td nowrap="nowrap" style="text-align:center">2.9316</td>
+<td nowrap="nowrap" style="text-align:center">1.5903</td>
+<td nowrap="nowrap" style="text-align:center">1.549</td>
+<td nowrap="nowrap" style="text-align:center">2.5254</td>
+<td nowrap="nowrap" style="text-align:center">2.5254</td>
+<td nowrap="nowrap" style="text-align:center">175407.7048</td>
+<td nowrap="nowrap" style="text-align:center">175194.1228</td>
+<td nowrap="nowrap" style="text-align:center">73300.3071</td>
+<td nowrap="nowrap" style="text-align:center">6460265.7678</td>
+<td nowrap="nowrap" style="text-align:center">6452399.5427</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:仿制药:养老金持股:冬虫夏草:冷链物流:创新药:化妆护肤品:医保目录:医美概念:医药电商:抗癌:标普道琼斯A股:深股通:生物医药:老龄化:胰岛素:融券标的股:融资标的股:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">5</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ000402" title="MSCI概念:中央政务区:北京国资改革:参股券商:地方国资改革:机构重仓:标普道琼斯A股:深股通:碳交易:融券标的股:融资标的股:融资融券:转融券标的:" style="text-decoration:none">金融街</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	2	5.35%	5.34%
+基金重仓：2023-09-30	1	1	0.52%	0.51%
+社保重仓：2022-06-30	1	0	0.48%	0.00%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">北京</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/全国地产.html" style="text-decoration:none"><font color="#0D47A1">全国地产</font><font style="color:#197278;opacity:0.66202"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">19960626</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.631147;text-align:right">3.15</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ000402" style="text-decoration:none">000402.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">-12.38%</td>
+<td nowrap="nowrap" style="text-align:center">2.76</td>
+<td nowrap="nowrap" style="text-align:center">1.6214</td>
+<td nowrap="nowrap" style="text-align:center">3.4107</td>
+<td nowrap="nowrap" style="text-align:center">1.79</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">0.2473</td>
+<td nowrap="nowrap" style="text-align:center">0.6562</td>
+<td nowrap="nowrap" style="text-align:center">0.5138</td>
+<td nowrap="nowrap" style="text-align:center">0.0</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">298892.9907</td>
+<td nowrap="nowrap" style="text-align:center">298822.9902</td>
+<td nowrap="nowrap" style="text-align:center">142054.4529</td>
+<td nowrap="nowrap" style="text-align:center">824944.6543</td>
+<td nowrap="nowrap" style="text-align:center">824751.453</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:中央政务区:北京国资改革:参股券商:地方国资改革:机构重仓:标普道琼斯A股:深股通:碳交易:融券标的股:融资标的股:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">6</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603348" title="特斯拉:蔚来汽车概念:" style="text-decoration:none">文灿股份</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	3	4	7.60%	9.78%
+基金重仓：2023-09-30	2	3	6.04%	7.49%
+社保重仓：2023-09-30	1	1	1.56%	2.30%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">广东</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/汽车配件.html" style="text-decoration:none"><font color="#0D47A1">汽车配件</font><font style="color:#c44536;opacity:0.03975"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20180426</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.804918;text-align:right">28.00</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603348" style="text-decoration:none">603348.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-27.24%</td>
+<td nowrap="nowrap" style="text-align:center">20.37</td>
+<td nowrap="nowrap" style="text-align:center">1.0384</td>
+<td nowrap="nowrap" style="text-align:center">1.6791</td>
+<td nowrap="nowrap" style="text-align:center">0.62</td>
+<td nowrap="nowrap" style="text-align:center">127.0189</td>
+<td nowrap="nowrap" style="text-align:center">65.4261</td>
+<td nowrap="nowrap" style="text-align:center">1.5041</td>
+<td nowrap="nowrap" style="text-align:center">1.2557</td>
+<td nowrap="nowrap" style="text-align:center">1.0706</td>
+<td nowrap="nowrap" style="text-align:center">0.7219</td>
+<td nowrap="nowrap" style="text-align:center">0.7219</td>
+<td nowrap="nowrap" style="text-align:center">31447.7192</td>
+<td nowrap="nowrap" style="text-align:center">31447.7192</td>
+<td nowrap="nowrap" style="text-align:center">19447.7192</td>
+<td nowrap="nowrap" style="text-align:center">640590.0401</td>
+<td nowrap="nowrap" style="text-align:center">640590.0401</td>
+<td nowrap="nowrap" style="text-align:center">特斯拉:蔚来汽车概念:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">7</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603185" title="光伏概念:工业4.0:年报预增:标普道琼斯A股:沪股通:" style="text-decoration:none">弘元绿能</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	3	1	3.93%	1.03%
+基金重仓：2023-09-30	3	3	4.32%	4.33%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">江苏</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/电气设备.html" style="text-decoration:none"><font color="#0D47A1">电气设备</font><font style="color:#197278;opacity:0.07022"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20181228</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.685259;text-align:right">25.13</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603185" style="text-decoration:none">603185.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-47.83%</td>
+<td nowrap="nowrap" style="text-align:center">13.11</td>
+<td nowrap="nowrap" style="text-align:center">0.5205</td>
+<td nowrap="nowrap" style="text-align:center">0.8949</td>
+<td nowrap="nowrap" style="text-align:center">0.61</td>
+<td nowrap="nowrap" style="text-align:center">12.0204</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">0.6873</td>
+<td nowrap="nowrap" style="text-align:center">0.7507</td>
+<td nowrap="nowrap" style="text-align:center">1.1687</td>
+<td nowrap="nowrap" style="text-align:center">0.1523</td>
+<td nowrap="nowrap" style="text-align:center">0.1523</td>
+<td nowrap="nowrap" style="text-align:center">67902.2202</td>
+<td nowrap="nowrap" style="text-align:center">67902.2202</td>
+<td nowrap="nowrap" style="text-align:center">39493.7121</td>
+<td nowrap="nowrap" style="text-align:center">890198.1068</td>
+<td nowrap="nowrap" style="text-align:center">890198.1068</td>
+<td nowrap="nowrap" style="text-align:center">光伏概念:工业4.0:年报预增:标普道琼斯A股:沪股通:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">8</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603077" title="光伏概念:标普道琼斯A股:沪股通:消毒剂:玻璃:草甘膦:" style="text-decoration:none">和邦生物</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	1	0.51%	0.39%
+基金重仓：2023-09-30	1	1	0.51%	0.39%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">四川</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/化工原料.html" style="text-decoration:none"><font color="#0D47A1">化工原料</font><font style="color:#c44536;opacity:0.26157"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20120731</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.665752;text-align:right">2.32</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603077" style="text-decoration:none">603077.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-26.29%</td>
+<td nowrap="nowrap" style="text-align:center">1.71</td>
+<td nowrap="nowrap" style="text-align:center">0.4855</td>
+<td nowrap="nowrap" style="text-align:center">0.8366</td>
+<td nowrap="nowrap" style="text-align:center">0.78</td>
+<td nowrap="nowrap" style="text-align:center">11.7682</td>
+<td nowrap="nowrap" style="text-align:center">31.1038</td>
+<td nowrap="nowrap" style="text-align:center">0.8117</td>
+<td nowrap="nowrap" style="text-align:center">1.7114</td>
+<td nowrap="nowrap" style="text-align:center">1.6409</td>
+<td nowrap="nowrap" style="text-align:center">1.0629</td>
+<td nowrap="nowrap" style="text-align:center">1.0629</td>
+<td nowrap="nowrap" style="text-align:center">883125.0228</td>
+<td nowrap="nowrap" style="text-align:center">883125.0228</td>
+<td nowrap="nowrap" style="text-align:center">512465.6707</td>
+<td nowrap="nowrap" style="text-align:center">1510143.789</td>
+<td nowrap="nowrap" style="text-align:center">1510143.789</td>
+<td nowrap="nowrap" style="text-align:center">光伏概念:标普道琼斯A股:沪股通:消毒剂:玻璃:草甘膦:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">9</td>
+<td nowrap="nowrap"; bgcolor="lightseagreen">sell</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH601908" title="光伏概念:参股保险:多晶硅:太阳能:年报预增:新能源:标普道琼斯A股:风电:碳化硅:稀土永磁:脱硫脱硝:节能环保:蓝宝石:融资租赁:高端装备:" style="text-decoration:none">京运通</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	4	4	3.94%	3.71%
+基金重仓：2023-09-30	4	4	2.76%	2.86%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">北京</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/电气设备.html" style="text-decoration:none"><font color="#0D47A1">电气设备</font><font style="color:#197278;opacity:0.07022"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20110908</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.600294;text-align:right">3.89</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH601908" style="text-decoration:none">601908.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-37.27%</td>
+<td nowrap="nowrap" style="text-align:center">2.44</td>
+<td nowrap="nowrap" style="text-align:center">0.5796</td>
+<td nowrap="nowrap" style="text-align:center">1.0727</td>
+<td nowrap="nowrap" style="text-align:center">0.57</td>
+<td nowrap="nowrap" style="text-align:center">24.9692</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">0.5908</td>
+<td nowrap="nowrap" style="text-align:center">0.561</td>
+<td nowrap="nowrap" style="text-align:center">0.9125</td>
+<td nowrap="nowrap" style="text-align:center">0.5328</td>
+<td nowrap="nowrap" style="text-align:center">0.5328</td>
+<td nowrap="nowrap" style="text-align:center">241460.2861</td>
+<td nowrap="nowrap" style="text-align:center">241460.2861</td>
+<td nowrap="nowrap" style="text-align:center">130460.4193</td>
+<td nowrap="nowrap" style="text-align:center">589163.0981</td>
+<td nowrap="nowrap" style="text-align:center">589163.0981</td>
+<td nowrap="nowrap" style="text-align:center">光伏概念:参股保险:多晶硅:太阳能:年报预增:新能源:标普道琼斯A股:风电:碳化硅:稀土永磁:脱硫脱硝:节能环保:蓝宝石:融资租赁:高端装备:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">sell</td>
+</tr>
+<tr>
+<td class="sequence">10</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH601615" title="MSCI概念:光伏概念:年报预增:标普道琼斯A股:沪股通:海上风电:风电:高端装备:" style="text-decoration:none">明阳智能</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	0	1.63%	0%
+社保重仓：2023-09-30	1	1	1.96%	1.96%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">广东</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/电气设备.html" style="text-decoration:none"><font color="#0D47A1">电气设备</font><font style="color:#197278;opacity:0.07022"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20190123</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.341382;text-align:right">10.10</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH601615" style="text-decoration:none">601615.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-2.97%</td>
+<td nowrap="nowrap" style="text-align:center">9.8</td>
+<td nowrap="nowrap" style="text-align:center">1.0153</td>
+<td nowrap="nowrap" style="text-align:center">1.2258</td>
+<td nowrap="nowrap" style="text-align:center">1.01</td>
+<td nowrap="nowrap" style="text-align:center">59.768</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">0.8235</td>
+<td nowrap="nowrap" style="text-align:center">0.799</td>
+<td nowrap="nowrap" style="text-align:center">0.8203</td>
+<td nowrap="nowrap" style="text-align:center">2.9377</td>
+<td nowrap="nowrap" style="text-align:center">2.9377</td>
+<td nowrap="nowrap" style="text-align:center">227149.6706</td>
+<td nowrap="nowrap" style="text-align:center">227149.6706</td>
+<td nowrap="nowrap" style="text-align:center">188137.2608</td>
+<td nowrap="nowrap" style="text-align:center">2226066.7719</td>
+<td nowrap="nowrap" style="text-align:center">2226066.7719</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:光伏概念:年报预增:标普道琼斯A股:沪股通:海上风电:风电:高端装备:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">11</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH601336" title="MSCI概念:互联网保险:标普道琼斯A股:沪股通:蚂蚁金服概念:" style="text-decoration:none">新华保险</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	1	0.40%	0.4%
+基金重仓：2023-03-31	1	1	0.30%	0.33%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">北京</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/保险.html" style="text-decoration:none"><font color="#0D47A1">保险</font><font style="color:#197278;opacity:0.29185"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20111216</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.904563;text-align:right">30.39</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH601336" style="text-decoration:none">601336.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">60.44%</td>
+<td nowrap="nowrap" style="text-align:center">48.76</td>
+<td nowrap="nowrap" style="text-align:center">0.8375</td>
+<td nowrap="nowrap" style="text-align:center">2.39</td>
+<td nowrap="nowrap" style="text-align:center">0.94</td>
+<td nowrap="nowrap" style="text-align:center">5.7993</td>
+<td nowrap="nowrap" style="text-align:center">5.7993</td>
+<td nowrap="nowrap" style="text-align:center">1.5805</td>
+<td nowrap="nowrap" style="text-align:center">1.1475</td>
+<td nowrap="nowrap" style="text-align:center">1.1475</td>
+<td nowrap="nowrap" style="text-align:center">2.8507</td>
+<td nowrap="nowrap" style="text-align:center">2.8507</td>
+<td nowrap="nowrap" style="text-align:center">311954.66</td>
+<td nowrap="nowrap" style="text-align:center">208543.934</td>
+<td nowrap="nowrap" style="text-align:center">73074.6225</td>
+<td nowrap="nowrap" style="text-align:center">15210909.2216</td>
+<td nowrap="nowrap" style="text-align:center">10168602.2218</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:互联网保险:标普道琼斯A股:沪股通:蚂蚁金服概念:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">12</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600655" title="MSCI概念:冰雪产业:化妆护肤品:大消费:标普道琼斯A股:黄金概念:沪股通:白酒概念:老字号:蚂蚁金服概念:迪士尼:" style="text-decoration:none">豫园股份</a></td>
+<td nowrap="nowrap" style="text-align:center">上海</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/百货.html" style="text-decoration:none"><font color="#0D47A1">百货</font><font style="color:#197278;opacity:0.16465"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">19920902</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.504818;text-align:right">6.18</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600655" style="text-decoration:none">600655.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-8.57%</td>
+<td nowrap="nowrap" style="text-align:center">5.65</td>
+<td nowrap="nowrap" style="text-align:center">0.301</td>
+<td nowrap="nowrap" style="text-align:center">0.6052</td>
+<td nowrap="nowrap" style="text-align:center">0.92</td>
+<td nowrap="nowrap" style="text-align:center">175.6611</td>
+<td nowrap="nowrap" style="text-align:center">175.6611</td>
+<td nowrap="nowrap" style="text-align:center">0.619</td>
+<td nowrap="nowrap" style="text-align:center">0.4689</td>
+<td nowrap="nowrap" style="text-align:center">0.4689</td>
+<td nowrap="nowrap" style="text-align:center">3.3567</td>
+<td nowrap="nowrap" style="text-align:center">3.3567</td>
+<td nowrap="nowrap" style="text-align:center">389433.1613</td>
+<td nowrap="nowrap" style="text-align:center">388984.6273</td>
+<td nowrap="nowrap" style="text-align:center">193480.9753</td>
+<td nowrap="nowrap" style="text-align:center">2200297.3613</td>
+<td nowrap="nowrap" style="text-align:center">2197763.1442</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:冰雪产业:化妆护肤品:大消费:标普道琼斯A股:黄金概念:沪股通:白酒概念:老字号:蚂蚁金服概念:迪士尼:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">13</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600606" title="MSCI概念:PPP概念:互联网金融:健康中国:免税店:共享办公:参股银行:寒武纪概念:旅游:机构重仓:标普道琼斯A股:沪股通:特色小镇:独角兽概念:租售同权:蚂蚁金服概念:足球概念:" style="text-decoration:none">绿地控股</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	2	0.70%	0.81%
+基金重仓：2023-09-30	2	2	0.70%	0.81%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">上海</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/全国地产.html" style="text-decoration:none"><font color="#0D47A1">全国地产</font><font style="color:#197278;opacity:0.66202"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">19920327</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.681595;text-align:right">1.94</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600606" style="text-decoration:none">600606.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-6.18%</td>
+<td nowrap="nowrap" style="text-align:center">1.82</td>
+<td nowrap="nowrap" style="text-align:center">0.6481</td>
+<td nowrap="nowrap" style="text-align:center">2.3361</td>
+<td nowrap="nowrap" style="text-align:center">1.52</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">0.3152</td>
+<td nowrap="nowrap" style="text-align:center">0.071</td>
+<td nowrap="nowrap" style="text-align:center">0.096</td>
+<td nowrap="nowrap" style="text-align:center">0.0</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">1405421.8314</td>
+<td nowrap="nowrap" style="text-align:center">1405421.8314</td>
+<td nowrap="nowrap" style="text-align:center">389885.2311</td>
+<td nowrap="nowrap" style="text-align:center">2557867.7331</td>
+<td nowrap="nowrap" style="text-align:center">2557867.7331</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:PPP概念:互联网金融:健康中国:免税店:共享办公:参股银行:寒武纪概念:旅游:机构重仓:标普道琼斯A股:沪股通:特色小镇:独角兽概念:租售同权:蚂蚁金服概念:足球概念:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">14</td>
+<td nowrap="nowrap"; bgcolor="lightseagreen">sell</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600507" title="债转股:铁矿石:标普道琼斯A股:沪股通:炭素:特钢概念:" style="text-decoration:none">方大特钢</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	1	0.32%	0.44%
+基金重仓：2023-09-30	4	3	1.21%	0.80%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">江西</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/特种钢.html" style="text-decoration:none"><font color="#0D47A1">特种钢</font><font style="color:#197278;opacity:0.375"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20030930</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.585702;text-align:right">4.24</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600507" style="text-decoration:none">600507.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-4.48%</td>
+<td nowrap="nowrap" style="text-align:center">4.05</td>
+<td nowrap="nowrap" style="text-align:center">0.3257</td>
+<td nowrap="nowrap" style="text-align:center">0.5906</td>
+<td nowrap="nowrap" style="text-align:center">0.63</td>
+<td nowrap="nowrap" style="text-align:center">37.7991</td>
+<td nowrap="nowrap" style="text-align:center">37.7991</td>
+<td nowrap="nowrap" style="text-align:center">1.0078</td>
+<td nowrap="nowrap" style="text-align:center">0.4345</td>
+<td nowrap="nowrap" style="text-align:center">0.4345</td>
+<td nowrap="nowrap" style="text-align:center">2.4882</td>
+<td nowrap="nowrap" style="text-align:center">2.4882</td>
+<td nowrap="nowrap" style="text-align:center">231318.789</td>
+<td nowrap="nowrap" style="text-align:center">231318.789</td>
+<td nowrap="nowrap" style="text-align:center">127570.5777</td>
+<td nowrap="nowrap" style="text-align:center">936841.0955</td>
+<td nowrap="nowrap" style="text-align:center">936841.0955</td>
+<td nowrap="nowrap" style="text-align:center">债转股:铁矿石:标普道琼斯A股:沪股通:炭素:特钢概念:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">sell</td>
+</tr>
+<tr>
+<td class="sequence">15</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600500" title="上海自贸区:中字头股票:代糖概念:储能:动力电池回收:可降解塑料:新材料概念:标普道琼斯A股:橡胶:正极材料:环氧丙烷:证金持股:负极材料:" style="text-decoration:none">中化国际</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	1	0.36%	0.3%
+基金重仓：2023-03-31	2	1	0.36%	0.30%
+QFii重仓：2022-06-30	1	0	0.18%	0.00%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">上海</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/塑料.html" style="text-decoration:none"><font color="#0D47A1">塑料</font><font style="color:#c44536;opacity:0.19212"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20000301</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.58862;text-align:right">4.17</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600500" style="text-decoration:none">600500.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-11.51%</td>
+<td nowrap="nowrap" style="text-align:center">3.69</td>
+<td nowrap="nowrap" style="text-align:center">0.6827</td>
+<td nowrap="nowrap" style="text-align:center">1.4948</td>
+<td nowrap="nowrap" style="text-align:center">1.32</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">0.8783</td>
+<td nowrap="nowrap" style="text-align:center">0.244</td>
+<td nowrap="nowrap" style="text-align:center">0.2609</td>
+<td nowrap="nowrap" style="text-align:center">0.0</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">358852.3593</td>
+<td nowrap="nowrap" style="text-align:center">358672.2753</td>
+<td nowrap="nowrap" style="text-align:center">163817.1275</td>
+<td nowrap="nowrap" style="text-align:center">1324165.2058</td>
+<td nowrap="nowrap" style="text-align:center">1323500.6959</td>
+<td nowrap="nowrap" style="text-align:center">上海自贸区:中字头股票:代糖概念:储能:动力电池回收:可降解塑料:新材料概念:标普道琼斯A股:橡胶:正极材料:环氧丙烷:证金持股:负极材料:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">16</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600380" title="MSCI概念:互联网银行:保健品:健康中国:养老金持股:医保目录:单抗:参股券商:参股民营银行:标普道琼斯A股:沪股通:腾讯概念:蚂蚁金服概念:" style="text-decoration:none">健康元</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	4	4	1.91%	1.59%
+基金重仓：2023-09-30	2	1	0.94%	0.47%
+QFii重仓：2023-09-30	1	1	0.54%	0.42%
+社保重仓：2023-06-30	1	1	0.40%	0.30%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">深圳</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/化学制药.html" style="text-decoration:none"><font color="#0D47A1">化学制药</font><font style="color:#c44536;opacity:0.14288"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20010608</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.296354;text-align:right">11.18</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600380" style="text-decoration:none">600380.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-7.42%</td>
+<td nowrap="nowrap" style="text-align:center">10.35</td>
+<td nowrap="nowrap" style="text-align:center">0.5765</td>
+<td nowrap="nowrap" style="text-align:center">1.1294</td>
+<td nowrap="nowrap" style="text-align:center">0.5</td>
+<td nowrap="nowrap" style="text-align:center">13.6559</td>
+<td nowrap="nowrap" style="text-align:center">13.6559</td>
+<td nowrap="nowrap" style="text-align:center">1.3491</td>
+<td nowrap="nowrap" style="text-align:center">1.2123</td>
+<td nowrap="nowrap" style="text-align:center">1.2123</td>
+<td nowrap="nowrap" style="text-align:center">1.7817</td>
+<td nowrap="nowrap" style="text-align:center">1.7817</td>
+<td nowrap="nowrap" style="text-align:center">182945.3386</td>
+<td nowrap="nowrap" style="text-align:center">182945.3386</td>
+<td nowrap="nowrap" style="text-align:center">93379.9733</td>
+<td nowrap="nowrap" style="text-align:center">1893484.2545</td>
+<td nowrap="nowrap" style="text-align:center">1893484.2545</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:互联网银行:保健品:健康中国:养老金持股:医保目录:单抗:参股券商:参股民营银行:标普道琼斯A股:沪股通:腾讯概念:蚂蚁金服概念:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">17</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600196" title="MSCI概念:互联网医疗:仿制药:仿制药一致性评价:体外诊断:分拆上市意愿:创新药:医保目录:医疗器械概念:单抗:银屑病:大消费:干细胞:抗癌:新冠检测:标普道琼斯A股:民营医院:沪股通:流感:青蒿素:生物医药:生物疫苗:疟疾:细胞免疫治疗:老字号:肝素:融资融券:转融券标的:" style="text-decoration:none">复星医药</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	5	5	2.79%	2.91%
+基金重仓：2023-09-30	5	4	2.79%	2.37%
+社保重仓：2023-03-31	1	0	0.53%	0.00%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">上海</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/化学制药.html" style="text-decoration:none"><font color="#0D47A1">化学制药</font><font style="color:#c44536;opacity:0.14288"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">19980807</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.615216;text-align:right">23.45</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600196" style="text-decoration:none">600196.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">2.13%</td>
+<td nowrap="nowrap" style="text-align:center">23.95</td>
+<td nowrap="nowrap" style="text-align:center">0.3789</td>
+<td nowrap="nowrap" style="text-align:center">0.6534</td>
+<td nowrap="nowrap" style="text-align:center">0.55</td>
+<td nowrap="nowrap" style="text-align:center">23.0978</td>
+<td nowrap="nowrap" style="text-align:center">23.0978</td>
+<td nowrap="nowrap" style="text-align:center">1.3537</td>
+<td nowrap="nowrap" style="text-align:center">1.5579</td>
+<td nowrap="nowrap" style="text-align:center">1.5579</td>
+<td nowrap="nowrap" style="text-align:center">1.1269</td>
+<td nowrap="nowrap" style="text-align:center">1.1269</td>
+<td nowrap="nowrap" style="text-align:center">267132.6465</td>
+<td nowrap="nowrap" style="text-align:center">211848.8825</td>
+<td nowrap="nowrap" style="text-align:center">122859.787</td>
+<td nowrap="nowrap" style="text-align:center">6397826.8837</td>
+<td nowrap="nowrap" style="text-align:center">5073780.7359</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:互联网医疗:仿制药:仿制药一致性评价:体外诊断:分拆上市意愿:创新药:医保目录:医疗器械概念:单抗:银屑病:大消费:干细胞:抗癌:新冠检测:标普道琼斯A股:民营医院:沪股通:流感:青蒿素:生物医药:生物疫苗:疟疾:细胞免疫治疗:老字号:肝素:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">18</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600170" title="MSCI概念:PPP概念:上海国资改革:参股券商:地方国资改革:标普道琼斯A股:黄金概念:沪股通:融资融券:转融券标的:迪士尼:" style="text-decoration:none">上海建工</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	2	1.90%	2.18%
+基金重仓：2023-09-30	2	1	1.13%	0.72%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">上海</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/建筑工程.html" style="text-decoration:none"><font color="#0D47A1">建筑工程</font><font style="color:#197278;opacity:0.30415"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">19980623</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.663667;text-align:right">2.37</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600170" style="text-decoration:none">600170.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">9.28%</td>
+<td nowrap="nowrap" style="text-align:center">2.59</td>
+<td nowrap="nowrap" style="text-align:center">2.4288</td>
+<td nowrap="nowrap" style="text-align:center">4.4303</td>
+<td nowrap="nowrap" style="text-align:center">1.47</td>
+<td nowrap="nowrap" style="text-align:center">10.6171</td>
+<td nowrap="nowrap" style="text-align:center">10.6171</td>
+<td nowrap="nowrap" style="text-align:center">0.7328</td>
+<td nowrap="nowrap" style="text-align:center">0.0767</td>
+<td nowrap="nowrap" style="text-align:center">0.0767</td>
+<td nowrap="nowrap" style="text-align:center">2.3166</td>
+<td nowrap="nowrap" style="text-align:center">2.3166</td>
+<td nowrap="nowrap" style="text-align:center">888593.9744</td>
+<td nowrap="nowrap" style="text-align:center">888593.9744</td>
+<td nowrap="nowrap" style="text-align:center">487154.9534</td>
+<td nowrap="nowrap" style="text-align:center">2301458.3937</td>
+<td nowrap="nowrap" style="text-align:center">2301458.3937</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:PPP概念:上海国资改革:参股券商:地方国资改革:标普道琼斯A股:黄金概念:沪股通:融资融券:转融券标的:迪士尼:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">19</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/BJ835985" title="" style="text-decoration:none">海泰新能</a></td>
+<td nowrap="nowrap" style="text-align:center">河北</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/电气设备.html" style="text-decoration:none"><font color="#0D47A1">电气设备</font><font style="color:#197278;opacity:0.07022"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">北交所</td>
+<td nowrap="nowrap" style="text-align:center">20220808</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.488974;text-align:right">6.56</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/BJ835985" style="text-decoration:none">835985.BJ</a></td>
+<td nowrap="nowrap" style="text-align:center">69.96%</td>
+<td nowrap="nowrap" style="text-align:center">11.15</td>
+<td nowrap="nowrap" style="text-align:center">2.4798</td>
+<td nowrap="nowrap" style="text-align:center">3.416</td>
+<td nowrap="nowrap" style="text-align:center">0.82</td>
+<td nowrap="nowrap" style="text-align:center">25.2937</td>
+<td nowrap="nowrap" style="text-align:center">19.0536</td>
+<td nowrap="nowrap" style="text-align:center">2.4203</td>
+<td nowrap="nowrap" style="text-align:center">0.8409</td>
+<td nowrap="nowrap" style="text-align:center">0.9078</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">30947.62</td>
+<td nowrap="nowrap" style="text-align:center">21072.1859</td>
+<td nowrap="nowrap" style="text-align:center">15297.1859</td>
+<td nowrap="nowrap" style="text-align:center">345065.963</td>
+<td nowrap="nowrap" style="text-align:center">234954.8728</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">20</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/BJ835368" title="" style="text-decoration:none">连城数控</a></td>
+<td nowrap="nowrap" style="text-align:center">辽宁</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/专用机械.html" style="text-decoration:none"><font color="#0D47A1">专用机械</font><font style="color:#c44536;opacity:0.04558"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">北交所</td>
+<td nowrap="nowrap" style="text-align:center">20200727</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.841607;text-align:right">28.88</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/BJ835368" style="text-decoration:none">835368.BJ</a></td>
+<td nowrap="nowrap" style="text-align:center">-4.5%</td>
+<td nowrap="nowrap" style="text-align:center">27.58</td>
+<td nowrap="nowrap" style="text-align:center">1.3084</td>
+<td nowrap="nowrap" style="text-align:center">2.2291</td>
+<td nowrap="nowrap" style="text-align:center">0.64</td>
+<td nowrap="nowrap" style="text-align:center">9.5017</td>
+<td nowrap="nowrap" style="text-align:center">18.7279</td>
+<td nowrap="nowrap" style="text-align:center">1.5482</td>
+<td nowrap="nowrap" style="text-align:center">1.0789</td>
+<td nowrap="nowrap" style="text-align:center">1.1359</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">23478.044</td>
+<td nowrap="nowrap" style="text-align:center">22336.9634</td>
+<td nowrap="nowrap" style="text-align:center">13110.5338</td>
+<td nowrap="nowrap" style="text-align:center">647524.4535</td>
+<td nowrap="nowrap" style="text-align:center">616053.4506</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">21</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/BJ834599" title="" style="text-decoration:none">同力股份</a></td>
+<td nowrap="nowrap" style="text-align:center">陕西</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/工程机械.html" style="text-decoration:none"><font color="#0D47A1">工程机械</font><font style="color:#197278;opacity:0.14908"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">北交所</td>
+<td nowrap="nowrap" style="text-align:center">20210222</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240402</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.362229;text-align:right">9.60</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/BJ834599" style="text-decoration:none">834599.BJ</a></td>
+<td nowrap="nowrap" style="text-align:center">123.75%</td>
+<td nowrap="nowrap" style="text-align:center">21.48</td>
+<td nowrap="nowrap" style="text-align:center">4.7958</td>
+<td nowrap="nowrap" style="text-align:center">7.1061</td>
+<td nowrap="nowrap" style="text-align:center">1.57</td>
+<td nowrap="nowrap" style="text-align:center">15.9885</td>
+<td nowrap="nowrap" style="text-align:center">12.635</td>
+<td nowrap="nowrap" style="text-align:center">3.1808</td>
+<td nowrap="nowrap" style="text-align:center">1.677</td>
+<td nowrap="nowrap" style="text-align:center">1.589</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">45752.5</td>
+<td nowrap="nowrap" style="text-align:center">34574.9346</td>
+<td nowrap="nowrap" style="text-align:center">23334.0137</td>
+<td nowrap="nowrap" style="text-align:center">982763.7</td>
+<td nowrap="nowrap" style="text-align:center">742669.5952</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">22</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002841" title="MSCI概念:云办公:在线教育:小米概念:智能家居:智能穿戴:标普道琼斯A股:深股通:融券标的股:融资标的股:融资融券:超清视频:转融券标的:" style="text-decoration:none">视源股份</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+基金重仓：2022-06-30	1	0	1.48%	0.00%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">广东</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/元器件.html" style="text-decoration:none"><font color="#0D47A1">元器件</font><font style="color:#197278;opacity:0.2125"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20170119</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240401</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.07884;text-align:right">34.57</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002841" style="text-decoration:none">002841.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">-5.84%</td>
+<td nowrap="nowrap" style="text-align:center">32.55</td>
+<td nowrap="nowrap" style="text-align:center">0.4792</td>
+<td nowrap="nowrap" style="text-align:center">0.6892</td>
+<td nowrap="nowrap" style="text-align:center">0.6</td>
+<td nowrap="nowrap" style="text-align:center">16.5367</td>
+<td nowrap="nowrap" style="text-align:center">23.3141</td>
+<td nowrap="nowrap" style="text-align:center">1.7841</td>
+<td nowrap="nowrap" style="text-align:center">1.1231</td>
+<td nowrap="nowrap" style="text-align:center">1.0088</td>
+<td nowrap="nowrap" style="text-align:center">2.612</td>
+<td nowrap="nowrap" style="text-align:center">2.612</td>
+<td nowrap="nowrap" style="text-align:center">69601.6545</td>
+<td nowrap="nowrap" style="text-align:center">52135.3883</td>
+<td nowrap="nowrap" style="text-align:center">36253.1483</td>
+<td nowrap="nowrap" style="text-align:center">2265533.854</td>
+<td nowrap="nowrap" style="text-align:center">1697006.8892</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:云办公:在线教育:小米概念:智能家居:智能穿戴:标普道琼斯A股:深股通:融券标的股:融资标的股:融资融券:超清视频:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">23</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002756" title="互联网金融:养老金持股:军工:锂电原料:核电:深股通:特钢概念:" style="text-decoration:none">永兴材料</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	4	3	4.08%	3.37%
+基金重仓：2023-09-30	4	3	4.08%	3.37%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">浙江</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/小金属.html" style="text-decoration:none"><font color="#0D47A1">小金属</font><font style="color:#197278;opacity:0.1295"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20150515</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240401</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.62335;text-align:right">47.63</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002756" style="text-decoration:none">002756.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">-36.55%</td>
+<td nowrap="nowrap" style="text-align:center">30.22</td>
+<td nowrap="nowrap" style="text-align:center">0.7854</td>
+<td nowrap="nowrap" style="text-align:center">1.0109</td>
+<td nowrap="nowrap" style="text-align:center">0.59</td>
+<td nowrap="nowrap" style="text-align:center">15.613</td>
+<td nowrap="nowrap" style="text-align:center">15.613</td>
+<td nowrap="nowrap" style="text-align:center">1.3182</td>
+<td nowrap="nowrap" style="text-align:center">2.0178</td>
+<td nowrap="nowrap" style="text-align:center">2.0178</td>
+<td nowrap="nowrap" style="text-align:center">8.1443</td>
+<td nowrap="nowrap" style="text-align:center">8.1443</td>
+<td nowrap="nowrap" style="text-align:center">53910.154</td>
+<td nowrap="nowrap" style="text-align:center">38869.4078</td>
+<td nowrap="nowrap" style="text-align:center">30198.6526</td>
+<td nowrap="nowrap" style="text-align:center">1629164.8539</td>
+<td nowrap="nowrap" style="text-align:center">1174633.5037</td>
+<td nowrap="nowrap" style="text-align:center">互联网金融:养老金持股:军工:锂电原料:核电:深股通:特钢概念:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">24</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002466" title="MSCI概念:化肥:固态电池:锂电原料:标普道琼斯A股:特斯拉:融券标的股:融资标的股:融资融券:转融券标的:" style="text-decoration:none">天齐锂业</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	5	6	2.45%	3.11%
+基金重仓：2023-09-30	5	5	2.17%	2.38%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">四川</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/小金属.html" style="text-decoration:none"><font color="#0D47A1">小金属</font><font style="color:#197278;opacity:0.1295"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20100831</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240401</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:1.63752;text-align:right">47.97</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002466" style="text-decoration:none">002466.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">-42.75%</td>
+<td nowrap="nowrap" style="text-align:center">27.46</td>
+<td nowrap="nowrap" style="text-align:center">0.5272</td>
+<td nowrap="nowrap" style="text-align:center">0.7344</td>
+<td nowrap="nowrap" style="text-align:center">0.54</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">1.0758</td>
+<td nowrap="nowrap" style="text-align:center">3.4499</td>
+<td nowrap="nowrap" style="text-align:center">3.4499</td>
+<td nowrap="nowrap" style="text-align:center">4.9147</td>
+<td nowrap="nowrap" style="text-align:center">4.9147</td>
+<td nowrap="nowrap" style="text-align:center">164122.1583</td>
+<td nowrap="nowrap" style="text-align:center">147584.5634</td>
+<td nowrap="nowrap" style="text-align:center">105952.9202</td>
+<td nowrap="nowrap" style="text-align:center">4506794.4669</td>
+<td nowrap="nowrap" style="text-align:center">4052672.111</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:化肥:固态电池:锂电原料:标普道琼斯A股:特斯拉:融券标的股:融资标的股:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">25</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002064" title="MSCI概念:参股民营银行:可降解塑料:标普道琼斯A股:氨纶:深股通:融券标的股:融资标的股:融资融券:转融券标的:" style="text-decoration:none">华峰化学</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	1	0.40%	0.46%
+基金重仓：2023-09-30	1	1	0.40%	0.46%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">浙江</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/化纤.html" style="text-decoration:none"><font color="#0D47A1">化纤</font><font style="color:#197278;opacity:0.15862"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20060823</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240401</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.481887;text-align:right">6.73</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002064" style="text-decoration:none">002064.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">-0.44%</td>
+<td nowrap="nowrap" style="text-align:center">6.7</td>
+<td nowrap="nowrap" style="text-align:center">0.2887</td>
+<td nowrap="nowrap" style="text-align:center">0.8586</td>
+<td nowrap="nowrap" style="text-align:center">0.51</td>
+<td nowrap="nowrap" style="text-align:center">14.9773</td>
+<td nowrap="nowrap" style="text-align:center">14.9773</td>
+<td nowrap="nowrap" style="text-align:center">1.2568</td>
+<td nowrap="nowrap" style="text-align:center">1.2346</td>
+<td nowrap="nowrap" style="text-align:center">1.2346</td>
+<td nowrap="nowrap" style="text-align:center">2.2388</td>
+<td nowrap="nowrap" style="text-align:center">2.2388</td>
+<td nowrap="nowrap" style="text-align:center">496254.3897</td>
+<td nowrap="nowrap" style="text-align:center">495199.0572</td>
+<td nowrap="nowrap" style="text-align:center">166498.7545</td>
+<td nowrap="nowrap" style="text-align:center">3324904.411</td>
+<td nowrap="nowrap" style="text-align:center">3317833.6832</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:参股民营银行:可降解塑料:标普道琼斯A股:氨纶:深股通:融券标的股:融资标的股:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">26</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ000906" title="互联网钢铁:地方国资改革:浙江国资改革:电子商务:融资租赁:" style="text-decoration:none">浙商中拓</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	3	1	2.03%	0.46%
+基金重仓：2023-09-30	1	1	0.46%	0.46%
+社保重仓：2023-09-30	2	0	1.57%	0.00%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">浙江</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/仓储物流.html" style="text-decoration:none"><font color="#0D47A1">仓储物流</font><font style="color:#197278;opacity:0.00038"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">19990707</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240401</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.449783;text-align:right">7.50</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ000906" style="text-decoration:none">000906.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">-19.46%</td>
+<td nowrap="nowrap" style="text-align:center">6.04</td>
+<td nowrap="nowrap" style="text-align:center">1.1285</td>
+<td nowrap="nowrap" style="text-align:center">2.0292</td>
+<td nowrap="nowrap" style="text-align:center">0.59</td>
+<td nowrap="nowrap" style="text-align:center">6.2669</td>
+<td nowrap="nowrap" style="text-align:center">8.1897</td>
+<td nowrap="nowrap" style="text-align:center">0.9042</td>
+<td nowrap="nowrap" style="text-align:center">0.0211</td>
+<td nowrap="nowrap" style="text-align:center">0.0216</td>
+<td nowrap="nowrap" style="text-align:center">5.7205</td>
+<td nowrap="nowrap" style="text-align:center">5.7205</td>
+<td nowrap="nowrap" style="text-align:center">70856.1679</td>
+<td nowrap="nowrap" style="text-align:center">70202.0764</td>
+<td nowrap="nowrap" style="text-align:center">39039.735</td>
+<td nowrap="nowrap" style="text-align:center">427971.2541</td>
+<td nowrap="nowrap" style="text-align:center">424020.5415</td>
+<td nowrap="nowrap" style="text-align:center">互联网钢铁:地方国资改革:浙江国资改革:电子商务:融资租赁:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">27</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH601568" title="PVC:地方国资改革:新股与次新股:核准制次新股:水泥:烧碱:煤化工:聚氯乙烯:" style="text-decoration:none">北元集团</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	1	0.40%	0.18%
+基金重仓：2023-09-30	2	1	0.40%	0.18%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">陕西</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/化工原料.html" style="text-decoration:none"><font color="#0D47A1">化工原料</font><font style="color:#c44536;opacity:0.26157"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20201020</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240401</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.575278;text-align:right">4.49</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH601568" style="text-decoration:none">601568.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-12.69%</td>
+<td nowrap="nowrap" style="text-align:center">3.92</td>
+<td nowrap="nowrap" style="text-align:center">0.3199</td>
+<td nowrap="nowrap" style="text-align:center">0.8185</td>
+<td nowrap="nowrap" style="text-align:center">0.49</td>
+<td nowrap="nowrap" style="text-align:center">41.7938</td>
+<td nowrap="nowrap" style="text-align:center">66.1026</td>
+<td nowrap="nowrap" style="text-align:center">1.3376</td>
+<td nowrap="nowrap" style="text-align:center">1.4199</td>
+<td nowrap="nowrap" style="text-align:center">1.545</td>
+<td nowrap="nowrap" style="text-align:center">2.551</td>
+<td nowrap="nowrap" style="text-align:center">2.551</td>
+<td nowrap="nowrap" style="text-align:center">397222.2224</td>
+<td nowrap="nowrap" style="text-align:center">397222.2224</td>
+<td nowrap="nowrap" style="text-align:center">155256.3856</td>
+<td nowrap="nowrap" style="text-align:center">1557111.1118</td>
+<td nowrap="nowrap" style="text-align:center">1557111.1118</td>
+<td nowrap="nowrap" style="text-align:center">PVC:地方国资改革:新股与次新股:核准制次新股:水泥:烧碱:煤化工:聚氯乙烯:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">28</td>
+<td nowrap="nowrap"; bgcolor="lightseagreen">sell</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600873" title="参股银行:生物疫苗:饲料:证金持股:调味品:" style="text-decoration:none">梅花生物</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	3	3	5.14%	5.32%
+基金重仓：2024-03-31	3	3	5.14%	5.32%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">西藏</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/食品.html" style="text-decoration:none"><font color="#0D47A1">食品</font><font style="color:#c44536;opacity:0.22325"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">19950217</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240401</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.331793;text-align:right">10.33</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600873" style="text-decoration:none">600873.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">4.54%</td>
+<td nowrap="nowrap" style="text-align:center">10.8</td>
+<td nowrap="nowrap" style="text-align:center">0.5789</td>
+<td nowrap="nowrap" style="text-align:center">0.8574</td>
+<td nowrap="nowrap" style="text-align:center">0.57</td>
+<td nowrap="nowrap" style="text-align:center">11.2428</td>
+<td nowrap="nowrap" style="text-align:center">11.2428</td>
+<td nowrap="nowrap" style="text-align:center">2.1139</td>
+<td nowrap="nowrap" style="text-align:center">1.229</td>
+<td nowrap="nowrap" style="text-align:center">1.229</td>
+<td nowrap="nowrap" style="text-align:center">5.5093</td>
+<td nowrap="nowrap" style="text-align:center">5.5093</td>
+<td nowrap="nowrap" style="text-align:center">285278.875</td>
+<td nowrap="nowrap" style="text-align:center">285278.875</td>
+<td nowrap="nowrap" style="text-align:center">192623.2943</td>
+<td nowrap="nowrap" style="text-align:center">3081011.85</td>
+<td nowrap="nowrap" style="text-align:center">3081011.85</td>
+<td nowrap="nowrap" style="text-align:center">参股银行:生物疫苗:饲料:证金持股:调味品:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">sell</td>
+</tr>
+<tr>
+<td class="sequence">29</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600741" title="MSCI概念:上海国资改革:参股券商:智能汽车:机构重仓:标普道琼斯A股:沪股通:特斯拉:证金持股:迪士尼:" style="text-decoration:none">华域汽车</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	4	5	2.59%	3.24%
+基金重仓：2023-09-30	2	2	1.52%	1.52%
+QFii重仓：2022-06-30	1	1	0.54%	0.54%
+社保重仓：2023-09-30	1	1	0.95%	0.95%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">上海</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/汽车配件.html" style="text-decoration:none"><font color="#0D47A1">汽车配件</font><font style="color:#c44536;opacity:0.03975"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">19960826</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240401</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.335874;text-align:right">16.75</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600741" style="text-decoration:none">600741.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-1.07%</td>
+<td nowrap="nowrap" style="text-align:center">16.57</td>
+<td nowrap="nowrap" style="text-align:center">0.2591</td>
+<td nowrap="nowrap" style="text-align:center">0.6217</td>
+<td nowrap="nowrap" style="text-align:center">0.59</td>
+<td nowrap="nowrap" style="text-align:center">7.2414</td>
+<td nowrap="nowrap" style="text-align:center">7.5198</td>
+<td nowrap="nowrap" style="text-align:center">0.8691</td>
+<td nowrap="nowrap" style="text-align:center">0.3099</td>
+<td nowrap="nowrap" style="text-align:center">0.3137</td>
+<td nowrap="nowrap" style="text-align:center">4.5263</td>
+<td nowrap="nowrap" style="text-align:center">4.5263</td>
+<td nowrap="nowrap" style="text-align:center">315272.3984</td>
+<td nowrap="nowrap" style="text-align:center">315272.3984</td>
+<td nowrap="nowrap" style="text-align:center">131406.0855</td>
+<td nowrap="nowrap" style="text-align:center">5224063.6415</td>
+<td nowrap="nowrap" style="text-align:center">5224063.6415</td>
+<td nowrap="nowrap" style="text-align:center">MSCI概念:上海国资改革:参股券商:智能汽车:机构重仓:标普道琼斯A股:沪股通:特斯拉:证金持股:迪士尼:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">30</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600681" title="LNG加气站:天然气:标普道琼斯A股:沪股通:美丽中国:" style="text-decoration:none">百川能源</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	1	3.22%	2.46%
+基金重仓：2023-09-30	2	1	3.22%	2.46%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">湖北</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/供气供热.html" style="text-decoration:none"><font color="#0D47A1">供气供热</font><font style="color:#197278;opacity:0.0077"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">19931018</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240401</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.606965;text-align:right">3.73</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600681" style="text-decoration:none">600681.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-12.06%</td>
+<td nowrap="nowrap" style="text-align:center">3.28</td>
+<td nowrap="nowrap" style="text-align:center">0.387</td>
+<td nowrap="nowrap" style="text-align:center">0.9518</td>
+<td nowrap="nowrap" style="text-align:center">0.64</td>
+<td nowrap="nowrap" style="text-align:center">11.9374</td>
+<td nowrap="nowrap" style="text-align:center">15.9885</td>
+<td nowrap="nowrap" style="text-align:center">1.2926</td>
+<td nowrap="nowrap" style="text-align:center">0.842</td>
+<td nowrap="nowrap" style="text-align:center">0.8322</td>
+<td nowrap="nowrap" style="text-align:center">6.7073</td>
+<td nowrap="nowrap" style="text-align:center">6.7073</td>
+<td nowrap="nowrap" style="text-align:center">134085.481</td>
+<td nowrap="nowrap" style="text-align:center">133980.8772</td>
+<td nowrap="nowrap" style="text-align:center">54478.4637</td>
+<td nowrap="nowrap" style="text-align:center">439800.3777</td>
+<td nowrap="nowrap" style="text-align:center">439457.2772</td>
+<td nowrap="nowrap" style="text-align:center">LNG加气站:天然气:标普道琼斯A股:沪股通:美丽中国:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">31</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600438" title="HIT电池:MSCI概念:光伏概念:农村电商:多晶硅:太阳能:标普道琼斯A股:沪股通:饲料:" style="text-decoration:none">通威股份</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	4	3	3.11%	2.64%
+基金重仓：2023-09-30	4	3	2.82%	2.13%
+社保重仓：2023-09-30	1	1	0.97%	0.97%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">四川</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/电气设备.html" style="text-decoration:none"><font color="#0D47A1">电气设备</font><font style="color:#197278;opacity:0.07022"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20040302</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240401</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.674836;text-align:right">24.88</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600438" style="text-decoration:none">600438.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-30.58%</td>
+<td nowrap="nowrap" style="text-align:center">17.27</td>
+<td nowrap="nowrap" style="text-align:center">0.4917</td>
+<td nowrap="nowrap" style="text-align:center">0.8979</td>
+<td nowrap="nowrap" style="text-align:center">0.6</td>
+<td nowrap="nowrap" style="text-align:center">5.7279</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">1.5687</td>
+<td nowrap="nowrap" style="text-align:center">0.5589</td>
+<td nowrap="nowrap" style="text-align:center">0.8103</td>
+<td nowrap="nowrap" style="text-align:center">5.2169</td>
+<td nowrap="nowrap" style="text-align:center">5.2169</td>
+<td nowrap="nowrap" style="text-align:center">450198.5719</td>
+<td nowrap="nowrap" style="text-align:center">450198.5719</td>
+<td nowrap="nowrap" style="text-align:center">246545.1232</td>
+<td nowrap="nowrap" style="text-align:center">7774929.3367</td>
+<td nowrap="nowrap" style="text-align:center">7774929.3367</td>
+<td nowrap="nowrap" style="text-align:center">HIT电池:MSCI概念:光伏概念:农村电商:多晶硅:太阳能:标普道琼斯A股:沪股通:饲料:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">32</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600348" title="MSCI预期:优先股概念:地方国资改革:山西国资改革:标普道琼斯A股:沪股通:煤化工:煤层气:煤炭概念:" style="text-decoration:none">华阳股份</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	3	5	1.08%	1.86%
+基金重仓：2023-09-30	3	5	1.08%	1.86%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">山西</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/煤炭开采.html" style="text-decoration:none"><font color="#0D47A1">煤炭开采</font><font style="color:#197278;opacity:0.53"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20030821</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240401</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.380573;text-align:right">9.16</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600348" style="text-decoration:none">600348.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">-28.82%</td>
+<td nowrap="nowrap" style="text-align:center">6.52</td>
+<td nowrap="nowrap" style="text-align:center">0.3762</td>
+<td nowrap="nowrap" style="text-align:center">0.8459</td>
+<td nowrap="nowrap" style="text-align:center">0.49</td>
+<td nowrap="nowrap" style="text-align:center">4.5413</td>
+<td nowrap="nowrap" style="text-align:center">8.626</td>
+<td nowrap="nowrap" style="text-align:center">0.8541</td>
+<td nowrap="nowrap" style="text-align:center">0.8248</td>
+<td nowrap="nowrap" style="text-align:center">0.9235</td>
+<td nowrap="nowrap" style="text-align:center">11.0123</td>
+<td nowrap="nowrap" style="text-align:center">11.0123</td>
+<td nowrap="nowrap" style="text-align:center">360750.0</td>
+<td nowrap="nowrap" style="text-align:center">360750.0</td>
+<td nowrap="nowrap" style="text-align:center">160447.8633</td>
+<td nowrap="nowrap" style="text-align:center">2352090.0</td>
+<td nowrap="nowrap" style="text-align:center">2352090.0</td>
+<td nowrap="nowrap" style="text-align:center">MSCI预期:优先股概念:地方国资改革:山西国资改革:标普道琼斯A股:沪股通:煤化工:煤层气:煤炭概念:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">33</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600039" title="PPP概念:铁矿石:四川国资改革:地方国资改革:年报预增:成渝特区:机构重仓:标普道琼斯A股:正极材料:沪股通:石墨烯:融资融券:西部开发:转融券标的:" style="text-decoration:none">四川路桥</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	2	0.72%	0.82%
+基金重仓：2022-09-30	1	1	0.67%	0.72%
+">🏢</a></td>
+<td nowrap="nowrap" style="text-align:center">四川</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/建筑工程.html" style="text-decoration:none"><font color="#0D47A1">建筑工程</font><font style="color:#197278;opacity:0.30415"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20030325</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305266;text-align:right">20240401</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.445614;text-align:right">7.60</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600039" style="text-decoration:none">600039.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">13.15%</td>
+<td nowrap="nowrap" style="text-align:center">8.6</td>
+<td nowrap="nowrap" style="text-align:center">0.3038</td>
+<td nowrap="nowrap" style="text-align:center">1.1643</td>
+<td nowrap="nowrap" style="text-align:center">0.68</td>
+<td nowrap="nowrap" style="text-align:center">8.3194</td>
+<td nowrap="nowrap" style="text-align:center">12.4371</td>
+<td nowrap="nowrap" style="text-align:center">1.6605</td>
+<td nowrap="nowrap" style="text-align:center">0.6511</td>
+<td nowrap="nowrap" style="text-align:center">0.7693</td>
+<td nowrap="nowrap" style="text-align:center">6.4439</td>
+<td nowrap="nowrap" style="text-align:center">6.4439</td>
+<td nowrap="nowrap" style="text-align:center">871003.9485</td>
+<td nowrap="nowrap" style="text-align:center">670363.9445</td>
+<td nowrap="nowrap" style="text-align:center">174918.4066</td>
+<td nowrap="nowrap" style="text-align:center">7490633.9571</td>
+<td nowrap="nowrap" style="text-align:center">5765129.9227</td>
+<td nowrap="nowrap" style="text-align:center">PPP概念:铁矿石:四川国资改革:地方国资改革:年报预增:成渝特区:机构重仓:标普道琼斯A股:正极材料:沪股通:石墨烯:融资融券:西部开发:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">34</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300761" title="养鸡:深股通:猪肉:食品安全:融券标的股:融资标的股:融资融券:转融券标的:" style="text-decoration:none">立华股份</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	2	2.55%	2.04%
+基金重仓：2023-09-30	2	2	2.88%	2.55%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">江苏</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/农业综合.html" style="text-decoration:none"><font color="#0D47A1">农业综合</font><font style="color:#197278;opacity:0.12137"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">创业板</td>
+<td nowrap="nowrap" style="text-align:center">20190218</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305247;text-align:right">20240207</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.370479;text-align:right">17.58</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ300761" style="text-decoration:none">300761.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">16.04%</td>
+<td nowrap="nowrap" style="text-align:center">20.4</td>
+<td nowrap="nowrap" style="text-align:center">2.5626</td>
+<td nowrap="nowrap" style="text-align:center">4.7355</td>
+<td nowrap="nowrap" style="text-align:center">0.45</td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">16.7483</td>
+<td nowrap="nowrap" style="text-align:center">1.9437</td>
+<td nowrap="nowrap" style="text-align:center">1.0996</td>
+<td nowrap="nowrap" style="text-align:center">1.0004</td>
+<td nowrap="nowrap" style="text-align:center">1.4706</td>
+<td nowrap="nowrap" style="text-align:center">1.4706</td>
+<td nowrap="nowrap" style="text-align:center">82764.4501</td>
+<td nowrap="nowrap" style="text-align:center">60489.909</td>
+<td nowrap="nowrap" style="text-align:center">32734.158</td>
+<td nowrap="nowrap" style="text-align:center">1688394.782</td>
+<td nowrap="nowrap" style="text-align:center">1233994.1436</td>
+<td nowrap="nowrap" style="text-align:center">养鸡:深股通:猪肉:食品安全:融券标的股:融资标的股:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">35</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002073" title="TMT:工业4.0:服务机器人:青岛自贸区:电子标签:知识产权保护:职业教育:融券标的股:融资标的股:融资融券:转融券标的:" style="text-decoration:none">软控股份</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	1	1	1.11%	0.95%
+基金重仓：2023-09-30	1	1	1.11%	0.95%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">山东</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/专用机械.html" style="text-decoration:none"><font color="#0D47A1">专用机械</font><font style="color:#c44536;opacity:0.04558"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20061018</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305239;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.521495;text-align:right">5.78</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ002073" style="text-decoration:none">002073.SZ</a></td>
+<td nowrap="nowrap" style="text-align:center">31.66%</td>
+<td nowrap="nowrap" style="text-align:center">7.61</td>
+<td nowrap="nowrap" style="text-align:center">2.378</td>
+<td nowrap="nowrap" style="text-align:center">2.7868</td>
+<td nowrap="nowrap" style="text-align:center">0.73</td>
+<td nowrap="nowrap" style="text-align:center">23.2818</td>
+<td nowrap="nowrap" style="text-align:center">16.6126</td>
+<td nowrap="nowrap" style="text-align:center">1.3704</td>
+<td nowrap="nowrap" style="text-align:center">1.3734</td>
+<td nowrap="nowrap" style="text-align:center">1.1325</td>
+<td nowrap="nowrap" style="text-align:center">1.3077</td>
+<td nowrap="nowrap" style="text-align:center">1.3077</td>
+<td nowrap="nowrap" style="text-align:center">101922.8623</td>
+<td nowrap="nowrap" style="text-align:center">99056.0173</td>
+<td nowrap="nowrap" style="text-align:center">84525.1687</td>
+<td nowrap="nowrap" style="text-align:center">775632.9821</td>
+<td nowrap="nowrap" style="text-align:center">753816.2917</td>
+<td nowrap="nowrap" style="text-align:center">TMT:工业4.0:服务机器人:青岛自贸区:电子标签:知识产权保护:职业教育:融券标的股:融资标的股:融资融券:转融券标的:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">36</td>
+<td nowrap="nowrap"; bgcolor="lightseagreen">sell</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603339" title="冷链物流:" style="text-decoration:none">四方科技</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	2	1	3.84%	2.36%
+基金重仓：2023-03-31	2	1	3.84%	2.36%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">江苏</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/专用机械.html" style="text-decoration:none"><font color="#0D47A1">专用机械</font><font style="color:#c44536;opacity:0.04558"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">20160519</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305239;text-align:right">20240126</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.310113;text-align:right">10.85</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH603339" style="text-decoration:none">603339.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">2.21%</td>
+<td nowrap="nowrap" style="text-align:center">11.09</td>
+<td nowrap="nowrap" style="text-align:center">0.8819</td>
+<td nowrap="nowrap" style="text-align:center">1.4764</td>
+<td nowrap="nowrap" style="text-align:center">0.49</td>
+<td nowrap="nowrap" style="text-align:center">14.4708</td>
+<td nowrap="nowrap" style="text-align:center">14.4708</td>
+<td nowrap="nowrap" style="text-align:center">1.3364</td>
+<td nowrap="nowrap" style="text-align:center">1.8421</td>
+<td nowrap="nowrap" style="text-align:center">1.8421</td>
+<td nowrap="nowrap" style="text-align:center">2.3147</td>
+<td nowrap="nowrap" style="text-align:center">2.3147</td>
+<td nowrap="nowrap" style="text-align:center">30944.1175</td>
+<td nowrap="nowrap" style="text-align:center">30944.1175</td>
+<td nowrap="nowrap" style="text-align:center">18484.426</td>
+<td nowrap="nowrap" style="text-align:center">343170.2631</td>
+<td nowrap="nowrap" style="text-align:center">343170.2631</td>
+<td nowrap="nowrap" style="text-align:center">冷链物流:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">sell</td>
+</tr>
+<tr>
+<td class="sequence">37</td>
+<td nowrap="nowrap";  bgcolor="khaki">hold</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600737" title="MSCI预期:中澳自贸区:中粮系:农业种植:厄尔尼诺概念:新疆振兴:沪股通:白糖:证金持股:调味品:" style="text-decoration:none">中粮糖业</a><a title="名称	披露时间	本期家数	上期家数	本期占比	上期占比
+机构持股：0000-00-00	3	2	1.12%	0.8%
+基金重仓：2023-09-30	3	2	1.12%	0.80%
+">🏦</a></td>
+<td nowrap="nowrap" style="text-align:center">新疆</td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/食品.html" style="text-decoration:none"><font color="#0D47A1">食品</font><font style="color:#c44536;opacity:0.22325"><b>↗</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">主板</td>
+<td nowrap="nowrap" style="text-align:center">19960731</td>
+<td nowrap="nowrap" bgcolor="indianred" style="opacity:0.305238;text-align:right">20240124</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.442279;text-align:right">7.68</td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SH600737" style="text-decoration:none">600737.SH</a></td>
+<td nowrap="nowrap" style="text-align:center">24.73%</td>
+<td nowrap="nowrap" style="text-align:center">9.58</td>
+<td nowrap="nowrap" style="text-align:center">0.7551</td>
+<td nowrap="nowrap" style="text-align:center">1.5326</td>
+<td nowrap="nowrap" style="text-align:center">0.53</td>
+<td nowrap="nowrap" style="text-align:center">9.8828</td>
+<td nowrap="nowrap" style="text-align:center">11.4156</td>
+<td nowrap="nowrap" style="text-align:center">1.936</td>
+<td nowrap="nowrap" style="text-align:center">0.6188</td>
+<td nowrap="nowrap" style="text-align:center">0.6412</td>
+<td nowrap="nowrap" style="text-align:center">8.6639</td>
+<td nowrap="nowrap" style="text-align:center">8.6639</td>
+<td nowrap="nowrap" style="text-align:center">213884.8228</td>
+<td nowrap="nowrap" style="text-align:center">213884.8228</td>
+<td nowrap="nowrap" style="text-align:center">105381.5155</td>
+<td nowrap="nowrap" style="text-align:center">2049016.6024</td>
+<td nowrap="nowrap" style="text-align:center">2049016.6024</td>
+<td nowrap="nowrap" style="text-align:center">MSCI预期:中澳自贸区:中粮系:农业种植:厄尔尼诺概念:新疆振兴:沪股通:白糖:证金持股:调味品:</td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+</tr>
+<tr>
+<td class="sequence">38</td>
+
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center"><a href="https://xueqiu.com/S/SZ000666" title="" style="text-decoration:none">8.02</a></td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center"><a href="market/.html" style="text-decoration:none"><font color="#0D47A1"></font><font style="color:#197278;opacity:5"><b>→</b></font></a ></td>
+<td nowrap="nowrap" style="text-align:center">rsi</td>
+<td nowrap="nowrap" style="text-align:center">hold</td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:2.09473;text-align:right"></td>
+<td nowrap="nowrap" bgcolor="lightseagreen" style="opacity:0.762479;text-align:right"></td>
+<td nowrap="nowrap" style="text-align:center"></td>
+<td nowrap="nowrap" style="text-align:center">NA</td>
+</tr>
+<script type="text/javascript">
+			$(document).ready(function() {
+				var tableObject = $('#tableSort'); //获取id为tableSort的table对象
+				var tbHead = tableObject.children('thead'); //获取table对象下的thead
+				var tbHeadTh = tbHead.find('tr th'); //获取thead下的tr下的th
+				var tbBody = tableObject.children('tbody'); //获取table对象下的tbody
+				var tbBodyTr = tbBody.find('tr'); //获取tbody下的tr
+				var sortIndex = -1; //初始化索引
+				tbHeadTh.each(function() { //遍历thead的tr下的th
+					var thisIndex = tbHeadTh.index($(this)); //获取th所在的列号
+					//鼠标移除和聚焦的效果，不重要
+					$(this).mouseover(function() { //鼠标移开事件
+						tbBodyTr.each(function() { //编列tbody下的tr
+							var tds = $(this).find("td"); //获取列号为参数index的td对象集合
+							$(tds[thisIndex]).addClass("hover");
+						});
+					}).mouseout(function() { //鼠标聚焦时间
+						tbBodyTr.each(function() {
+							var tds = $(this).find("td");
+							$(tds[thisIndex]).removeClass("hover");
+						});
+					});
+					$(this).click(function() { //鼠标点击事件
+						var dataType = $(this).attr("type"); //获取当前点击列的 type
+						checkColumnValue(thisIndex, dataType); //对当前点击的列进行排序 （当前索引，排序类型）
+					});
+				});
+				//显示效果，不重要
+				$("tbody tr").removeClass(); //先移除tbody下tr的所有css类
+				$("tbody tr").mouseover(function() {
+					$(this).addClass("hover");
+				}).mouseout(function() {
+					$(this).removeClass("hover");
+				});
+				//对表格排序
+				function checkColumnValue(index, type) {
+					var trsValue = new Array(); //创建一个新的列表
+					tbBodyTr.each(function() { //遍历所有的tr标签
+						var tds = $(this).find('td'); //查找所有的 td 标签
+						//将当前的点击列 push 到一个新的列表中
+						//包括 当前行的 类型、当前索引的 值，和当前行的值
+						trsValue.push(type + ".separator" + $(tds[index]).html() + ".separator" + $(this)
+					.html());
+						$(this).html(""); //清空当前列
+					});
+					var len = trsValue.length; //获取所有要拍戏的列的长度
+					if (index == sortIndex) { //sortIndex =-1
+						trsValue.reverse(); //???
+					} else {
+						for (var i = 0; i < len; i++) { //遍历所有的行
+							type = trsValue[i].split(".separator")[0]; // 获取要排序的类型
+							for (var j = i + 1; j < len; j++) {
+								value1 = trsValue[i].split(".separator")[1]; //当前值
+								value2 = trsValue[j].split(".separator")[1]; //当前值的下一个
+								if (type == "number") {
+									//js 三元运算  如果 values1 等于 '' （空） 那么，该值就为0，否则 改值为当前值
+									value1 = value1 == "" ? 0 : value1;
+									value2 = value2 == "" ? 0 : value2;
+									//parseFloat() 函数可解析一个字符串，并返回一个浮点数。
+									//该函数指定字符串中的首个字符是否是数字。如果是，则对字符串进行解析，直到到达数字的末端为止，然后以数字返回该数字，而不是作为字符串。
+									//如果字符串的第一个字符不能被转换为数字，那么 parseFloat() 会返回 NaN。
+									if (parseFloat(value1) > parseFloat(value2)) { //如果当前值 大于 下一个值
+										var temp = trsValue[j]; //那么就记住 大 的那个值
+										trsValue[j] = trsValue[i];
+										trsValue[i] = temp;
+									}
+								} else if (type == "ip") {
+									if (ip2int(value1) > ip2int(value2)) {
+										var temp = trsValue[j];
+										trsValue[j] = trsValue[i];
+										trsValue[i] = temp;
+									}
+								} else {
+									//JavaScript localeCompare() 方法 用本地特定的顺序来比较两个字符串。
+									//说明比较结果的数字。
+									// 如果 stringObject 小于 target，则 localeCompare() 返回小于 0 的数。
+									// 如果 stringObject 大于 target，则该方法返回大于 0 的数。
+									// 如果两个字符串相等，或根据本地排序规则没有区别，该方法返回 0。
+									if (value1.localeCompare(value2) > 0) { //该方法不兼容谷歌浏览器
+										var temp = trsValue[j];
+										trsValue[j] = trsValue[i];
+										trsValue[i] = temp;
+									}
+								}
+							}
+						}
+					}
+					for (var i = 0; i < len; i++) {
+						//将排序完的 值 插入到 表格中
+						//:eq(index) 匹配一个给定索引值的元素
+						$("tbody tr:eq(" + i + ")").html(trsValue[i].split(".separator")[2]);
+						//console.log($("tbody tr:eq(" + i + ")").html())
+					}
+					sortIndex = index;
+				}
+				//IP转成整型 ？？？？？
+				function ip2int(ip) {
+					var num = 0;
+					ip = ip.split(".");
+					//Number() 函数把对象的值转换为数字。
+					num = Number(ip[0]) * 256 * 256 * 256 + Number(ip[1]) * 256 * 256 + Number(ip[2]) * 256 + Number(ip[
+						3]);
+					return num;
+				}
+			})
+		</script>
+</body>
+</html>
