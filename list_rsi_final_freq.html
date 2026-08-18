@@ -1,0 +1,1826 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>list_rsi_final_freq 策略</title>
+</head>
+<body>
+<HR align=center width=900 color="#1565C0" SIZE=1>
+<p align="center"><a href="list_rsi_final_freq_sub.html"><font size=5 face="arial">rsi_final_freq 策略推荐列表</font></a></p>
+<table class="style-table" style="font-family:arial">
+<thead>
+<tr>
+<th></th>
+<th><font color="#FFFAFA">rate</font></th>
+<td nowrap="nowrap"><font color="#FFFAFA">name</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">area</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">industry</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">market</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">list_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_date</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">buy_price</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ts_code</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">gain</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">close</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">turnover_rate_f</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">volume_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pe_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">pb</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">ps_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ratio</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">dv_ttm</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">float_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">free_share</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">total_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">circ_mv</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">concept</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">strat</font></td>
+<td nowrap="nowrap"><font color="#FFFAFA">sugg</font></td>
+</tr>
+</thead>
+<tbody>
+</tbody>
+</body>
+</html>

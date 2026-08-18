@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <style>
+   body{ font-family:"arial"}
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 600px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th{
+    color:black;
+    background-color:#E3F2FD;
+    padding:  4px 6px;
+  }
+  .style-table td{
+    padding:  4px 6px;
+   }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(odd){
+    background-color:AliceBlue;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+ .banner{
+  text-decoration:none;
+  font-size:20px;
+  padding:  4px 6px;
+ }
+</style>
+<meta charset="UTF-8">
+
+<div class="banner"  style="background-color:#1565C0;text-align:right;" ><a href="/Users/wangzhenggang/Desktop/dailyWork/demo.html" class="banner" style="color:white">返回</a></div>  
+
+<title>版本更新</title>
+<table class="style-table"; width="100%";align="center"; style="font-family:arial">
+<tbody>
+
+<tr>
+  <th style="width:25%;">
+    <a>日期</a>
+  </th>
+  <th style="width:75%">
+    <a>更新内容</a>
+  </th>
+</tr>
+
+
+<tr>
+  <td style="text-align:center">
+    <a style="text-decoration:none">2023.08.05</a>
+  </td>
+  <td style="text-align:left">
+    <a style="text-decoration:none">
+      . 数据更新为前复权数据，原始数据未复权数据与前复权数据对比。<br>
+    </a>
+    <img src="manual/assets/adjust_data.png" width="100%"/>
+    <img src="manual/assets/adjust_data2.png" width="100%"/>
+  </td>
+</tr>
+
+
+<tr>
+  <td style="text-align:center">
+    <a style="text-decoration:none">2023.03.29</a>
+  </td>
+  <td style="text-align:left">
+    <a style="text-decoration:none">
+      . 生成<a href="/Users/wangzhenggang/Desktop/dailyWork/strategy/strat_analysis.html">策略评估报告</a> (backtrader/test/train/sh training.sh $strat $lev)。<br>
+      . 使用截断频率（日推荐结果频数大于该阈值采纳），对所有策略更新。<br>
+      . mixed策略更新，将先混合后重排改为先分策略排序再混合，选择高持仓数量优先。<br>
+      . mixed_freq策略更新，将先混合后重排改为先分策略排序再混合，选择收益优先。<br>
+    </a>
+  </td>
+</tr>
+
+
+
+<tr>
+  <td style="text-align:center">
+    <a style="text-decoration:none">2023.03.15</a>
+  </td>
+  <td style="text-align:left">
+    <a style="text-decoration:none">
+      . game策略上线。策略主要分析买卖力量强弱，推荐结果类似rsi类的反转策略。<br>
+    </a>
+  </td>
+</tr>
+
+</table>
+</tbody>
+</html>

@@ -1,0 +1,224 @@
+<!doctype html>
+<html lang="en">
+<head>
+	<style>
+  .style_table{
+    border-collapse: collapse;
+    margin: 50px auto;
+    font-size:  0.9em;
+    min-width: 400px;
+    box-shadow:  0 0 20px rgba(0,0,0,0.15);
+  }
+
+  .style-table thead tr {
+    background-color: #1565C0;
+    color:  #ffffff;
+    text-align:  left;
+  }
+  .style-table th,
+  .style-table td{
+    padding:  4px 6px;
+  }
+
+  .style-table tbody tr{
+    border-bottom:  1px solid #dddddd;
+  }
+  .style-table tbody tr:nth-of-type(even){
+    background-color:  #E3F2FD;
+  }
+
+  .style-table tbody tr:last-of-type{
+    border-bottom:  2px solid #1565C0;
+  }
+
+  .style-table tbody tr.active-row{
+    font-weight: bold;
+    color: black;
+ }
+</style>
+<meta charset="UTF-8">
+<title>agent_final持仓清单</title>
+<link rel="shortcut icon" href="icon.png">
+</head>
+<body>
+<a href="demo.html"><img src="banner.jpeg" width="100%" height="20%"></a>
+  <div id="container" style="height: 450%"></div>
+
+  
+  <script type="text/javascript" src="https://fastly.jsdelivr.net/npm/echarts@5.3.3/dist/echarts.min.js"></script>
+
+  <script type="text/javascript">
+    var dom = document.getElementById('container');
+    var myChart = echarts.init(dom, null, {
+      renderer: 'canvas',
+      useDirtyRect: false
+    });
+    var app = {};
+    
+    var option;
+
+    // prettier-ignore
+let timeData = [
+
+];
+timeData = timeData.map(function (str) {
+  //return str.replace('2009/', '');
+  return str;
+});
+option = {
+  title: {
+    text: 'final 净值 & 资金使用率',
+    subtext: '',
+    left: 'center'
+  },
+  tooltip: {
+    trigger: 'axis',
+    axisPointer: {
+      animation: true
+    }
+  },
+  legend: {
+    data: ['Index', 'Cash(%)'],
+    left: 10
+  },
+  toolbox: {
+    feature: {
+      dataZoom: {
+        yAxisIndex: 'none'
+      },
+      restore: {},
+      saveAsImage: {}
+    }
+  },
+  axisPointer: {
+    link: [
+      {
+        xAxisIndex: 'all'
+      }
+    ]
+  },
+  dataZoom: [
+    {
+      show: true,
+      realtime: true,
+      start: 75,
+      end: 100,
+      xAxisIndex: [0, 1]
+    },
+    {
+      type: 'inside',
+      realtime: true,
+      start: 30,
+      end: 70,
+      xAxisIndex: [0, 1]
+    }
+  ],
+  grid: [
+    {
+      left: 60,
+      right: 50,
+      height: '55%'
+    },
+    {
+      left: 60,
+      right: 50,
+      top: '75%',
+      height: '15%'
+    }
+  ],
+  xAxis: [
+    {
+      type: 'category',
+      boundaryGap: false,
+      axisLine: { onZero: true },
+      data: timeData
+    },
+    {
+      gridIndex: 1,
+      type: 'category',
+      boundaryGap: false,
+      axisLine: { onZero: true },
+      data: timeData,
+      show: false,
+      //position: 'top'
+    }
+  ],
+  yAxis: [
+    {
+      name: 'Index',
+      type: 'value',
+      //max: 500
+    },
+    {
+      gridIndex: 1,
+      name: 'cash(%)',
+      type: 'value',
+      //inverse: true
+    }
+  ],
+  series: [
+    {
+      name: 'Index',
+      type: 'line',
+      symbolSize: 0,
+      // prettier-ignore
+      data: [
+
+            ],
+      itemStyle : {  
+        normal : {  
+            color:'#c44536'  
+        }  
+      },  
+    },
+    {
+      name: 'Cash(%)',
+      type: 'line',
+      xAxisIndex: 1,
+      yAxisIndex: 1,
+      symbolSize: 0,
+      // prettier-ignore
+      data: [
+
+            ],
+      itemStyle : {  
+        normal : {  
+            color:'#e6aa68'  
+        }  
+      },  
+    }
+    
+  ]
+};
+
+    if (option && typeof option === 'object') {
+      myChart.setOption(option);
+    }
+
+    window.addEventListener('resize', myChart.resize);
+  </script>
+<HR align=center width=900 color=#1565C0 SIZE=1>
+<table class="style-table" align="center" style="font-family:arial">
+<caption align= ><font size=5 face="arial">20221218	rsi_final 持仓列表</font></caption>
+<thead>
+<tr>
+<td colspan="2"><font size="3" color="#FFFAFA">杠杆倍数</font></td>
+<td colspan="2"><font size="3" color="#FFFAFA">持仓股数</font></td>
+<td colspan="2"><font size="3" color="#FFFAFA">总资产</font></td>
+<td colspan="2"><font size="3" color="#FFFAFA">现金/负债</font></td>
+<td colspan="2"><font size="3" color="#FFFAFA">净资产</a></font></td>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td colspan="2"><font size="5">1</font></td>
+<td colspan="2"><font size="5">/11</font></td>
+<td colspan="2"><font size="5">0</font></td>
+<td colspan="2"><font size="5">0</font></td>
+<td colspan="2"><font size="5">0</font></td>
+</tr>
+</tbody>
+</tbody>
+</table>
+</body>
+</html>
